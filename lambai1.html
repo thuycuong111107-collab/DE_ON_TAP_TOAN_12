@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làm bài: Đề ôn tập HKI Toán 12 (Đề số 1)</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f4f7f6; margin: 0; color: #333; }
+        .top-bar { background: #1b4332; color: white; padding: 15px 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .top-bar h2 { margin: 0; font-size: 18px; }
+        .timer { background: #d90429; padding: 6px 14px; border-radius: 6px; font-weight: bold; font-size: 16px; }
+        .container { max-width: 850px; margin: 25px auto; padding: 0 15px; }
+        .question-card { background: white; padding: 20px; border-radius: 10px; margin-bottom: 18px; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .q-title { font-weight: bold; margin-bottom: 12px; font-size: 16px; color: #1b4332; }
+        .options label { display: block; padding: 10px 14px; margin: 6px 0; border: 1px solid #e2e8f0; border-radius: 6px; cursor: pointer; transition: 0.2s; }
+        .options label:hover { background: #f0fdf4; border-color: #52b788; }
+        .options input { margin-right: 10px; }
+        .btn-submit { background: #16796f; color: white; border: none; padding: 14px 28px; font-size: 16px; font-weight: bold; border-radius: 8px; cursor: pointer; width: 100%; margin-top: 10px; }
+        .btn-submit:hover { background: #115e56; }
+        .result-box { display: none; background: #d8f3dc; border: 2px solid #2d6a4f; padding: 20px; border-radius: 10px; text-align: center; margin-bottom: 20px; }
+        .result-box h3 { margin: 0 0 10px 0; color: #1b4332; font-size: 22px; }
+        .correct { background-color: #d1fae5 !important; border-color: #10b981 !important; font-weight: bold; }
+        .wrong { background-color: #fee2e2 !important; border-color: #ef4444 !important; }
+        .back-link { color: #a7f3d0; text-decoration: none; font-size: 14px; margin-right: 15px; }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <div>
+            <a href="index.html" class="back-link">← Quay lại</a>
+            <span style="font-weight: bold;">Đề ôn tập HKI Toán 12 (Đề số 1)</span>
+        </div>
+        <div class="timer" id="timer">90:00</div>
+    </div>
+
+    <div class="container">
+        <div class="result-box" id="resultBox">
+            <h3 id="scoreText"></h3>
+            <p id="detailText"></p>
+        </div>
+
+        <form id="quizForm"></form>
+
+        <button type="button" class="btn-submit" id="submitBtn" onclick="submitQuiz()">NỘP BÀI VÀ CHẤM ĐIỂM</button>
+    </div>
+
+    <script>
+        // DANH SÁCH CÂU HỎI VÀ ĐÁP ÁN (Bạn chỉ cần sửa nội dung câu hỏi và đáp án ở đây)
+        const questions = [
+            {
+                q: "Câu 1: Hàm số y = x³ - 3x² + 2 đồng biến trên khoảng nào dưới đây?",
+                options: ["A. (0; 2)", "B. (-∞; 0) và (2; +∞)", "C. (-∞; 2)", "D. (0; +∞)"],
+                answer: 1 // 0 là A, 1 là B, 2 là C, 3 là D
+            },
+            {
+                q: "Câu 2: Giá trị cực đại của hàm số y = x³ - 3x + 1 bằng bao nhiêu?",
+                options: ["A. 3", "B. -1", "C. 1", "D. -3"],
+                answer: 0
+            },
+            {
+                q: "Câu 3: Đường tiệm cận đứng của đồ thị hàm số y = (2x - 1)/(x + 1) là đường thẳng:",
+                options: ["A. y = 2", "B. x = 1", "C. x = -1", "D. y = -1"],
+                answer: 2
+            }
+        ];
+
+        // Hiển thị câu hỏi ra màn hình
+        const form = document.getElementById("quizForm");
+        questions.forEach((item, index) => {
+            let html = `<div class="question-card" id="qcard_${index}">
+                <div class="q-title">${item.q}</div>
+                <div class="options">`;
+            item.options.forEach((opt, optIndex) => {
+                html += `<label id="lbl_${index}_${optIndex}">
+                    <input type="radio" name="q${index}" value="${optIndex}"> ${opt}
+                </label>`;
+            });
+            html += `</div></div>`;
+            form.innerHTML += html;
+        });
+
+        // Đồng hồ đếm ngược 90 phút
+        let time = 90 * 60;
+        const timerEl = document.getElementById("timer");
+        const countdown = setInterval(() => {
+            let minutes = Math.floor(time / 60);
+            let seconds = time % 60;
+            timerEl.textContent = `${minutes < 10 ? '0' : ''}${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+            if (time <= 0) {
+                clearInterval(countdown);
+                submitQuiz();
+            }
+            time--;
+        }, 1000);
+
+        // Chấm điểm
+        function submitQuiz() {
+            clearInterval(countdown);
+            let score = 0;
+            questions.forEach((item, index) => {
+                const selected = document.querySelector(`input[name="q${index}"]:checked`);
+                const correctLabel = document.getElementById(`lbl_${index}_${item.answer}`);
+                correctLabel.classList.add("correct");
+
+                if (selected) {
+                    const val = parseInt(selected.value);
+                    if (val === item.answer) {
+                        score++;
+                    } else {
+                        document.getElementById(`lbl_${index}_${val}`).classList.add("wrong");
+                    }
+                }
+            });
+
+            const finalScore = ((score / questions.length) * 10).toFixed(2);
+            document.getElementById("scoreText").textContent = `Điểm của bạn: ${finalScore} / 10 điểm`;
+            document.getElementById("detailText").textContent = `Bạn làm đúng ${score} trên tổng số ${questions.length} câu hỏi.`;
+            document.getElementById("resultBox").style.display = "block";
+            document.getElementById("submitBtn").style.display = "none";
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
