@@ -82,6 +82,9 @@ Trang web gồm các file: `index.html`, `style.css`, `app.js`, `data.js`,
 - **Làm bài**: tính giờ theo `thoiGianPhut`, nộp bài chấm tự động
   Phần I (0,25/câu), Phần II (0,1/0,25/0,5/1 theo số ý đúng),
   Phần III (0,5/câu); Phần IV tự luận do giáo viên chấm.
+  Đề có thang điểm khác (ví dụ Phú Thọ Phần I 20 câu, mỗi câu
+  0,35 điểm) thì thêm trường `diem: 0.35` vào từng câu liên quan,
+  web sẽ chấm theo điểm đó.
 - **Trình chiếu**: chiếu từng câu khổ lớn; phím →/Space: câu sau,
   ←: câu trước, Enter: hiện/ẩn đáp án và lời giải, Esc: thoát.
 

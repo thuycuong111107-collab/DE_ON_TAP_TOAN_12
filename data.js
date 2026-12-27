@@ -2280,4 +2280,1564 @@ window.EXAMS = [
       }
     ]
   }
+,
+  // ===== Đề cuối HK1 Toán 12 – Sở GD&ĐT Tây Ninh (mã 204) =====
+  {
+    "id": "tay-ninh-204",
+    "title": "Đề cuối HK1 Toán 12 – Sở GD&ĐT Tây Ninh (mã 204)",
+    "moTa": "Sở GD&ĐT Tây Ninh · Kiểm tra cuối học kỳ I, năm học 2026–2027 · Mã đề 204",
+    "thoiGianPhut": 90,
+    "pdfDe": "tay-ninh-de-204.pdf",
+    "pdfDapAn": "tay-ninh-dap-an-204.pdf",
+    "questions": [
+      {
+        "phan": "I",
+        "so": 1,
+        "type": "mcq",
+        "q": "Phương trình đường tiệm cận ngang của đồ thị hàm số $y = \\dfrac{2x + 1}{x - 3}$ là",
+        "options": [
+          "$x = 3$",
+          "$x = 2$",
+          "$y = 2$",
+          "$y = 3$"
+        ],
+        "answer": 2,
+        "giaiThich": "$\\lim\\limits_{x \\to \\pm\\infty} \\dfrac{2x + 1}{x - 3} = 2$ nên tiệm cận ngang của đồ thị là đường thẳng $y = 2$. (Đường thẳng $x = 3$ là tiệm cận đứng.)"
+      },
+      {
+        "phan": "I",
+        "so": 2,
+        "type": "mcq",
+        "q": "Trên đoạn $[1;\\ 5]$, hàm số $y = x^2 - 4x + 26$ có giá trị nhỏ nhất bằng",
+        "options": [
+          "$31$",
+          "$22$",
+          "$23$",
+          "$26$"
+        ],
+        "answer": 1,
+        "giaiThich": "$y' = 2x - 4 = 0$ tại $x = 2 \\in [1;\\ 5]$. So sánh $y(1) = 23$, $y(2) = 22$, $y(5) = 31$ được giá trị nhỏ nhất bằng $22$, đạt tại $x = 2$."
+      },
+      {
+        "phan": "I",
+        "so": 3,
+        "type": "mcq",
+        "q": "Cho hàm số $y = \\dfrac{ax + b}{cx + d}$ (với $a, b, c, d \\in \\mathbb{R}$, $c \\ne 0$ và $ad - bc \\ne 0$), có đồ thị $(C)$ như hình bên:<div class=\"fig\"><svg viewBox=\"0 0 340 270\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm phân thức có tiệm cận đứng x bằng 2, tiệm cận ngang y bằng 1, cắt trục hoành và trục tung mỗi trục tại một điểm\">\n<line x1=\"15\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"110\" y1=\"15\" x2=\"110\" y2=\"255\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"210\" y1=\"12\" x2=\"210\" y2=\"258\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"15\" y1=\"120\" x2=\"330\" y2=\"120\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<path d=\"M12,156 C38,160 58,168 82,183 C104,197 126,226 142,262\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<path d=\"M224,12 C232,58 252,94 288,111 C306,119 322,121 332,122\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<text x=\"94\" y=\"190\" font-size=\"15\">O</text><text x=\"204\" y=\"190\" font-size=\"15\">2</text>\n<text x=\"92\" y=\"114\" font-size=\"15\">1</text>\n<text x=\"320\" y=\"162\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"118\" y=\"28\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>Khẳng định nào sau đây là đúng?",
+        "options": [
+          "Đồ thị $(C)$ có một điểm chung với trục tung.",
+          "Phương trình đường tiệm cận đứng của đồ thị $(C)$ là $x = 1$.",
+          "Phương trình đường tiệm cận ngang của đồ thị $(C)$ là $y = 2$.",
+          "Đồ thị $(C)$ không có điểm chung với trục hoành."
+        ],
+        "answer": 0,
+        "giaiThich": "Từ đồ thị, tiệm cận đứng là $x = 2$ và tiệm cận ngang là $y = 1$ nên hai phương án B, C sai. Nhánh trái của $(C)$ cắt trục hoành tại một điểm và cắt trục tung tại một điểm, nên D sai và A đúng."
+      },
+      {
+        "phan": "I",
+        "so": 4,
+        "type": "mcq",
+        "q": "Trong không gian với hệ tọa độ $Oxyz$, cho hai điểm $A(-1;\\ 3;\\ -2)$ và $B(3;\\ -5;\\ 0)$. Trung điểm đoạn thẳng $AB$ có tọa độ là",
+        "options": [
+          "$(4;\\ -8;\\ 2)$",
+          "$(2;\\ -2;\\ -2)$",
+          "$(1;\\ -1;\\ -1)$",
+          "$(2;\\ -4;\\ 1)$"
+        ],
+        "answer": 2,
+        "giaiThich": "Trung điểm của $AB$ có tọa độ là trung bình cộng từng tọa độ tương ứng: $\\left(\\dfrac{-1 + 3}{2};\\ \\dfrac{3 - 5}{2};\\ \\dfrac{-2 + 0}{2}\\right) = (1;\\ -1;\\ -1)$."
+      },
+      {
+        "phan": "I",
+        "so": 5,
+        "type": "mcq",
+        "q": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[-2;\\ 2]$ và có bảng biến thiên như hình bên:<div class=\"fig\"><table class=\"bbt\">\n<tr><td>$x$</td><td>$-2$</td><td></td><td>$-1$</td><td></td><td>$1$</td><td></td><td>$2$</td></tr>\n<tr><td>$y'$</td><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td><td></td></tr>\n<tr><td>$y$</td><td>$-1$</td><td class=\"arrow\">↗</td><td>$3$</td><td class=\"arrow\">↘</td><td>$2$</td><td class=\"arrow\">↗</td><td>$1$</td></tr>\n</table></div>Trên đoạn $[-2;\\ 2]$, hàm số $y = f(x)$ có giá trị lớn nhất bằng",
+        "options": [
+          "$3$",
+          "$-1$",
+          "$1$",
+          "$2$"
+        ],
+        "answer": 0,
+        "giaiThich": "Từ bảng biến thiên, các giá trị cần so sánh là $f(-2) = -1$, $f(-1) = 3$, $f(1) = 2$, $f(2) = 1$; lớn nhất là $3$, đạt tại $x = -1$."
+      },
+      {
+        "phan": "I",
+        "so": 6,
+        "type": "mcq",
+        "q": "Cho hàm số bậc ba $y = f(x)$ có bảng biến thiên như hình bên:<div class=\"fig\"><table class=\"bbt\">\n<tr><td>$x$</td><td>$-\\infty$</td><td></td><td>$-1$</td><td></td><td>$1$</td><td></td><td>$+\\infty$</td></tr>\n<tr><td>$y'$</td><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td><td></td></tr>\n<tr><td>$y$</td><td>$-\\infty$</td><td class=\"arrow\">↗</td><td>$3$</td><td class=\"arrow\">↘</td><td>$2$</td><td class=\"arrow\">↗</td><td>$+\\infty$</td></tr>\n</table></div>Giá trị cực đại của hàm số đã cho bằng",
+        "options": [
+          "$2$",
+          "$1$",
+          "$-1$",
+          "$3$"
+        ],
+        "answer": 3,
+        "giaiThich": "$y'$ đổi dấu từ dương sang âm khi qua $x = -1$ nên hàm số đạt cực đại tại $x = -1$, giá trị cực đại bằng $f(-1) = 3$. (Giá trị cực tiểu bằng $2$ tại $x = 1$.)"
+      },
+      {
+        "phan": "I",
+        "so": 7,
+        "type": "mcq",
+        "q": "Trong không gian với hệ tọa độ $Oxyz$, cho hai vectơ $\\vec{a} = (2;\\ -1;\\ 3)$ và $\\vec{b} = (-1;\\ 3;\\ 1)$. Vectơ $\\vec{a} - \\vec{b}$ có tọa độ là",
+        "options": [
+          "$(1;\\ 2;\\ 4)$",
+          "$(3;\\ -4;\\ 4)$",
+          "$(3;\\ -4;\\ 2)$",
+          "$(-3;\\ 4;\\ -2)$"
+        ],
+        "answer": 2,
+        "giaiThich": "$\\vec{a} - \\vec{b} = (2 - (-1);\\ -1 - 3;\\ 3 - 1) = (3;\\ -4;\\ 2)$."
+      },
+      {
+        "phan": "I",
+        "so": 8,
+        "type": "mcq",
+        "q": "Thống kê thời gian sử dụng ChatGPT hằng ngày của một số học sinh, được bảng số liệu ghép nhóm như sau:<div class=\"fig\"><table class=\"data-table\"><tr><th>Thời gian (phút)</th><td>[0; 15)</td><td>[15; 30)</td><td>[30; 45)</td><td>[45; 60)</td><td>[60; 75)</td><td>[75; 90)</td></tr><tr><th>Số học sinh</th><td>7</td><td>13</td><td>15</td><td>10</td><td>5</td><td>0</td></tr></table></div>Khoảng biến thiên (đơn vị: phút) của mẫu số liệu đã cho bằng",
+        "options": [
+          "$15$",
+          "$75$",
+          "$60$",
+          "$90$"
+        ],
+        "answer": 1,
+        "giaiThich": "Nhóm $[75;\\ 90)$ có tần số bằng $0$ nên nhóm cuối cùng chứa số liệu là $[60;\\ 75)$. Khoảng biến thiên bằng $75 - 0 = 75$ phút."
+      },
+      {
+        "phan": "I",
+        "so": 9,
+        "type": "mcq",
+        "q": "Cho hàm số $y = \\dfrac{ax + b}{cx + d}$ (với $a, b, c, d \\in \\mathbb{R}$, $c \\ne 0$ và $ad - bc \\ne 0$), có bảng biến thiên như hình bên:<div class=\"fig\"><table class=\"bbt\">\n<tr><td>$x$</td><td>$-\\infty$</td><td></td><td>$1$</td><td></td><td>$+\\infty$</td></tr>\n<tr><td>$y'$</td><td></td><td>$-$</td><td>||</td><td>$-$</td><td></td></tr>\n<tr><td>$y$</td><td>$2$</td><td class=\"arrow\">↘</td><td>$-\\infty$ || $+\\infty$</td><td class=\"arrow\">↘</td><td>$2$</td></tr>\n</table></div>Khẳng định nào sau đây là đúng?",
+        "options": [
+          "Hàm số đã cho nghịch biến trên mỗi khoảng $(-\\infty;\\ 1)$ và $(1;\\ +\\infty)$.",
+          "Hàm số đã cho đồng biến trên mỗi khoảng $(-\\infty;\\ 2)$ và $(2;\\ +\\infty)$.",
+          "Hàm số đã cho nghịch biến trên mỗi khoảng $(-\\infty;\\ 2)$ và $(2;\\ +\\infty)$.",
+          "Hàm số đã cho đồng biến trên mỗi khoảng $(-\\infty;\\ 1)$ và $(1;\\ +\\infty)$."
+        ],
+        "answer": 0,
+        "giaiThich": "Từ bảng biến thiên, $y' < 0$ trên mỗi khoảng $(-\\infty;\\ 1)$ và $(1;\\ +\\infty)$ (số $2$ là giá trị giới hạn tại vô cực, không phải điểm gián đoạn) nên hàm số nghịch biến trên mỗi khoảng đó."
+      },
+      {
+        "phan": "I",
+        "so": 10,
+        "type": "mcq",
+        "q": "Cho hình chóp $S.ABC$ có $G$ là trọng tâm tam giác $ABC$. Vectơ $\\overrightarrow{SA} + \\overrightarrow{SB} + \\overrightarrow{SC}$ bằng",
+        "options": [
+          "$2\\overrightarrow{SG}$",
+          "$\\vec{0}$",
+          "$\\overrightarrow{SG}$",
+          "$3\\overrightarrow{SG}$"
+        ],
+        "answer": 3,
+        "giaiThich": "Viết $\\overrightarrow{SA} = \\overrightarrow{SG} + \\overrightarrow{GA}$ và tương tự với hai vectơ còn lại. Vì $G$ là trọng tâm nên $\\overrightarrow{GA} + \\overrightarrow{GB} + \\overrightarrow{GC} = \\vec{0}$, do đó tổng cần tìm bằng $3\\overrightarrow{SG}$."
+      },
+      {
+        "phan": "I",
+        "so": 11,
+        "type": "mcq",
+        "q": "Thống kê điểm kiểm tra giữa kì 1 của học sinh lớp 12A, được bảng số liệu ghép nhóm như sau:<div class=\"fig\"><table class=\"data-table\"><tr><th>Điểm</th><td>[0,0; 2,5)</td><td>[2,5; 5,0)</td><td>[5,0; 7,5)</td><td>[7,5; 10]</td></tr><tr><th>Số học sinh</th><td>3</td><td>5</td><td>18</td><td>14</td></tr></table></div>Độ lệch chuẩn của mẫu số liệu đã cho bằng bao nhiêu (làm tròn kết quả đến hàng phần trăm)?",
+        "options": [
+          "$2{,}22$",
+          "$4{,}81$",
+          "$4{,}93$",
+          "$2{,}19$"
+        ],
+        "answer": 3,
+        "giaiThich": "Giá trị đại diện của các nhóm là $1{,}25;\\ 3{,}75;\\ 6{,}25;\\ 8{,}75$ và cỡ mẫu $n = 40$. Số trung bình $\\overline{x} = \\dfrac{3 \\cdot 1{,}25 + 5 \\cdot 3{,}75 + 18 \\cdot 6{,}25 + 14 \\cdot 8{,}75}{40} = 6{,}4375$. Phương sai $s^2 = \\dfrac{1}{40}\\sum m_i x_i^2 - \\overline{x}^2 \\approx 4{,}81$ nên độ lệch chuẩn $s \\approx 2{,}19$."
+      },
+      {
+        "phan": "I",
+        "so": 12,
+        "type": "mcq",
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $6$ (xem hình bên).<div class=\"fig\"><svg viewBox=\"0 0 340 250\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình lập phương ABCD.A'B'C'D', đường chéo AC của mặt đáy và đường chéo B'D' của mặt trên\">\n<polygon points=\"140,185 265,185 310,140 185,140\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"140,75 265,75 310,30 185,30\" fill=\"rgba(82,183,136,.12)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"140\" y1=\"185\" x2=\"140\" y2=\"75\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"265\" y1=\"185\" x2=\"265\" y2=\"75\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"310\" y1=\"140\" x2=\"310\" y2=\"30\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"185\" y1=\"140\" x2=\"185\" y2=\"30\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"140\" y1=\"185\" x2=\"265\" y2=\"185\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"265\" y1=\"185\" x2=\"310\" y2=\"140\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"140\" y1=\"185\" x2=\"310\" y2=\"140\" stroke=\"#b91c1c\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/>\n<line x1=\"265\" y1=\"75\" x2=\"185\" y2=\"30\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n<text x=\"120\" y=\"202\" font-size=\"16\">A</text><text x=\"268\" y=\"204\" font-size=\"16\">B</text>\n<text x=\"314\" y=\"146\" font-size=\"16\">C</text><text x=\"164\" y=\"136\" font-size=\"16\">D</text>\n<text x=\"118\" y=\"72\" font-size=\"16\">A′</text><text x=\"268\" y=\"72\" font-size=\"16\">B′</text>\n<text x=\"314\" y=\"34\" font-size=\"16\">C′</text><text x=\"162\" y=\"28\" font-size=\"16\">D′</text>\n</svg></div>Tích vô hướng của $\\overrightarrow{AC}$ và $\\overrightarrow{B'D'}$ bằng",
+        "options": [
+          "$18$",
+          "$0$",
+          "$36$",
+          "$-18$"
+        ],
+        "answer": 1,
+        "giaiThich": "Trong hình lập phương, $\\overrightarrow{B'D'} = \\overrightarrow{BD}$. Hai đường chéo $AC$ và $BD$ của hình vuông $ABCD$ vuông góc với nhau nên $\\overrightarrow{AC} \\cdot \\overrightarrow{B'D'} = \\overrightarrow{AC} \\cdot \\overrightarrow{BD} = 0$."
+      },
+      {
+        "phan": "II",
+        "so": 1,
+        "type": "tf",
+        "q": "Cho hình hộp chữ nhật $OABC.O'A'B'C'$ có $OA = 6$, $OC = 8$ và $OO' = 10$. Chọn hệ tọa độ $Oxyz$ với $O$ là gốc tọa độ, $A$ thuộc tia $Ox$, $C$ thuộc tia $Oy$, $O'$ thuộc tia $Oz$ và độ dài đơn vị trên mỗi trục bằng $1$, như hình bên:<div class=\"fig\"><svg viewBox=\"0 0 360 270\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình hộp chữ nhật OABC.O'A'B'C' trong hệ trục Oxyz, A thuộc tia Ox, C thuộc tia Oy, O' thuộc tia Oz\">\n<line x1=\"150\" y1=\"195\" x2=\"42\" y2=\"252\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"150\" y1=\"195\" x2=\"332\" y2=\"195\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"150\" y1=\"195\" x2=\"150\" y2=\"22\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<polygon points=\"70,238 212,238 212,108 70,108\" fill=\"rgba(82,183,136,.10)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<polygon points=\"212,238 292,195 292,65 212,108\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<polygon points=\"70,108 212,108 292,65 150,65\" fill=\"rgba(82,183,136,.14)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"150\" y1=\"195\" x2=\"212\" y2=\"238\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"150\" y1=\"195\" x2=\"292\" y2=\"195\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"150\" y1=\"195\" x2=\"150\" y2=\"65\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<text x=\"134\" y=\"214\" font-size=\"16\">O</text><text x=\"52\" y=\"258\" font-size=\"16\">A</text>\n<text x=\"214\" y=\"258\" font-size=\"16\">B</text><text x=\"296\" y=\"200\" font-size=\"16\">C</text>\n<text x=\"128\" y=\"62\" font-size=\"16\">O′</text><text x=\"44\" y=\"106\" font-size=\"16\">A′</text>\n<text x=\"216\" y=\"104\" font-size=\"16\">B′</text><text x=\"296\" y=\"62\" font-size=\"16\">C′</text>\n<text x=\"30\" y=\"266\" font-size=\"15\" font-style=\"italic\">x</text>\n<text x=\"338\" y=\"200\" font-size=\"15\" font-style=\"italic\">y</text>\n<text x=\"156\" y=\"30\" font-size=\"15\" font-style=\"italic\">z</text>\n</svg></div>",
+        "statements": [
+          {
+            "text": "Tọa độ $A(6;\\ 0;\\ 0)$ và $C(0;\\ 8;\\ 0)$.",
+            "answer": true
+          },
+          {
+            "text": "Tọa độ $B'(6;\\ 8;\\ 0)$.",
+            "answer": false
+          },
+          {
+            "text": "$\\overrightarrow{OB'} \\cdot \\overrightarrow{AC} = -28$.",
+            "answer": false
+          },
+          {
+            "text": "Góc giữa hai vectơ $\\overrightarrow{OB'}$ và $\\overrightarrow{AC}$ bằng $1{,}37$ radian (làm tròn kết quả đến hàng phần trăm).",
+            "answer": true
+          }
+        ],
+        "giaiThich": "Từ cách gắn trục: $A(6;\\ 0;\\ 0)$, $C(0;\\ 8;\\ 0)$, $O'(0;\\ 0;\\ 10)$ và $B'(6;\\ 8;\\ 10)$. a) Đúng. b) Sai vì cao độ của $B'$ bằng $10$, không phải $0$. c) $\\overrightarrow{OB'} = (6;\\ 8;\\ 10)$ và $\\overrightarrow{AC} = (-6;\\ 8;\\ 0)$ nên tích vô hướng bằng $-36 + 64 + 0 = 28$, không phải $-28$ — Sai. d) $\\cos\\left(\\overrightarrow{OB'}, \\overrightarrow{AC}\\right) = \\dfrac{28}{\\sqrt{6^2 + 8^2 + 10^2} \\cdot \\sqrt{6^2 + 8^2}} = \\dfrac{28}{\\sqrt{200} \\cdot 10} \\approx 0{,}198$, suy ra góc xấp xỉ $1{,}37$ radian — Đúng."
+      },
+      {
+        "phan": "II",
+        "so": 2,
+        "type": "tf",
+        "q": "Cho hàm số $y = x^3 - 3x^2 - 24x + 10$.",
+        "statements": [
+          {
+            "text": "Đạo hàm của hàm số đã cho là $y' = x^2 - 6x - 24$.",
+            "answer": false
+          },
+          {
+            "text": "Hàm số đã cho nghịch biến trên khoảng $(-2;\\ 4)$.",
+            "answer": true
+          },
+          {
+            "text": "Hàm số đã cho có giá trị cực đại bằng $-2$.",
+            "answer": false
+          },
+          {
+            "text": "Trên đoạn $[1;\\ 6]$, hàm số đã cho có giá trị nhỏ nhất bằng $-70$.",
+            "answer": true
+          }
+        ],
+        "giaiThich": "Đạo hàm đúng là $y' = 3x^2 - 6x - 24 = 3(x + 2)(x - 4)$. a) Sai vì thiếu hệ số $3$ ở số hạng $x^2$. b) Trên $(-2;\\ 4)$ ta có $y' < 0$ nên hàm số nghịch biến — Đúng. c) Hàm số đạt cực đại tại $x = -2$ với giá trị $y(-2) = 38$ (số $-2$ là hoành độ điểm cực đại, không phải giá trị cực đại) — Sai. d) Trên $[1;\\ 6]$: $y(1) = -16$, $y(4) = -70$, $y(6) = -26$ nên giá trị nhỏ nhất bằng $-70$ — Đúng."
+      },
+      {
+        "phan": "III",
+        "so": 1,
+        "type": "short",
+        "q": "Người ta tiến hành khảo sát ý kiến của khán giả về một bộ phim mới công chiếu. Người được khảo sát đánh giá bộ phim bằng cách cho điểm theo một số tiêu chí nêu trong phiếu điều tra và sau đó lấy tổng số điểm (thang điểm 100). Bảng thống kê ghép nhóm dưới đây trình bày kết quả khảo sát một nhóm khán giả:<div class=\"fig\"><table class=\"data-table\"><tr><th>Điểm đánh giá</th><td>[0; 20)</td><td>[20; 40)</td><td>[40; 60)</td><td>[60; 80)</td><td>[80; 100)</td></tr><tr><th>Số khán giả</th><td>5</td><td>11</td><td>19</td><td>15</td><td>9</td></tr></table></div>Khoảng tứ phân vị về điểm đánh giá của nhóm khán giả được khảo sát bằng bao nhiêu (làm tròn kết quả đến hàng phần mười)?",
+        "dapAn": "34,6",
+        "giaiThich": "Cỡ mẫu $n = 5 + 11 + 19 + 15 + 9 = 59$; tần số tích lũy là $5, 16, 35, 50, 59$. Tứ phân vị thứ nhất thuộc nhóm $[20;\\ 40)$: $Q_1 = 20 + \\dfrac{\\frac{59}{4} - 5}{11} \\cdot 20 \\approx 37{,}73$. Tứ phân vị thứ ba thuộc nhóm $[60;\\ 80)$: $Q_3 = 60 + \\dfrac{\\frac{3 \\cdot 59}{4} - 35}{15} \\cdot 20 \\approx 72{,}33$. Khoảng tứ phân vị $Q_3 - Q_1 \\approx 34{,}61$, làm tròn đến hàng phần mười được $34{,}6$."
+      },
+      {
+        "phan": "III",
+        "so": 2,
+        "type": "short",
+        "q": "Giá trị cực đại của hàm số $y = \\dfrac{x^2 - 2x + 5}{x - 1}$ bằng bao nhiêu?",
+        "dapAn": "-4",
+        "giaiThich": "Tập xác định $\\mathbb{R} \\setminus \\{1\\}$. $y' = \\dfrac{(2x - 2)(x - 1) - (x^2 - 2x + 5)}{(x - 1)^2} = \\dfrac{x^2 - 2x - 3}{(x - 1)^2} = \\dfrac{(x + 1)(x - 3)}{(x - 1)^2}$, bằng $0$ tại $x = -1$ và $x = 3$. Qua $x = -1$, $y'$ đổi dấu từ dương sang âm nên hàm số đạt cực đại tại $x = -1$, giá trị cực đại bằng $y(-1) = \\dfrac{1 + 2 + 5}{-2} = -4$."
+      },
+      {
+        "phan": "III",
+        "so": 3,
+        "type": "short",
+        "q": "Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật có $AB = 4$, $AD = 3$, cạnh bên $SA$ vuông góc mặt phẳng $(ABCD)$ và $SA = 5$. Tích vô hướng của $\\overrightarrow{SC}$ và $\\overrightarrow{BD}$ bằng bao nhiêu?",
+        "dapAn": "-7",
+        "giaiThich": "Đặt hệ trục với $A$ là gốc, $AB, AD, AS$ lần lượt theo ba trục: $S(0;\\ 0;\\ 5)$, $B(4;\\ 0;\\ 0)$, $C(4;\\ 3;\\ 0)$, $D(0;\\ 3;\\ 0)$. Khi đó $\\overrightarrow{SC} = (4;\\ 3;\\ -5)$ và $\\overrightarrow{BD} = (-4;\\ 3;\\ 0)$, nên $\\overrightarrow{SC} \\cdot \\overrightarrow{BD} = -16 + 9 + 0 = -7$."
+      },
+      {
+        "phan": "III",
+        "so": 4,
+        "type": "short",
+        "q": "Một cửa hàng nhập sầu riêng với giá nhập là 60 000 đồng/1kg và bán sầu riêng đó với giá bán là 110 000 đồng/1kg. Với giá bán này thì cửa hàng dự kiến bán được 80 kg. Cửa hàng quyết định giảm giá bán. Biết rằng nếu cửa hàng cứ giảm giá bán mỗi kg 5 000 đồng thì lượng sầu riêng bán được tăng thêm 20 kg. Hỏi cửa hàng trên nên bán sầu riêng với giá bao nhiêu nghìn đồng một kg để thu được lợi nhuận lớn nhất?",
+        "dapAn": "95",
+        "giaiThich": "Gọi $p$ (nghìn đồng) là giá bán mỗi kg sau khi giảm. Cứ giảm $5$ nghìn đồng thì bán thêm $20$ kg, tức giảm $1$ nghìn đồng thì bán thêm $4$ kg, nên lượng bán được là $80 + 4(110 - p) = 520 - 4p$ (kg). Lợi nhuận $L(p) = (p - 60)(520 - 4p) = -4p^2 + 760p - 31\\,200$ (nghìn đồng). $L'(p) = -8p + 760 = 0$ tại $p = 95$ và $L$ là parabol úp xuống nên lợi nhuận lớn nhất khi bán với giá $95$ nghìn đồng một kg."
+      },
+      {
+        "phan": "IV",
+        "so": 1,
+        "type": "essay",
+        "q": "Tìm điểm cực đại và điểm cực tiểu của đồ thị hàm số $y = -x^3 + 6x^2 - 9x + 2$.",
+        "dapAn": "Điểm cực tiểu $(1;\\ -2)$, điểm cực đại $(3;\\ 2)$.",
+        "giaiThich": "Tập xác định $\\mathbb{R}$. $y' = -3x^2 + 12x - 9 = -3(x - 1)(x - 3)$; $y' = 0$ tại $x = 1$ và $x = 3$. Dấu của $y'$: âm trên $(-\\infty;\\ 1)$, dương trên $(1;\\ 3)$, âm trên $(3;\\ +\\infty)$. Vậy hàm số đạt cực tiểu tại $x = 1$ với $y(1) = -2$ và đạt cực đại tại $x = 3$ với $y(3) = 2$. Điểm cực tiểu của đồ thị là $(1;\\ -2)$, điểm cực đại là $(3;\\ 2)$."
+      },
+      {
+        "phan": "IV",
+        "so": 2,
+        "type": "essay",
+        "q": "Trong không gian với hệ tọa độ $Oxyz$, cho tam giác $ABC$ có tọa độ các đỉnh là $A(1;\\ -1;\\ 0)$, $B(3;\\ 1;\\ 1)$ và $C(-3;\\ -6;\\ 3)$. Tính số đo $\\widehat{BAC}$ và diện tích tam giác $ABC$.",
+        "dapAn": "$\\widehat{BAC} = 135^\\circ$; $S_{ABC} = 7{,}5$ (đơn vị diện tích).",
+        "giaiThich": "$\\overrightarrow{AB} = (2;\\ 2;\\ 1)$ và $\\overrightarrow{AC} = (-4;\\ -5;\\ 3)$. Ta có $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = -8 - 10 + 3 = -15$, $|\\overrightarrow{AB}| = 3$, $|\\overrightarrow{AC}| = \\sqrt{16 + 25 + 9} = 5\\sqrt{2}$. Do đó $\\cos\\widehat{BAC} = \\dfrac{-15}{3 \\cdot 5\\sqrt{2}} = -\\dfrac{\\sqrt{2}}{2}$, suy ra $\\widehat{BAC} = 135^\\circ$. Diện tích: $S_{ABC} = \\dfrac{1}{2}|\\overrightarrow{AB}| \\cdot |\\overrightarrow{AC}| \\cdot \\sin 135^\\circ = \\dfrac{1}{2} \\cdot 3 \\cdot 5\\sqrt{2} \\cdot \\dfrac{\\sqrt{2}}{2} = 7{,}5$ (đơn vị diện tích)."
+      },
+      {
+        "phan": "IV",
+        "so": 3,
+        "type": "essay",
+        "q": "Một cơ sở sản xuất sản phẩm A, mỗi ngày sản xuất được không quá 20 sản phẩm. Giả sử chi phí sản xuất $x$ sản phẩm A được cho bởi hàm số $C(x) = x^3 - 10x^2 + 50x + 384$ (nghìn đồng). Biết chi phí bình quân (đơn vị: nghìn đồng) cho một sản phẩm là $G(x) = \\dfrac{C(x)}{x}$ với $1 \\le x \\le 20$. Chi phí bình quân nhỏ nhất cho một sản phẩm A là bao nhiêu nghìn đồng?",
+        "dapAn": "82 nghìn đồng (khi sản xuất 8 sản phẩm mỗi ngày).",
+        "giaiThich": "$G(x) = \\dfrac{x^3 - 10x^2 + 50x + 384}{x} = x^2 - 10x + 50 + \\dfrac{384}{x}$ với $1 \\le x \\le 20$. Đạo hàm $G'(x) = 2x - 10 - \\dfrac{384}{x^2} = \\dfrac{2x^3 - 10x^2 - 384}{x^2} = \\dfrac{2(x - 8)(x^2 + 3x + 24)}{x^2}$. Vì $x^2 + 3x + 24 > 0$ với mọi $x$ nên $G'(x) < 0$ khi $x < 8$ và $G'(x) > 0$ khi $x > 8$; $G$ nhỏ nhất tại $x = 8$. Giá trị nhỏ nhất $G(8) = 64 - 80 + 50 + 48 = 82$. Vậy chi phí bình quân nhỏ nhất cho một sản phẩm A là $82$ nghìn đồng, khi sản xuất $8$ sản phẩm mỗi ngày."
+      }
+    ]
+  },
+  // ===== Đề cuối HK1 Toán 12 – Sở GD&ĐT Hà Tĩnh (đề chính thức) =====
+  {
+    "id": "ha-tinh",
+    "title": "Đề cuối HK1 Toán 12 – Sở GD&ĐT Hà Tĩnh (đề chính thức)",
+    "moTa": "Sở GD&ĐT Hà Tĩnh · Kiểm tra cuối học kỳ I, năm học 2026–2027 · Đề chính thức",
+    "thoiGianPhut": 90,
+    "pdfDe": "",
+    "pdfDapAn": "",
+    "questions": [
+      {
+        "phan": "I",
+        "so": 1,
+        "type": "mcq",
+        "q": "Cho hàm số $y = f(x)$ có bảng biến thiên như hình vẽ.<div class=\"fig\"><table class=\"data-table\">\n<tr><th>x</th><td>−∞</td><td></td><td>−2</td><td></td><td>1</td><td></td><td>+∞</td></tr>\n<tr><th>f′(x)</th><td></td><td>+</td><td>0</td><td>−</td><td>0</td><td>+</td><td></td></tr>\n<tr><th>f(x)</th><td>−∞</td><td>↗</td><td>5</td><td>↘</td><td>−2</td><td>↗</td><td>+∞</td></tr>\n</table></div>Hàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+        "options": [
+          "$(-2;\\ 1)$",
+          "$(-\\infty;\\ -2)$",
+          "$(-2;\\ 5)$",
+          "$(1;\\ +\\infty)$"
+        ],
+        "answer": 0,
+        "giaiThich": "Trên khoảng $(-2;\\ 1)$ ta có $f'(x) < 0$ và mũi tên của $f(x)$ đi xuống từ $5$ xuống $-2$, nên hàm số nghịch biến trên khoảng này."
+      },
+      {
+        "phan": "I",
+        "so": 2,
+        "type": "mcq",
+        "q": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$, có bảng xét dấu của đạo hàm như hình vẽ dưới đây:<div class=\"fig\"><table class=\"data-table\">\n<tr><th>x</th><td>−∞</td><td></td><td>−3</td><td></td><td>1</td><td></td><td>3</td><td></td><td>+∞</td></tr>\n<tr><th>f′(x)</th><td></td><td>−</td><td>0</td><td>+</td><td>0</td><td>−</td><td>0</td><td>+</td><td></td></tr>\n</table></div>Số điểm cực tiểu của hàm số $y = f(x)$ là",
+        "options": [
+          "$3$",
+          "$4$",
+          "$2$",
+          "$1$"
+        ],
+        "answer": 2,
+        "giaiThich": "$f'(x)$ đổi dấu từ âm sang dương khi qua $x = -3$ và khi qua $x = 3$ (còn qua $x = 1$ đổi từ dương sang âm). Vì $f$ liên tục trên $\\mathbb{R}$ nên hàm số có hai điểm cực tiểu là $x = -3$ và $x = 3$."
+      },
+      {
+        "phan": "I",
+        "so": 3,
+        "type": "mcq",
+        "q": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[-2;\\ 4]$ và có đồ thị như hình vẽ dưới đây:<div class=\"fig\"><svg viewBox=\"0 0 340 260\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị trên đoạn từ âm 2 đến 4: bắt đầu tại điểm âm 2, 7, đi xuống điểm 1, âm 2, đi lên điểm 3, 2 rồi đi xuống điểm 4, âm 4\">\n<line x1=\"25\" y1=\"165\" x2=\"325\" y2=\"165\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"115\" y1=\"15\" x2=\"115\" y2=\"245\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<path d=\"M55,35 C85,80 120,150 145,202 C170,205 200,160 235,128 C265,128 285,180 295,240\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<circle cx=\"55\" cy=\"35\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"145\" cy=\"202\" r=\"4\" fill=\"#b91c1c\"/>\n<circle cx=\"235\" cy=\"128\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"295\" cy=\"240\" r=\"4\" fill=\"#b91c1c\"/>\n<line x1=\"55\" y1=\"35\" x2=\"55\" y2=\"165\" stroke=\"#94a3b8\" stroke-dasharray=\"4 4\"/>\n<line x1=\"295\" y1=\"165\" x2=\"295\" y2=\"240\" stroke=\"#94a3b8\" stroke-dasharray=\"4 4\"/>\n<text x=\"42\" y=\"185\" font-size=\"15\">-2</text><text x=\"100\" y=\"185\" font-size=\"15\">O</text>\n<text x=\"140\" y=\"185\" font-size=\"15\">1</text><text x=\"230\" y=\"185\" font-size=\"15\">3</text>\n<text x=\"290\" y=\"185\" font-size=\"15\">4</text>\n<text x=\"88\" y=\"40\" font-size=\"15\">7</text><text x=\"88\" y=\"133\" font-size=\"15\">2</text>\n<text x=\"82\" y=\"207\" font-size=\"15\">-2</text><text x=\"82\" y=\"245\" font-size=\"15\">-4</text>\n<text x=\"312\" y=\"158\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"123\" y=\"28\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>Giá trị nhỏ nhất của hàm số trên đoạn $[-2;\\ 4]$ bằng",
+        "options": [
+          "$-2$",
+          "$2$",
+          "$7$",
+          "$-4$"
+        ],
+        "answer": 3,
+        "giaiThich": "Điểm thấp nhất của đồ thị trên đoạn $[-2;\\ 4]$ là điểm cuối $(4;\\ -4)$ (thấp hơn cả điểm $(1;\\ -2)$), nên giá trị nhỏ nhất của hàm số bằng $-4$."
+      },
+      {
+        "phan": "I",
+        "so": 4,
+        "type": "mcq",
+        "q": "Đường tiệm cận đứng của đồ thị hàm số $y = \\dfrac{x^2 + 2x - 3}{x - 2}$ có phương trình là",
+        "options": [
+          "$y = 2$",
+          "$x = 2$",
+          "$x = -2$",
+          "$y = -2$"
+        ],
+        "answer": 1,
+        "giaiThich": "Khi $x \\to 2$ thì tử số tiến tới $2^2 + 2 \\cdot 2 - 3 = 5 \\ne 0$ còn mẫu số tiến tới $0$, nên $|y| \\to +\\infty$. Vậy tiệm cận đứng là đường thẳng $x = 2$."
+      },
+      {
+        "phan": "I",
+        "so": 5,
+        "type": "mcq",
+        "q": "Trong không gian $Oxyz$, cho điểm $N$ thỏa mãn $\\overrightarrow{ON} = \\vec{i} + 3\\vec{j} - 4\\vec{k}$. Tọa độ điểm $N$ là",
+        "options": [
+          "$N(1;\\ 3;\\ -4)$",
+          "$N(0;\\ 3;\\ -4)$",
+          "$N(-1;\\ -3;\\ 4)$",
+          "$N(1;\\ 3;\\ 4)$"
+        ],
+        "answer": 0,
+        "giaiThich": "Hệ số của $\\vec{i}, \\vec{j}, \\vec{k}$ lần lượt là hoành độ, tung độ, cao độ của $N$, nên $N(1;\\ 3;\\ -4)$."
+      },
+      {
+        "phan": "I",
+        "so": 6,
+        "type": "mcq",
+        "q": "Trong không gian $Oxyz$, cho vectơ $\\vec{a} = (1;\\ -2;\\ 3)$. Tọa độ của vectơ $2\\vec{a}$ là",
+        "options": [
+          "$(2;\\ 4;\\ 6)$",
+          "$(-2;\\ -4;\\ -6)$",
+          "$(-2;\\ 4;\\ -6)$",
+          "$(2;\\ -4;\\ 6)$"
+        ],
+        "answer": 3,
+        "giaiThich": "$2\\vec{a} = (2 \\cdot 1;\\ 2 \\cdot (-2);\\ 2 \\cdot 3) = (2;\\ -4;\\ 6)$."
+      },
+      {
+        "phan": "I",
+        "so": 7,
+        "type": "mcq",
+        "q": "Cho mẫu số liệu ghép nhóm có phương sai bằng $36$. Độ lệch chuẩn của mẫu số liệu ghép nhóm đó bằng",
+        "options": [
+          "$18$",
+          "$6$",
+          "$1296$",
+          "$72$"
+        ],
+        "answer": 1,
+        "giaiThich": "Độ lệch chuẩn là căn bậc hai số học của phương sai: $s = \\sqrt{36} = 6$."
+      },
+      {
+        "phan": "I",
+        "so": 8,
+        "type": "mcq",
+        "q": "Cho hàm số $y = \\dfrac{ax + b}{cx + d}$ với $ad - bc \\ne 0,\\ c \\ne 0$ có đồ thị như hình vẽ dưới đây:<div class=\"fig\"><svg viewBox=\"0 0 320 250\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm phân thức bậc nhất trên bậc nhất, tiệm cận đứng x bằng âm 1 và tiệm cận ngang y bằng âm 1 vẽ nét đứt\">\n<line x1=\"15\" y1=\"100\" x2=\"308\" y2=\"100\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"170\" y1=\"12\" x2=\"170\" y2=\"238\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"120\" y1=\"12\" x2=\"120\" y2=\"238\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"15\" y1=\"150\" x2=\"308\" y2=\"150\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<path d=\"M20,138 C60,142 100,160 116,235\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<path d=\"M124,15 C132,80 170,128 230,143 C262,148 290,149 306,149\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<text x=\"108\" y=\"122\" font-size=\"15\">-1</text><text x=\"156\" y=\"122\" font-size=\"15\">O</text>\n<text x=\"146\" y=\"155\" font-size=\"15\">-1</text>\n<text x=\"298\" y=\"92\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"178\" y=\"26\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>Đường tiệm cận ngang của đồ thị hàm số đã cho có phương trình là",
+        "options": [
+          "$x = 1$",
+          "$x = -1$",
+          "$y = 1$",
+          "$y = -1$"
+        ],
+        "answer": 3,
+        "giaiThich": "Khi $x \\to \\pm\\infty$, đồ thị tiến sát đường thẳng nằm ngang cắt trục $Oy$ tại điểm có tung độ $-1$. Tiệm cận ngang là đường thẳng $y = -1$ (còn $x = -1$ là tiệm cận đứng)."
+      },
+      {
+        "phan": "I",
+        "so": 9,
+        "type": "mcq",
+        "q": "Hàm số nào có đồ thị như hình vẽ dưới đây?<div class=\"fig\"><svg viewBox=\"0 0 320 260\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm bậc ba có điểm cực đại tại gốc tọa độ, đi qua điểm 1, âm 2 và điểm cực tiểu 2, âm 4\">\n<line x1=\"20\" y1=\"80\" x2=\"305\" y2=\"80\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"110\" y1=\"15\" x2=\"110\" y2=\"245\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<path d=\"M45,235 C70,150 92,95 110,80 C140,80 155,110 170,155 C185,200 200,215 220,215 C250,215 275,150 292,55\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<circle cx=\"110\" cy=\"80\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"165\" cy=\"148\" r=\"4\" fill=\"#b91c1c\"/>\n<circle cx=\"220\" cy=\"215\" r=\"4\" fill=\"#b91c1c\"/>\n<line x1=\"220\" y1=\"80\" x2=\"220\" y2=\"215\" stroke=\"#94a3b8\" stroke-dasharray=\"4 4\"/>\n<line x1=\"110\" y1=\"215\" x2=\"220\" y2=\"215\" stroke=\"#94a3b8\" stroke-dasharray=\"4 4\"/>\n<text x=\"96\" y=\"102\" font-size=\"15\">O</text><text x=\"160\" y=\"102\" font-size=\"15\">1</text>\n<text x=\"214\" y=\"102\" font-size=\"15\">2</text>\n<text x=\"84\" y=\"153\" font-size=\"15\">-2</text><text x=\"84\" y=\"220\" font-size=\"15\">-4</text>\n<text x=\"294\" y=\"72\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"118\" y=\"28\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>",
+        "options": [
+          "$y = \\dfrac{x + 3}{x + 1}$",
+          "$y = x^2 - 3x$",
+          "$y = x^3 - 3x^2$",
+          "$y = \\dfrac{x^2 + 3x + 2}{x - 1}$"
+        ],
+        "answer": 2,
+        "giaiThich": "Đồ thị liên tục trên $\\mathbb{R}$, có điểm cực đại tại gốc tọa độ $O$, đi qua $(1;\\ -2)$ và có điểm cực tiểu $(2;\\ -4)$ nên là đồ thị của một hàm bậc ba. Hàm số $y = x^3 - 3x^2$ có $y' = 3x^2 - 6x = 0$ tại $x = 0$ và $x = 2$, với $y(0) = 0$, $y(1) = -2$, $y(2) = -4$, phù hợp với hình vẽ."
+      },
+      {
+        "phan": "I",
+        "so": 10,
+        "type": "mcq",
+        "q": "Cho hình hộp $ABCD.A'B'C'D'$ (xem hình vẽ).<div class=\"fig\"><svg viewBox=\"0 0 340 250\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình hộp ABCD.A'B'C'D', đáy ABCD ở dưới, mặt trên A'B'C'D'\">\n<polygon points=\"80,200 240,200 295,150 135,150\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"80,80 240,80 295,30 135,30\" fill=\"rgba(82,183,136,.12)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"80\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"240\" y1=\"200\" x2=\"240\" y2=\"80\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"295\" y1=\"150\" x2=\"295\" y2=\"30\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"135\" y1=\"150\" x2=\"135\" y2=\"30\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"80\" y1=\"200\" x2=\"240\" y2=\"200\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"200\" x2=\"295\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<text x=\"62\" y=\"218\" font-size=\"16\">A</text><text x=\"244\" y=\"218\" font-size=\"16\">B</text>\n<text x=\"300\" y=\"156\" font-size=\"16\">C</text><text x=\"112\" y=\"146\" font-size=\"16\">D</text>\n<text x=\"56\" y=\"78\" font-size=\"16\">A′</text><text x=\"244\" y=\"78\" font-size=\"16\">B′</text>\n<text x=\"300\" y=\"34\" font-size=\"16\">C′</text><text x=\"110\" y=\"26\" font-size=\"16\">D′</text>\n</svg></div>Vectơ nào sau đây bằng vectơ $\\overrightarrow{AB}$?",
+        "options": [
+          "$\\overrightarrow{D'C'}$",
+          "$\\overrightarrow{AD}$",
+          "$\\overrightarrow{CD}$",
+          "$\\overrightarrow{BC}$"
+        ],
+        "answer": 0,
+        "giaiThich": "Trong hình hộp, $ABB'A'$ và $A'B'C'D'$ là các hình bình hành nên $\\overrightarrow{AB} = \\overrightarrow{A'B'} = \\overrightarrow{D'C'}$."
+      },
+      {
+        "phan": "I",
+        "so": 11,
+        "type": "mcq",
+        "q": "Trong không gian $Oxyz$, điểm nào sau đây thuộc trục $Oz$?",
+        "options": [
+          "$N(0;\\ 4;\\ 0)$",
+          "$P(3;\\ 0;\\ 0)$",
+          "$Q(0;\\ 4;\\ 5)$",
+          "$M(0;\\ 0;\\ 2)$"
+        ],
+        "answer": 3,
+        "giaiThich": "Điểm thuộc trục $Oz$ có hoành độ và tung độ đều bằng $0$. Trong các điểm đã cho chỉ có $M(0;\\ 0;\\ 2)$ thỏa mãn."
+      },
+      {
+        "phan": "I",
+        "so": 12,
+        "type": "mcq",
+        "q": "Sau khi khảo sát về thời gian tự học của $42$ học sinh trong một ngày, người ta thu được mẫu số liệu ghép nhóm như sau:<div class=\"fig\"><table class=\"data-table\"><tr><th>Thời gian (phút)</th><td>[0; 30)</td><td>[30; 60)</td><td>[60; 90)</td><td>[90; 120)</td><td>[120; 150)</td></tr><tr><th>Số học sinh</th><td>5</td><td>9</td><td>12</td><td>10</td><td>6</td></tr></table></div>Khoảng biến thiên của mẫu số liệu ghép nhóm đó bằng",
+        "options": [
+          "$120$",
+          "$30$",
+          "$150$",
+          "$12$"
+        ],
+        "answer": 2,
+        "giaiThich": "Nhóm đầu $[0;\\ 30)$ và nhóm cuối $[120;\\ 150)$ đều có số liệu nên khoảng biến thiên bằng $150 - 0 = 150$ (phút)."
+      },
+      {
+        "phan": "II",
+        "so": 1,
+        "type": "tf",
+        "q": "Cho hàm số $y = f(x) = x^3 - 3x^2 + 2$. Mỗi phát biểu sau là đúng hay sai?",
+        "statements": [
+          {
+            "text": "Tập xác định của hàm số đã cho là $\\mathbb{R}$.",
+            "answer": true
+          },
+          {
+            "text": "$f(2) = 0$.",
+            "answer": false
+          },
+          {
+            "text": "Hàm số đã cho nghịch biến trên khoảng $(0;\\ 2)$.",
+            "answer": true
+          },
+          {
+            "text": "Giá trị nhỏ nhất của hàm số đã cho trên đoạn $[1;\\ 3]$ bằng $0$.",
+            "answer": false
+          }
+        ],
+        "giaiThich": "a) Đúng: hàm đa thức xác định với mọi $x \\in \\mathbb{R}$. b) Sai: $f(2) = 8 - 12 + 2 = -2 \\ne 0$. c) Đúng: $f'(x) = 3x^2 - 6x = 3x(x - 2) < 0$ trên $(0;\\ 2)$ nên hàm số nghịch biến trên khoảng này. d) Sai: trên $[1;\\ 3]$ ta có $f(1) = 0$, $f(2) = -2$, $f(3) = 2$, nên giá trị nhỏ nhất bằng $-2$, không phải $0$."
+      },
+      {
+        "phan": "II",
+        "so": 2,
+        "type": "tf",
+        "q": "Trong không gian $Oxyz$, cho hình hộp chữ nhật $ABCD.A'B'C'D'$ có đỉnh $A$ trùng với gốc tọa độ $O$, các đỉnh $B$, $D$, $A'$ lần lượt nằm trên các tia $Ox$, $Oy$, $Oz$ và tọa độ các đỉnh $B(2;\\ 0;\\ 0)$, $D'(0;\\ 4;\\ 3)$ (xem hình vẽ).<div class=\"fig\"><svg viewBox=\"0 0 360 260\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình hộp chữ nhật ABCD.A'B'C'D' trong hệ trục Oxyz, A trùng gốc tọa độ, B trên tia Ox, D trên tia Oy, A' trên tia Oz\">\n<polygon points=\"90,205 240,205 305,155 155,155\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"90,85 240,85 305,35 155,35\" fill=\"rgba(82,183,136,.12)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"205\" x2=\"90\" y2=\"85\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"205\" x2=\"240\" y2=\"85\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"305\" y1=\"155\" x2=\"305\" y2=\"35\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"155\" y1=\"155\" x2=\"155\" y2=\"35\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"90\" y1=\"205\" x2=\"240\" y2=\"205\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"205\" x2=\"305\" y2=\"155\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"90\" y1=\"205\" x2=\"155\" y2=\"155\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<text x=\"52\" y=\"222\" font-size=\"15\">O ≡ A</text><text x=\"244\" y=\"222\" font-size=\"16\">B</text>\n<text x=\"310\" y=\"162\" font-size=\"16\">C</text><text x=\"128\" y=\"150\" font-size=\"16\">D</text>\n<text x=\"62\" y=\"82\" font-size=\"16\">A′</text><text x=\"244\" y=\"82\" font-size=\"16\">B′</text>\n<text x=\"310\" y=\"38\" font-size=\"16\">C′</text><text x=\"128\" y=\"30\" font-size=\"16\">D′</text>\n<text x=\"272\" y=\"232\" font-size=\"15\" font-style=\"italic\">x</text>\n<text x=\"322\" y=\"140\" font-size=\"15\" font-style=\"italic\">y</text>\n<text x=\"76\" y=\"45\" font-size=\"15\" font-style=\"italic\">z</text>\n</svg></div>Mỗi phát biểu sau là đúng hay sai?",
+        "statements": [
+          {
+            "text": "Tọa độ điểm $D$ là $(4;\\ 0;\\ 0)$.",
+            "answer": false
+          },
+          {
+            "text": "Tọa độ của vectơ $\\overrightarrow{BD'}$ là $(-2;\\ 4;\\ 3)$.",
+            "answer": true
+          },
+          {
+            "text": "Tọa độ trung điểm của đoạn thẳng $BD'$ là $\\left(1;\\ 2;\\ \\dfrac{3}{2}\\right)$.",
+            "answer": true
+          },
+          {
+            "text": "Độ dài đoạn $AC'$ bằng $\\sqrt{29}$.",
+            "answer": true
+          }
+        ],
+        "giaiThich": "a) Sai: $D$ là hình chiếu của $D'(0;\\ 4;\\ 3)$ lên trục $Oy$ nên $D(0;\\ 4;\\ 0)$, không phải $(4;\\ 0;\\ 0)$. b) Đúng: $\\overrightarrow{BD'} = (0 - 2;\\ 4 - 0;\\ 3 - 0) = (-2;\\ 4;\\ 3)$. c) Đúng: trung điểm của $BD'$ là $\\left(\\dfrac{2 + 0}{2};\\ \\dfrac{0 + 4}{2};\\ \\dfrac{0 + 3}{2}\\right) = \\left(1;\\ 2;\\ \\dfrac{3}{2}\\right)$. d) Đúng: $C'(2;\\ 4;\\ 3)$ và $A \\equiv O$ nên $AC' = \\sqrt{2^2 + 4^2 + 3^2} = \\sqrt{29}$."
+      },
+      {
+        "phan": "III",
+        "so": 1,
+        "type": "short",
+        "q": "Thời gian sử dụng mạng xã hội trong một ngày của $42$ học sinh được thống kê theo bảng ghép nhóm sau:<div class=\"fig\"><table class=\"data-table\"><tr><th>Thời gian sử dụng (phút)</th><td>[20; 25)</td><td>[25; 30)</td><td>[30; 35)</td><td>[35; 40)</td><td>[40; 45)</td></tr><tr><th>Số học sinh</th><td>5</td><td>8</td><td>15</td><td>8</td><td>6</td></tr></table></div>Tính khoảng tứ phân vị của mẫu số liệu ghép nhóm trên.",
+        "dapAn": "8,75",
+        "giaiThich": "Cỡ mẫu $n = 42$; tần số tích lũy của các nhóm lần lượt là $5, 13, 28, 36, 42$. Vì $\\dfrac{n}{4} = 10{,}5$ thuộc nhóm $[25;\\ 30)$ nên $Q_1 = 25 + \\dfrac{10{,}5 - 5}{8} \\cdot 5 = 28{,}4375$. Vì $\\dfrac{3n}{4} = 31{,}5$ thuộc nhóm $[35;\\ 40)$ nên $Q_3 = 35 + \\dfrac{31{,}5 - 28}{8} \\cdot 5 = 37{,}1875$. Khoảng tứ phân vị bằng $Q_3 - Q_1 = 8{,}75$ (phút)."
+      },
+      {
+        "phan": "III",
+        "so": 2,
+        "type": "short",
+        "q": "Một nhà máy sản xuất $x$ sản phẩm trong một ngày $(x \\in \\mathbb{N}^*,\\ x \\le 200)$ với tổng chi phí là $C(x) = 0{,}01x^3 - 0{,}95x^2 + 30x + 1\\,000$ (nghìn đồng) và giá bán mỗi sản phẩm là $p(x) = 150 - 0{,}5x$ (nghìn đồng). Giả sử toàn bộ sản phẩm sản xuất ra đều bán hết. Lợi nhuận lớn nhất mà nhà máy đạt được trong một ngày là bao nhiêu nghìn đồng?",
+        "dapAn": "6360",
+        "giaiThich": "Doanh thu khi bán hết $x$ sản phẩm là $x \\cdot p(x) = 150x - 0{,}5x^2$ (nghìn đồng). Lợi nhuận $P(x) = 150x - 0{,}5x^2 - C(x) = -0{,}01x^3 + 0{,}45x^2 + 120x - 1000$. Ta có $P'(x) = -0{,}03x^2 + 0{,}9x + 120 = -0{,}03(x - 80)(x + 50)$, bằng $0$ tại $x = 80$ (nghiệm $x = -50$ bị loại). $P'$ dương khi $x < 80$ và âm khi $x > 80$ nên $P$ đạt giá trị lớn nhất tại $x = 80$: $P(80) = 6360$ nghìn đồng."
+      },
+      {
+        "phan": "III",
+        "so": 3,
+        "type": "short",
+        "q": "Một khối đồ chơi có dạng khối lăng trụ $ABC.A'B'C'$ với đáy $ABC$ là tam giác vuông cân tại $A$, cạnh bên $AA' = 25$ cm và hình chiếu vuông góc của đỉnh $A'$ lên mặt phẳng $(ABC)$ trùng với trung điểm $M$ của đoạn thẳng $BC$. Thể tích lớn nhất của khối đồ chơi bằng bao nhiêu $\\text{cm}^3$? (Không làm tròn các kết quả phép tính trung gian, chỉ làm tròn kết quả cuối cùng đến hàng đơn vị).",
+        "dapAn": "6014",
+        "giaiThich": "Đặt $AB = AC = a$ (cm), $a > 0$. Tam giác $ABC$ vuông cân tại $A$ có $M$ là trung điểm của $BC$ nên $AM = \\dfrac{BC}{2} = \\dfrac{a\\sqrt{2}}{2}$ và diện tích đáy $S_{ABC} = \\dfrac{a^2}{2}$. Vì $A'M \\perp (ABC)$ nên tam giác $AA'M$ vuông tại $M$: chiều cao của lăng trụ là $A'M = \\sqrt{AA'^2 - AM^2} = \\sqrt{625 - \\dfrac{a^2}{2}}$. Thể tích $V(a) = \\dfrac{a^2}{2}\\sqrt{625 - \\dfrac{a^2}{2}}$. Đặt $t = a^2$ thì $V^2 = \\dfrac{t^2}{4}\\left(625 - \\dfrac{t}{2}\\right)$; đạo hàm theo $t$ bằng $0$ khi $t = \\dfrac{2500}{3}$, tức $a = \\dfrac{50}{\\sqrt{3}}$ và $A'M = \\dfrac{25}{\\sqrt{3}}$. Khi đó $V$ lớn nhất bằng $\\dfrac{31250}{3\\sqrt{3}} \\approx 6014{,}07$, làm tròn đến hàng đơn vị là $6014$ $\\text{cm}^3$."
+      },
+      {
+        "phan": "III",
+        "so": 4,
+        "type": "short",
+        "q": "Trong không gian $Oxyz$, đơn vị trên mỗi trục là mét, một tấm tròn có chất liệu chắn các tín hiệu sóng giữa các flycam được mô hình hóa nằm trên mặt phẳng tọa độ $(Oxy)$, có tâm là gốc tọa độ $O$ và bán kính $r = 6$. Ở cùng một thời điểm, flycam thứ nhất bắt đầu chuyển động từ điểm $A(2;\\ -16;\\ -3)$ với vectơ vận tốc $\\vec{u} = (0;\\ 2;\\ 0)$ và flycam thứ hai bắt đầu chuyển động từ điểm $B(26;\\ 0;\\ 3)$ với vectơ vận tốc $\\vec{v} = (-2;\\ 0;\\ 0)$. Biết đơn vị của các vận tốc là m/s (xem hình vẽ).<div class=\"fig\"><svg viewBox=\"0 0 360 260\" class=\"svg-fig\" role=\"img\" aria-label=\"Tấm tròn nằm trên mặt phẳng Oxy, tâm O bán kính 6; flycam thứ nhất ở dưới mặt phẳng, flycam thứ hai ở phía trên\">\n<polygon points=\"45,175 315,175 345,115 75,115\" fill=\"rgba(82,183,136,.12)\" stroke=\"#94a3b8\"/>\n<ellipse cx=\"180\" cy=\"145\" rx=\"62\" ry=\"20\" fill=\"rgba(185,28,28,.18)\" stroke=\"#b91c1c\" stroke-width=\"2\"/>\n<line x1=\"180\" y1=\"145\" x2=\"242\" y2=\"145\" stroke=\"#b91c1c\" stroke-dasharray=\"4 4\"/>\n<circle cx=\"180\" cy=\"145\" r=\"3.5\" fill=\"#b91c1c\"/>\n<line x1=\"105\" y1=\"225\" x2=\"105\" y2=\"160\" stroke=\"#334155\" stroke-dasharray=\"4 4\"/>\n<line x1=\"285\" y1=\"55\" x2=\"285\" y2=\"130\" stroke=\"#334155\" stroke-dasharray=\"4 4\"/>\n<circle cx=\"105\" cy=\"228\" r=\"6\" fill=\"#16796f\"/><circle cx=\"285\" cy=\"52\" r=\"6\" fill=\"#16796f\"/>\n<line x1=\"105\" y1=\"228\" x2=\"105\" y2=\"195\" stroke=\"#16796f\" stroke-width=\"2.5\"/>\n<line x1=\"285\" y1=\"52\" x2=\"252\" y2=\"52\" stroke=\"#16796f\" stroke-width=\"2.5\"/>\n<text x=\"82\" y=\"248\" font-size=\"15\">A (flycam 1)</text>\n<text x=\"248\" y=\"38\" font-size=\"15\">B (flycam 2)</text>\n<text x=\"172\" y=\"136\" font-size=\"15\">O</text><text x=\"206\" y=\"140\" font-size=\"14\">r = 6</text>\n<text x=\"52\" y=\"112\" font-size=\"14\">(Oxy)</text>\n</svg></div>Khoảng thời gian hai flycam không nhận được tín hiệu sóng của nhau là bao nhiêu giây? Cho rằng hai flycam chỉ truyền tín hiệu sóng theo đường thẳng và thời gian không nhận được tín hiệu của nhau chỉ xét khi bị chắn bởi tấm tròn nói trên.",
+        "dapAn": "6",
+        "giaiThich": "Sau $t$ giây $(t \\ge 0)$, flycam thứ nhất ở vị trí $M(2;\\ -16 + 2t;\\ -3)$, flycam thứ hai ở vị trí $N(26 - 2t;\\ 0;\\ 3)$. Hai điểm này nằm về hai phía của mặt phẳng $(Oxy)$ và có cao độ đối nhau ($-3$ và $3$) nên đoạn thẳng $MN$ cắt $(Oxy)$ tại trung điểm của nó: $I(14 - t;\\ t - 8;\\ 0)$. Hai flycam không nhận được tín hiệu của nhau khi $I$ thuộc tấm tròn, tức là $OI \\le 6$: $(14 - t)^2 + (t - 8)^2 \\le 36 \\Leftrightarrow t^2 - 22t + 112 \\le 0 \\Leftrightarrow 8 \\le t \\le 14$. Khoảng thời gian không nhận được tín hiệu là $14 - 8 = 6$ giây."
+      },
+      {
+        "phan": "IV",
+        "so": 1,
+        "type": "essay",
+        "q": "Tìm tọa độ điểm cực tiểu của đồ thị hàm số $y = f(x) = \\dfrac{x^2 - 2x + 2}{x - 1}$.",
+        "dapAn": "Điểm cực tiểu là $(2;\\ 2)$.",
+        "giaiThich": "Tập xác định: $\\mathbb{R} \\setminus \\{1\\}$. Ta có $f(x) = x - 1 + \\dfrac{1}{x - 1}$ nên $f'(x) = 1 - \\dfrac{1}{(x - 1)^2} = \\dfrac{x(x - 2)}{(x - 1)^2}$. $f'(x) = 0$ khi $x = 0$ hoặc $x = 2$; $f'(x) > 0$ khi $x < 0$ hoặc $x > 2$, $f'(x) < 0$ khi $0 < x < 1$ hoặc $1 < x < 2$. Qua $x = 2$, $f'$ đổi dấu từ âm sang dương nên hàm số đạt cực tiểu tại $x = 2$, với $f(2) = 2$. Vậy điểm cực tiểu của đồ thị hàm số là $(2;\\ 2)$."
+      },
+      {
+        "phan": "IV",
+        "so": 2,
+        "type": "essay",
+        "q": "Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(3;\\ -1;\\ 2)$, $B(2;\\ 0;\\ -3)$ và $C(4;\\ 4;\\ 3)$.<br>a) Tính tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{AC}$.<br>b) Tìm tọa độ điểm $D$ sao cho tứ giác $ABDC$ là hình thoi.",
+        "dapAn": "a) $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = -1$. b) $D(3;\\ 5;\\ -2)$.",
+        "giaiThich": "a) $\\overrightarrow{AB} = (-1;\\ 1;\\ -5)$, $\\overrightarrow{AC} = (1;\\ 5;\\ 1)$ nên $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = -1 \\cdot 1 + 1 \\cdot 5 + (-5) \\cdot 1 = -1$.<br>b) Ta có $AB = \\sqrt{1 + 1 + 25} = \\sqrt{27}$ và $AC = \\sqrt{1 + 25 + 1} = \\sqrt{27}$, nên $AB = AC$. Do đó tứ giác $ABDC$ là hình thoi khi và chỉ khi nó là hình bình hành, tức là $\\overrightarrow{AB} = \\overrightarrow{CD}$. Gọi $D(x;\\ y;\\ z)$ thì $\\overrightarrow{CD} = (x - 4;\\ y - 4;\\ z - 3) = (-1;\\ 1;\\ -5)$, suy ra $x = 3$, $y = 5$, $z = -2$. Vậy $D(3;\\ 5;\\ -2)$."
+      },
+      {
+        "phan": "IV",
+        "so": 3,
+        "type": "essay",
+        "q": "Một người cứu hộ đứng tại điểm $A$ trên bãi cát, cách mép nước $15$ m (mép nước được coi là đường thẳng $\\Delta$). Một người gặp nạn trên biển ở điểm $B$, cách mép nước $24$ m (cho rằng người gặp nạn không dịch chuyển trong quá trình cứu hộ). Gọi $H$, $K$ lần lượt là hình chiếu của $A$, $B$ trên đường thẳng $\\Delta$, biết $HK = 27$ m. Người cứu hộ chạy trên cát với vận tốc trung bình $5$ m/s đến điểm $M$ trên đoạn $HK$ rồi bơi thẳng đến $B$ với vận tốc trung bình $1{,}75$ m/s (tham khảo hình vẽ).<div class=\"fig\"><svg viewBox=\"0 0 360 250\" class=\"svg-fig\" role=\"img\" aria-label=\"Người cứu hộ ở A trên bãi cát cách mép nước 15 mét, chạy đến M trên mép nước rồi bơi đến B cách mép nước 24 mét; H, K là hình chiếu của A, B trên mép nước\">\n<rect x=\"0\" y=\"0\" width=\"360\" height=\"118\" fill=\"rgba(245,158,11,.14)\"/>\n<rect x=\"0\" y=\"118\" width=\"360\" height=\"132\" fill=\"rgba(47,109,179,.16)\"/>\n<line x1=\"15\" y1=\"118\" x2=\"345\" y2=\"118\" stroke=\"#2f6db3\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"58\" x2=\"80\" y2=\"118\" stroke=\"#94a3b8\" stroke-dasharray=\"4 4\"/>\n<line x1=\"290\" y1=\"118\" x2=\"290\" y2=\"214\" stroke=\"#94a3b8\" stroke-dasharray=\"4 4\"/>\n<line x1=\"80\" y1=\"58\" x2=\"235\" y2=\"118\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n<line x1=\"235\" y1=\"118\" x2=\"290\" y2=\"214\" stroke=\"#b91c1c\" stroke-width=\"2.5\" stroke-dasharray=\"6 4\"/>\n<circle cx=\"80\" cy=\"58\" r=\"5\" fill=\"#16796f\"/><circle cx=\"290\" cy=\"214\" r=\"5\" fill=\"#b91c1c\"/>\n<circle cx=\"235\" cy=\"118\" r=\"5\" fill=\"#b91c1c\"/>\n<circle cx=\"80\" cy=\"118\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"290\" cy=\"118\" r=\"3.5\" fill=\"#334155\"/>\n<text x=\"66\" y=\"48\" font-size=\"16\">A</text><text x=\"296\" y=\"218\" font-size=\"16\">B</text>\n<text x=\"228\" y=\"108\" font-size=\"16\">M</text><text x=\"72\" y=\"140\" font-size=\"15\">H</text>\n<text x=\"284\" y=\"140\" font-size=\"15\">K</text>\n<text x=\"318\" y=\"110\" font-size=\"15\">Δ</text>\n<text x=\"20\" y=\"30\" font-size=\"14\">bãi cát</text><text x=\"20\" y=\"238\" font-size=\"14\">biển</text>\n<text x=\"86\" y=\"92\" font-size=\"14\">15 m</text><text x=\"296\" y=\"172\" font-size=\"14\">24 m</text>\n</svg></div>Thời gian ngắn nhất để người cứu hộ đến chỗ người gặp nạn là bao nhiêu giây?",
+        "dapAn": "Thời gian ngắn nhất là $\\dfrac{135}{7}$ giây (khoảng $19{,}3$ giây), khi $M$ cách $H$ một khoảng $20$ m.",
+        "giaiThich": "Đặt $HM = x$ (m), $0 \\le x \\le 27$. Khi đó $AM = \\sqrt{x^2 + 15^2}$ và $MB = \\sqrt{(27 - x)^2 + 24^2}$. Thời gian để người cứu hộ đến chỗ người gặp nạn (giây) là $T(x) = \\dfrac{\\sqrt{x^2 + 225}}{5} + \\dfrac{\\sqrt{(27 - x)^2 + 576}}{1{,}75}$. Ta có $T'(x) = \\dfrac{x}{5\\sqrt{x^2 + 225}} - \\dfrac{27 - x}{1{,}75\\sqrt{(27 - x)^2 + 576}}$. Trên đoạn $[0;\\ 27]$, khi $x$ tăng thì số hạng thứ nhất tăng còn số hạng bị trừ giảm, nên $T'$ đồng biến và phương trình $T'(x) = 0$ có nhiều nhất một nghiệm. Với $x = 20$: $AM = \\sqrt{400 + 225} = 25$ và $MB = \\sqrt{49 + 576} = 25$, nên $T'(20) = \\dfrac{20}{5 \\cdot 25} - \\dfrac{7}{1{,}75 \\cdot 25} = 0{,}16 - 0{,}16 = 0$. Suy ra $T'(x) < 0$ khi $x < 20$ và $T'(x) > 0$ khi $x > 20$, nên $T$ đạt giá trị nhỏ nhất tại $x = 20$: $T(20) = \\dfrac{25}{5} + \\dfrac{25}{1{,}75} = 5 + \\dfrac{100}{7} = \\dfrac{135}{7}$ (giây). Vậy thời gian ngắn nhất là $\\dfrac{135}{7}$ giây, khoảng $19{,}3$ giây, khi $M$ cách $H$ một khoảng $20$ m."
+      }
+    ]
+  },
+  // ===== Đề cuối HK1 Toán 12 – Sở GD&ĐT Lạng Sơn (mã 255) =====
+  {
+    "id": "lang-son-255",
+    "title": "Đề cuối HK1 Toán 12 – Sở GD&ĐT Lạng Sơn (mã 255)",
+    "moTa": "Sở GD&ĐT Lạng Sơn · Kiểm tra cuối học kỳ I, năm học 2026–2027 · Mã đề 255",
+    "thoiGianPhut": 90,
+    "pdfDe": "lang-son-de-255.pdf",
+    "pdfDapAn": "",
+    "questions": [
+      {
+        "phan": "I",
+        "so": 1,
+        "type": "mcq",
+        "q": "Đường tiệm cận xiên của đồ thị hàm số $y = \\dfrac{x^2 - 3x + 5}{x - 1}$ là đường thẳng có phương trình nào dưới đây?",
+        "options": [
+          "$y = x - 2$",
+          "$y = x - 3$",
+          "$y = x + 1$",
+          "$y = x + 2$"
+        ],
+        "answer": 0,
+        "giaiThich": "Chia tử cho mẫu: $y = x - 2 + \\dfrac{3}{x - 1}$. Khi $x \\to \\pm\\infty$, phần $\\dfrac{3}{x-1} \\to 0$ nên đồ thị tiệm cận với đường thẳng $y = x - 2$."
+      },
+      {
+        "phan": "I",
+        "so": 2,
+        "type": "mcq",
+        "q": "Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $M(2;\\ -3;\\ 5)$ trên mặt phẳng tọa độ $(Oxy)$ có tọa độ là",
+        "options": [
+          "$(2;\\ -3;\\ 0)$",
+          "$(2;\\ 0;\\ 5)$",
+          "$(0;\\ -3;\\ 5)$",
+          "$(0;\\ 0;\\ 5)$"
+        ],
+        "answer": 0,
+        "giaiThich": "Chiếu vuông góc xuống $(Oxy)$ giữ nguyên hoành độ, tung độ và thay cao độ bằng $0$, được $(2;\\ -3;\\ 0)$."
+      },
+      {
+        "phan": "I",
+        "so": 3,
+        "type": "mcq",
+        "q": "Bảng sau thống kê chiều cao (đơn vị: cm) của $35$ học sinh lớp 12A:<div class=\"fig\"><table class=\"data-table\"><tr><th>Chiều cao (cm)</th><td>[150; 155)</td><td>[155; 160)</td><td>[160; 165)</td><td>[165; 170)</td><td>[170; 175)</td></tr><tr><th>Số học sinh</th><td>4</td><td>8</td><td>12</td><td>7</td><td>4</td></tr></table></div>Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng bao nhiêu?",
+        "options": [
+          "$5$ cm",
+          "$15$ cm",
+          "$20$ cm",
+          "$25$ cm"
+        ],
+        "answer": 3,
+        "giaiThich": "Khoảng biến thiên bằng đầu mút phải của nhóm cuối trừ đầu mút trái của nhóm đầu: $175 - 150 = 25$ cm."
+      },
+      {
+        "phan": "I",
+        "so": 4,
+        "type": "mcq",
+        "q": "Đường cong trong hình vẽ là đồ thị của hàm số nào dưới đây?<div class=\"fig\"><svg viewBox=\"0 0 320 240\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm bậc ba có cực đại tại điểm âm 1, 3, cực tiểu tại điểm 1, âm 1, cắt trục tung tại 1\">\n<line x1=\"20\" y1=\"140\" x2=\"305\" y2=\"140\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"160\" y1=\"12\" x2=\"160\" y2=\"228\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<path d=\"M62,222 C88,160 100,62 118,60 C138,58 148,96 160,112 C172,128 182,166 202,168 C222,170 240,95 262,28\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<line x1=\"118\" y1=\"60\" x2=\"118\" y2=\"140\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"160\" y1=\"60\" x2=\"118\" y2=\"60\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"202\" y1=\"168\" x2=\"202\" y2=\"140\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"160\" y1=\"168\" x2=\"202\" y2=\"168\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<circle cx=\"118\" cy=\"60\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"202\" cy=\"168\" r=\"4\" fill=\"#b91c1c\"/>\n<circle cx=\"160\" cy=\"112\" r=\"3.5\" fill=\"#334155\"/>\n<text x=\"106\" y=\"162\" font-size=\"15\">-1</text><text x=\"146\" y=\"162\" font-size=\"15\">O</text>\n<text x=\"198\" y=\"162\" font-size=\"15\">1</text>\n<text x=\"140\" y=\"66\" font-size=\"15\">3</text><text x=\"142\" y=\"118\" font-size=\"15\">1</text>\n<text x=\"140\" y=\"174\" font-size=\"15\">-1</text>\n<text x=\"298\" y=\"132\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"168\" y=\"26\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>",
+        "options": [
+          "$y = x^2 - 2x + 1$",
+          "$y = x^3 - 3x + 1$",
+          "$y = -x^3 + 3x + 1$",
+          "$y = \\dfrac{2x + 1}{x + 1}$"
+        ],
+        "answer": 1,
+        "giaiThich": "Đồ thị có hai điểm cực trị nên là hàm bậc ba; nhánh phải đi lên nên hệ số của $x^3$ dương. Hàm $y = x^3 - 3x + 1$ có cực đại $(-1;\\ 3)$, cực tiểu $(1;\\ -1)$ và cắt trục tung tại $1$, đúng như hình."
+      },
+      {
+        "phan": "I",
+        "so": 5,
+        "type": "mcq",
+        "q": "Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và có bảng biến thiên như sau:<div class=\"fig\"><table class=\"data-table\">\n<tr><th>x</th><td>−∞</td><td></td><td>−1</td><td></td><td>2</td><td></td><td>+∞</td></tr>\n<tr><th>f′(x)</th><td></td><td>+</td><td>0</td><td>−</td><td>0</td><td>+</td><td></td></tr>\n<tr><th>f(x)</th><td>−∞</td><td>↗</td><td>4</td><td>↘</td><td>−3</td><td>↗</td><td>+∞</td></tr>\n</table></div>Hàm số đã cho nghịch biến trên khoảng nào dưới đây?",
+        "options": [
+          "$(-3;\\ 4)$",
+          "$(2;\\ +\\infty)$",
+          "$(-1;\\ 2)$",
+          "$(-\\infty;\\ -1)$"
+        ],
+        "answer": 2,
+        "giaiThich": "Trên khoảng $(-1;\\ 2)$ ta có $f'(x) < 0$ (mũi tên đi xuống từ $4$ xuống $-3$) nên hàm số nghịch biến trên khoảng này."
+      },
+      {
+        "phan": "I",
+        "so": 6,
+        "type": "mcq",
+        "q": "Thời gian (đơn vị: phút) tự đọc sách mỗi ngày của $20$ học sinh trong một câu lạc bộ được thống kê ở bảng sau:<div class=\"fig\"><table class=\"data-table\"><tr><th>Thời gian (phút)</th><td>[10; 14)</td><td>[14; 18)</td><td>[18; 22)</td><td>[22; 26)</td></tr><tr><th>Số học sinh</th><td>3</td><td>6</td><td>9</td><td>2</td></tr></table></div>Phương sai của mẫu số liệu ghép nhóm trên bằng bao nhiêu?",
+        "options": [
+          "$16$",
+          "$14$",
+          "$12$",
+          "$18$"
+        ],
+        "answer": 2,
+        "giaiThich": "Giá trị đại diện của các nhóm là $12;\\ 16;\\ 20;\\ 24$, số trung bình $\\overline{x} = \\dfrac{3 \\cdot 12 + 6 \\cdot 16 + 9 \\cdot 20 + 2 \\cdot 24}{20} = 18$. Phương sai $s^2 = \\dfrac{3(12-18)^2 + 6(16-18)^2 + 9(20-18)^2 + 2(24-18)^2}{20} = \\dfrac{240}{20} = 12$."
+      },
+      {
+        "phan": "I",
+        "so": 7,
+        "type": "mcq",
+        "q": "Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(1;\\ -2;\\ 3)$, $B(2;\\ 0;\\ -1)$ và $C(3;\\ 5;\\ 1)$. Tọa độ trọng tâm $G$ của tam giác $ABC$ là",
+        "options": [
+          "$(2;\\ 1;\\ 1)$",
+          "$(6;\\ 3;\\ 3)$",
+          "$(3;\\ 1;\\ 1)$",
+          "$(2;\\ -1;\\ 1)$"
+        ],
+        "answer": 0,
+        "giaiThich": "Tọa độ trọng tâm là trung bình cộng tọa độ ba đỉnh: $G\\left(\\dfrac{1+2+3}{3};\\ \\dfrac{-2+0+5}{3};\\ \\dfrac{3-1+1}{3}\\right) = (2;\\ 1;\\ 1)$."
+      },
+      {
+        "phan": "I",
+        "so": 8,
+        "type": "mcq",
+        "q": "Cho hình hộp $ABCD.A'B'C'D'$ (hình vẽ). Tổng ba vectơ $\\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$ bằng vectơ nào dưới đây?<div class=\"fig\"><svg viewBox=\"0 0 340 250\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình hộp ABCD.A'B'C'D', đáy ABCD ở dưới, đỉnh A bị che khuất\">\n<polygon points=\"80,200 245,200 300,150 135,150\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"80,80 245,80 300,30 135,30\" fill=\"rgba(82,183,136,.12)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"80\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"245\" y1=\"200\" x2=\"245\" y2=\"80\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"300\" y1=\"150\" x2=\"300\" y2=\"30\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"135\" y1=\"150\" x2=\"135\" y2=\"30\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"200\" x2=\"245\" y2=\"200\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"200\" x2=\"300\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2\"/>\n\n<text x=\"62\" y=\"218\" font-size=\"16\">A</text><text x=\"248\" y=\"218\" font-size=\"16\">B</text>\n<text x=\"306\" y=\"156\" font-size=\"16\">C</text><text x=\"112\" y=\"146\" font-size=\"16\">D</text>\n<text x=\"56\" y=\"78\" font-size=\"16\">A′</text><text x=\"248\" y=\"78\" font-size=\"16\">B′</text>\n<text x=\"306\" y=\"34\" font-size=\"16\">C′</text><text x=\"112\" y=\"26\" font-size=\"16\">D′</text>\n</svg></div>",
+        "options": [
+          "$\\overrightarrow{CA'}$",
+          "$\\overrightarrow{BD'}$",
+          "$\\overrightarrow{AC}$",
+          "$\\overrightarrow{AC'}$"
+        ],
+        "answer": 3,
+        "giaiThich": "Theo quy tắc hình hộp, tổng ba vectơ cạnh xuất phát từ $A$ bằng vectơ đường chéo $\\overrightarrow{AC'}$ của hình hộp."
+      },
+      {
+        "phan": "I",
+        "so": 9,
+        "type": "mcq",
+        "q": "Đường tiệm cận ngang của đồ thị hàm số $y = \\dfrac{2x - 1}{x + 1}$ là đường thẳng có phương trình nào dưới đây?",
+        "options": [
+          "$x = -1$",
+          "$y = -1$",
+          "$y = -2$",
+          "$y = 2$"
+        ],
+        "answer": 3,
+        "giaiThich": "$\\lim\\limits_{x \\to \\pm\\infty} \\dfrac{2x - 1}{x + 1} = 2$ nên tiệm cận ngang là $y = 2$ (còn $x = -1$ là tiệm cận đứng)."
+      },
+      {
+        "phan": "I",
+        "so": 10,
+        "type": "mcq",
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $3$ (hình vẽ). Giá trị của tích vô hướng $\\overrightarrow{AB} \\cdot \\overrightarrow{A'C'}$ bằng bao nhiêu?<div class=\"fig\"><svg viewBox=\"0 0 340 250\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình lập phương ABCD.A'B'C'D' có vẽ đường chéo A'C' của mặt trên\">\n<polygon points=\"80,200 245,200 300,150 135,150\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"80,80 245,80 300,30 135,30\" fill=\"rgba(82,183,136,.12)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"80\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"245\" y1=\"200\" x2=\"245\" y2=\"80\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"300\" y1=\"150\" x2=\"300\" y2=\"30\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"135\" y1=\"150\" x2=\"135\" y2=\"30\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"200\" x2=\"245\" y2=\"200\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"200\" x2=\"300\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"80\" x2=\"300\" y2=\"30\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n<text x=\"62\" y=\"218\" font-size=\"16\">A</text><text x=\"248\" y=\"218\" font-size=\"16\">B</text>\n<text x=\"306\" y=\"156\" font-size=\"16\">C</text><text x=\"112\" y=\"146\" font-size=\"16\">D</text>\n<text x=\"56\" y=\"78\" font-size=\"16\">A′</text><text x=\"248\" y=\"78\" font-size=\"16\">B′</text>\n<text x=\"306\" y=\"34\" font-size=\"16\">C′</text><text x=\"112\" y=\"26\" font-size=\"16\">D′</text>\n</svg></div>",
+        "options": [
+          "$9\\sqrt{2}$",
+          "$18$",
+          "$9$",
+          "$\\dfrac{9\\sqrt{2}}{2}$"
+        ],
+        "answer": 2,
+        "giaiThich": "Vì $\\overrightarrow{A'C'} = \\overrightarrow{AC} = \\overrightarrow{AB} + \\overrightarrow{AD}$ và $\\overrightarrow{AB} \\perp \\overrightarrow{AD}$ nên $\\overrightarrow{AB} \\cdot \\overrightarrow{A'C'} = |\\overrightarrow{AB}|^2 = 3^2 = 9$."
+      },
+      {
+        "phan": "I",
+        "so": 11,
+        "type": "mcq",
+        "q": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[-2;\\ 3]$ và có đồ thị như hình vẽ. Giá trị lớn nhất của hàm số đã cho trên đoạn $[-2;\\ 3]$ bằng bao nhiêu?<div class=\"fig\"><svg viewBox=\"0 0 340 250\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị trên đoạn từ âm 2 đến 3: bắt đầu tại điểm âm 2, 1, lên điểm âm 1, 3, xuống điểm 1, âm 2 rồi lên điểm 3, 2\">\n<line x1=\"25\" y1=\"150\" x2=\"325\" y2=\"150\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"150\" y1=\"12\" x2=\"150\" y2=\"235\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<path d=\"M62,118 C82,80 96,58 106,58 C128,58 160,160 194,208 C228,208 262,120 282,92\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<line x1=\"106\" y1=\"58\" x2=\"106\" y2=\"150\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"150\" y1=\"58\" x2=\"106\" y2=\"58\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"194\" y1=\"208\" x2=\"194\" y2=\"150\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"150\" y1=\"208\" x2=\"194\" y2=\"208\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<circle cx=\"62\" cy=\"118\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"106\" cy=\"58\" r=\"4\" fill=\"#b91c1c\"/>\n<circle cx=\"194\" cy=\"208\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"282\" cy=\"92\" r=\"4\" fill=\"#b91c1c\"/>\n<text x=\"50\" y=\"172\" font-size=\"15\">-2</text><text x=\"96\" y=\"172\" font-size=\"15\">-1</text>\n<text x=\"136\" y=\"172\" font-size=\"15\">O</text><text x=\"192\" y=\"172\" font-size=\"15\">1</text>\n<text x=\"278\" y=\"172\" font-size=\"15\">3</text>\n<text x=\"130\" y=\"64\" font-size=\"15\">3</text><text x=\"132\" y=\"124\" font-size=\"15\">1</text>\n<text x=\"126\" y=\"214\" font-size=\"15\">-2</text><text x=\"132\" y=\"98\" font-size=\"15\">2</text>\n<text x=\"316\" y=\"142\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"158\" y=\"26\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>",
+        "options": [
+          "$1$",
+          "$3$",
+          "$2$",
+          "$-2$"
+        ],
+        "answer": 1,
+        "giaiThich": "Trên đoạn $[-2;\\ 3]$, điểm cao nhất của đồ thị là $(-1;\\ 3)$ nên giá trị lớn nhất của hàm số bằng $3$."
+      },
+      {
+        "phan": "I",
+        "so": 12,
+        "type": "mcq",
+        "q": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{u} = (2;\\ -1;\\ 3)$ và $\\vec{v} = (1;\\ 4;\\ -2)$. Tích vô hướng $\\vec{u} \\cdot \\vec{v}$ bằng bao nhiêu?",
+        "options": [
+          "$-4$",
+          "$-8$",
+          "$12$",
+          "$8$"
+        ],
+        "answer": 1,
+        "giaiThich": "$\\vec{u} \\cdot \\vec{v} = 2 \\cdot 1 + (-1) \\cdot 4 + 3 \\cdot (-2) = 2 - 4 - 6 = -8$."
+      },
+      {
+        "phan": "II",
+        "so": 1,
+        "type": "tf",
+        "q": "Trong không gian với hệ trục tọa độ $Oxyz$, cho ba điểm $A(3;\\ 3;\\ 2)$, $B(0;\\ 3;\\ -1)$ và $C(1;\\ -1;\\ -2)$. Gọi $D$ là điểm sao cho tứ giác $ABCD$ là hình vuông.",
+        "statements": [
+          {
+            "text": "Trung điểm của đoạn thẳng $AC$ là điểm $I(2;\\ 1;\\ 1)$.",
+            "answer": false
+          },
+          {
+            "text": "Tam giác $ABC$ vuông cân tại $B$.",
+            "answer": true
+          },
+          {
+            "text": "Điểm $D$ có tọa độ là $(4;\\ 1;\\ -1)$.",
+            "answer": false
+          },
+          {
+            "text": "Nếu điểm $S$ thuộc trục $Oz$ và $S.ABCD$ là hình chóp tứ giác đều thì thể tích khối chóp $S.ABCD$ bằng $18$.",
+            "answer": true
+          }
+        ],
+        "giaiThich": "a) Trung điểm của $AC$ là $\\left(\\dfrac{3+1}{2};\\ \\dfrac{3-1}{2};\\ \\dfrac{2-2}{2}\\right) = (2;\\ 1;\\ 0)$, không phải $(2;\\ 1;\\ 1)$ — Sai. b) $\\overrightarrow{BA} = (3;\\ 0;\\ 3)$, $\\overrightarrow{BC} = (1;\\ -4;\\ -1)$ có tích vô hướng bằng $3 + 0 - 3 = 0$ và cùng độ dài $3\\sqrt{2}$, nên tam giác $ABC$ vuông cân tại $B$ — Đúng. c) $ABCD$ là hình vuông nên $\\overrightarrow{AD} = \\overrightarrow{BC} = (1;\\ -4;\\ -1)$, suy ra $D(4;\\ -1;\\ -1)$ — Sai. d) Tâm hình vuông là $I(2;\\ 1;\\ 0)$; vectơ pháp tuyến của mặt phẳng $(ABCD)$ cùng phương với $[\\overrightarrow{BA}, \\overrightarrow{BC}]$ rút gọn là $(2;\\ 1;\\ -2)$. Điểm $S(0;\\ 0;\\ c)$ trên $Oz$ sao cho $\\overrightarrow{IS} = (-2;\\ -1;\\ c)$ cùng phương với $(2;\\ 1;\\ -2)$ cho $c = 2$, tức chiều cao chóp $SI = 3$. Diện tích đáy bằng $(3\\sqrt{2})^2 = 18$ nên thể tích $V = \\dfrac{1}{3} \\cdot 18 \\cdot 3 = 18$ — Đúng."
+      },
+      {
+        "phan": "II",
+        "so": 2,
+        "type": "tf",
+        "q": "Một doanh nghiệp vận tải tại Lạng Sơn dùng xe tải chở na từ xã Chi Lăng về Hà Nội trên tuyến đường dài $120$ km, chủ yếu đi trên cao tốc Bắc Giang – Lạng Sơn và cao tốc Hà Nội – Bắc Giang (tham khảo hình vẽ). Giả sử xe chạy với tốc độ không đổi $x$ (km/h), trong đó $60 \\le x \\le 90$ (theo quy định tốc độ tối thiểu trên đường cao tốc là $60$ km/h; tốc độ tối đa là $100$ km/h trên cao tốc Bắc Giang – Lạng Sơn và $90$ km/h trên đoạn từ Bắc Ninh về Hà Nội), bỏ qua thời gian dừng nghỉ và bốc dỡ hàng. Chi phí tính theo thời gian chạy xe (tiền công lái xe, khấu hao xe) là $245$ nghìn đồng mỗi giờ, chi phí nhiên liệu trong mỗi giờ là $0{,}05x^2$ (nghìn đồng).",
+        "statements": [
+          {
+            "text": "Thời gian xe chạy hết quãng đường từ xã Chi Lăng về Hà Nội là $t(x) = \\dfrac{120}{x}$ (giờ).",
+            "answer": true
+          },
+          {
+            "text": "Chi phí vận hành (tính theo nghìn đồng) cho cả chuyến đi là $C(x) = 6x + \\dfrac{29400}{x}$.",
+            "answer": true
+          },
+          {
+            "text": "Khi tốc độ của xe lớn hơn $65$ km/h thì chi phí vận hành $C(x)$ cho cả chuyến đi luôn tăng theo $x$.",
+            "answer": false
+          },
+          {
+            "text": "Để kịp giao na tươi cho phiên chợ đầu mối buổi sáng, xe phải chạy hết quãng đường trong thời gian không quá $1$ giờ $30$ phút; khi đó chi phí vận hành thấp nhất cho cả chuyến đi là $840$ nghìn đồng.",
+            "answer": false
+          }
+        ],
+        "giaiThich": "a) Thời gian bằng quãng đường chia tốc độ: $t(x) = \\dfrac{120}{x}$ giờ — Đúng. b) Mỗi giờ tốn $245 + 0{,}05x^2$ nghìn đồng, chạy $\\dfrac{120}{x}$ giờ nên $C(x) = \\dfrac{120}{x}(245 + 0{,}05x^2) = \\dfrac{29400}{x} + 6x$ — Đúng. c) $C'(x) = 6 - \\dfrac{29400}{x^2} > 0$ khi $x > 70$; trên $(65;\\ 70)$ chi phí vẫn giảm theo $x$ — Sai. d) Điều kiện $\\dfrac{120}{x} \\le 1{,}5$ cho $x \\ge 80$; trên $[80;\\ 90]$ hàm $C$ đồng biến nên chi phí thấp nhất tại $x = 80$: $C(80) = 480 + 367{,}5 = 847{,}5$ nghìn đồng, không phải $840$ — Sai."
+      },
+      {
+        "phan": "II",
+        "so": 3,
+        "type": "tf",
+        "q": "Một cơ sở chế biến đặc sản tại Lạng Sơn tiến hành kiểm tra độ ổn định của hai dây chuyền đóng gói tự động $A$ và $B$ đối với sản phẩm hoa hồi khô có khối lượng định mức $250$ gam/gói. Bộ phận kiểm định lấy ngẫu nhiên $40$ gói từ dây chuyền $A$ và $40$ gói từ dây chuyền $B$, thu được bảng phân bố tần số ghép nhóm về khối lượng (đơn vị: gam) như sau:<div class=\"fig\"><table class=\"data-table\">\n<tr><th>Khối lượng (gam)</th><td>[245; 247)</td><td>[247; 249)</td><td>[249; 251)</td><td>[251; 253)</td><td>[253; 255)</td></tr>\n<tr><th>Số gói dây chuyền A</th><td>2</td><td>10</td><td>17</td><td>8</td><td>3</td></tr>\n<tr><th>Số gói dây chuyền B</th><td>5</td><td>8</td><td>13</td><td>10</td><td>4</td></tr>\n</table></div>",
+        "statements": [
+          {
+            "text": "Nhóm chứa tứ phân vị thứ nhất của mẫu số liệu ghép nhóm dây chuyền $A$ là $[247;\\ 249)$.",
+            "answer": true
+          },
+          {
+            "text": "Khoảng tứ phân vị của mẫu số liệu ghép nhóm dây chuyền $A$ bằng $2{,}85$ gam.",
+            "answer": false
+          },
+          {
+            "text": "Số trung bình của mẫu số liệu ghép nhóm ở cả hai dây chuyền đều bằng $250$ gam.",
+            "answer": true
+          },
+          {
+            "text": "Căn cứ vào độ lệch chuẩn của hai mẫu số liệu ghép nhóm, dây chuyền $B$ đóng gói đồng đều hơn dây chuyền $A$.",
+            "answer": false
+          }
+        ],
+        "giaiThich": "a) Với dây chuyền $A$, $\\dfrac{n}{4} = 10$ và tần số tích lũy là $2;\\ 12;\\ \\ldots$ nên $Q_1$ thuộc nhóm $[247;\\ 249)$ — Đúng. b) $Q_1 = 247 + \\dfrac{10 - 2}{10} \\cdot 2 = 248{,}6$; tần số tích lũy tới nhóm $[249;\\ 251)$ là $29 < 30 = \\dfrac{3n}{4}$ nên $Q_3 = 251 + \\dfrac{30 - 29}{8} \\cdot 2 = 251{,}25$. Khoảng tứ phân vị bằng $251{,}25 - 248{,}6 = 2{,}65$ gam, không phải $2{,}85$ — Sai. c) Giá trị đại diện là $246;\\ 248;\\ 250;\\ 252;\\ 254$; cả hai dây chuyền đều có tổng khối lượng quy đổi $10000$ gam nên số trung bình đều bằng $\\dfrac{10000}{40} = 250$ gam — Đúng. d) Phương sai dây chuyền $A$ là $\\dfrac{152}{40} = 3{,}8$, của dây chuyền $B$ là $\\dfrac{216}{40} = 5{,}4$; độ lệch chuẩn của $A$ nhỏ hơn nên dây chuyền $A$ đồng đều hơn — Sai."
+      },
+      {
+        "phan": "II",
+        "so": 4,
+        "type": "tf",
+        "q": "Cho hàm số $y = f(x) = \\dfrac{x^2 - 2x + 2}{x - 1}$ có đồ thị $(C)$. Gọi $A$, $B$ lần lượt là điểm cực đại và điểm cực tiểu của đồ thị $(C)$.",
+        "statements": [
+          {
+            "text": "Đường tiệm cận xiên của đồ thị $(C)$ là đường thẳng $y = x - 1$.",
+            "answer": true
+          },
+          {
+            "text": "Điểm cực đại của đồ thị $(C)$ là $A(0;\\ -2)$.",
+            "answer": true
+          },
+          {
+            "text": "Độ dài đoạn thẳng $AB$ bằng $4$.",
+            "answer": false
+          },
+          {
+            "text": "Đường thẳng $AB$ cắt hai trục tọa độ $Ox$, $Oy$ tạo thành một tam giác có diện tích bằng $1$.",
+            "answer": true
+          }
+        ],
+        "giaiThich": "Viết $f(x) = x - 1 + \\dfrac{1}{x - 1}$ thì $f'(x) = 1 - \\dfrac{1}{(x-1)^2}$, bằng $0$ tại $x = 0$ và $x = 2$. a) Phần thương $x - 1$ cho tiệm cận xiên $y = x - 1$ — Đúng. b) Qua $x = 0$, $f'$ đổi dấu từ dương sang âm và $f(0) = -2$ nên điểm cực đại là $A(0;\\ -2)$ — Đúng. c) Điểm cực tiểu là $B(2;\\ 2)$ nên $AB = \\sqrt{2^2 + 4^2} = 2\\sqrt{5} \\ne 4$ — Sai. d) Đường thẳng qua $A(0;\\ -2)$, $B(2;\\ 2)$ có phương trình $y = 2x - 2$, cắt $Ox$ tại $(1;\\ 0)$ và $Oy$ tại $(0;\\ -2)$; tam giác tạo thành có hai cạnh góc vuông $1$ và $2$, diện tích bằng $1$ — Đúng."
+      },
+      {
+        "phan": "III",
+        "so": 1,
+        "type": "short",
+        "q": "Một phòng học thông minh tại một trường THPT trên địa bàn tỉnh Lạng Sơn có dạng hình hộp chữ nhật với chiều dài $9$ m, chiều rộng $6$ m và chiều cao $3{,}6$ m (hình vẽ). Chọn hệ trục tọa độ $Oxyz$ sao cho gốc $O$ trùng với một góc phòng dưới sàn nhà, mặt phẳng $(Oxy)$ trùng với mặt sàn, tia $Ox$ dọc theo chiều dài phòng, tia $Oy$ dọc theo chiều rộng phòng và tia $Oz$ hướng thẳng đứng lên trần nhà (đơn vị trên mỗi trục là mét). Hộp kĩ thuật nguồn điện đặt tại điểm $P$ gắn trên bức tường thuộc mặt phẳng $(Oxz)$, cách mặt phẳng $(Oyz)$ một khoảng $1$ m và cách mặt sàn $1{,}2$ m. Máy chiếu đặt tại vị trí $M$ nằm chính giữa chiều rộng phòng, cách mặt phẳng $(Oyz)$ một khoảng $4{,}5$ m và cách mặt sàn $3$ m. Kĩ thuật viên đi đường dây điện căng thẳng theo đường gấp khúc $P \\to A \\to B \\to C \\to M$: từ $P$ đi thẳng đứng lên mép trần tại $A$, đi dọc mép giao giữa trần và tường $(Oxz)$ đến điểm $B$ (cùng hoành độ với $M$), rẽ vuông góc đi trên trần đến điểm treo $C$ ngay phía trên $M$, rồi đi thẳng đứng theo thanh treo xuống máy chiếu $M$. Hỏi tổng chiều dài dây điện đi theo tuyến trên (không tính phần dây dự phòng) là bao nhiêu mét?<div class=\"fig\"><svg viewBox=\"0 0 370 260\" class=\"svg-fig\" role=\"img\" aria-label=\"Phòng học hình hộp chữ nhật trong hệ trục Oxyz, dài 9 mét, rộng 6 mét, cao 3,6 mét; đường dây điện đi từ P thẳng đứng lên A, dọc mép trần đến B, ngang trần đến C rồi xuống máy chiếu M\">\n<polygon points=\"70,215 280,215 335,160 125,160\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"70,85 280,85 335,30 125,30\" fill=\"rgba(82,183,136,.12)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"215\" x2=\"70\" y2=\"85\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"280\" y1=\"215\" x2=\"280\" y2=\"85\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"335\" y1=\"160\" x2=\"335\" y2=\"30\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"125\" y1=\"160\" x2=\"125\" y2=\"30\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"70\" y1=\"215\" x2=\"280\" y2=\"215\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"280\" y1=\"215\" x2=\"335\" y2=\"160\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<polyline points=\"93,172 93,85 175,85 203,58 203,80\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n<circle cx=\"93\" cy=\"172\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"203\" cy=\"82\" r=\"5\" fill=\"#f59e0b\" stroke=\"#b91c1c\"/>\n<text x=\"48\" y=\"232\" font-size=\"15\">O</text><text x=\"72\" y=\"190\" font-size=\"15\">P</text>\n<text x=\"78\" y=\"80\" font-size=\"15\">A</text><text x=\"168\" y=\"76\" font-size=\"15\">B</text>\n<text x=\"208\" y=\"52\" font-size=\"15\">C</text><text x=\"210\" y=\"88\" font-size=\"15\">M</text>\n<text x=\"292\" y=\"238\" font-size=\"15\" font-style=\"italic\">x</text>\n<text x=\"342\" y=\"152\" font-size=\"15\" font-style=\"italic\">y</text>\n<text x=\"56\" y=\"70\" font-size=\"15\" font-style=\"italic\">z</text>\n</svg></div>",
+        "dapAn": "9,5",
+        "giaiThich": "Tọa độ các điểm: $P(1;\\ 0;\\ 1{,}2)$, $A(1;\\ 0;\\ 3{,}6)$, $B(4{,}5;\\ 0;\\ 3{,}6)$, $C(4{,}5;\\ 3;\\ 3{,}6)$, $M(4{,}5;\\ 3;\\ 3)$. Các đoạn dây dài lần lượt $PA = 2{,}4$ m, $AB = 3{,}5$ m, $BC = 3$ m, $CM = 0{,}6$ m. Tổng chiều dài bằng $2{,}4 + 3{,}5 + 3 + 0{,}6 = 9{,}5$ m."
+      },
+      {
+        "phan": "III",
+        "so": 2,
+        "type": "short",
+        "q": "Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = \\dfrac{x^2 - x + 9}{x - 1}$ trên đoạn $[3;\\ 10]$. Giá trị của biểu thức $M + m$ bằng bao nhiêu?",
+        "dapAn": "18",
+        "giaiThich": "Viết $y = x + \\dfrac{9}{x - 1}$ thì $y' = 1 - \\dfrac{9}{(x-1)^2} = 0$ tại $x = 4$ (trên đoạn đang xét). So sánh $y(3) = 7{,}5$, $y(4) = 7$, $y(10) = 11$ được $m = 7$, $M = 11$, nên $M + m = 18$."
+      },
+      {
+        "phan": "III",
+        "so": 3,
+        "type": "short",
+        "q": "Cho hàm số $y = x^3 - 3x^2 - 9x + 5$ có giá trị cực đại là $y_{\\text{CĐ}}$ và giá trị cực tiểu là $y_{\\text{CT}}$. Giá trị của biểu thức $y_{\\text{CĐ}} - y_{\\text{CT}}$ bằng bao nhiêu?",
+        "dapAn": "32",
+        "giaiThich": "$y' = 3x^2 - 6x - 9 = 3(x + 1)(x - 3)$ bằng $0$ tại $x = -1$ (điểm cực đại) và $x = 3$ (điểm cực tiểu). Giá trị cực đại $y(-1) = 10$, giá trị cực tiểu $y(3) = -22$, hiệu bằng $10 - (-22) = 32$."
+      },
+      {
+        "phan": "III",
+        "so": 4,
+        "type": "short",
+        "q": "Một trạm cấp nước sạch đặt tại vị trí $A$ bên một bờ sông Kỳ Cùng (Lạng Sơn) trên đoạn sông thẳng có bề rộng $100$ m (hình vẽ). Ở bờ bên kia (song song với bờ chứa $A$), một khu dân cư mới nằm tại vị trí $B$ cách hình chiếu vuông góc $H$ của $A$ trên bờ bên kia một khoảng $HB = 300$ m. Để dẫn nước từ trạm $A$ đến khu dân cư $B$, đơn vị thi công đặt một đường ống ngầm qua sông từ $A$ đến điểm $M$ thuộc đoạn $HB$ (coi đường ống ngầm là đoạn thẳng $AM$), rồi từ $M$ đặt đường ống đi dọc theo bờ sông đến $B$. Biết chi phí lắp đặt mỗi mét đường ống ngầm dưới đáy sông là $10$ triệu đồng và mỗi mét đường ống đi trên bờ là $6$ triệu đồng. Hỏi tổng chi phí lắp đặt đường ống thấp nhất là bao nhiêu tỉ đồng?<div class=\"fig\"><svg viewBox=\"0 0 370 220\" class=\"svg-fig\" role=\"img\" aria-label=\"Sông Kỳ Cùng rộng 100 mét; trạm cấp nước A ở bờ trên, H, M, B ở bờ dưới, HB bằng 300 mét; ống ngầm AM và ống trên bờ MB\">\n<rect x=\"30\" y=\"55\" width=\"310\" height=\"95\" fill=\"rgba(47,109,179,.15)\"/>\n<line x1=\"30\" y1=\"55\" x2=\"340\" y2=\"55\" stroke=\"#16796f\" stroke-width=\"2.5\"/>\n<line x1=\"30\" y1=\"150\" x2=\"340\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2.5\"/>\n<line x1=\"80\" y1=\"55\" x2=\"80\" y2=\"150\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"80\" y1=\"55\" x2=\"205\" y2=\"150\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n<line x1=\"205\" y1=\"150\" x2=\"320\" y2=\"150\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n<circle cx=\"80\" cy=\"55\" r=\"4.5\" fill=\"#b91c1c\"/><circle cx=\"80\" cy=\"150\" r=\"4\" fill=\"#334155\"/>\n<circle cx=\"205\" cy=\"150\" r=\"4.5\" fill=\"#b91c1c\"/><circle cx=\"320\" cy=\"150\" r=\"4.5\" fill=\"#b91c1c\"/>\n<text x=\"72\" y=\"42\" font-size=\"16\">A</text><text x=\"70\" y=\"172\" font-size=\"16\">H</text>\n<text x=\"198\" y=\"172\" font-size=\"16\">M</text><text x=\"314\" y=\"172\" font-size=\"16\">B</text>\n<text x=\"40\" y=\"108\" font-size=\"14\">100 m</text>\n<text x=\"168\" y=\"195\" font-size=\"14\">HB = 300 m</text>\n</svg></div>",
+        "dapAn": "2,6",
+        "giaiThich": "Đặt $HM = x$ (m), $0 \\le x \\le 300$. Khi đó $AM = \\sqrt{x^2 + 100^2}$, $MB = 300 - x$ và tổng chi phí (triệu đồng) là $C(x) = 10\\sqrt{x^2 + 10000} + 6(300 - x)$. Đạo hàm $C'(x) = \\dfrac{10x}{\\sqrt{x^2 + 10000}} - 6 = 0$ cho $x = 75$, tại đó $AM = 125$ m. Chi phí thấp nhất bằng $10 \\cdot 125 + 6 \\cdot 225 = 2600$ triệu đồng, tức $2{,}6$ tỉ đồng."
+      },
+      {
+        "phan": "III",
+        "so": 5,
+        "type": "short",
+        "q": "Trong một buổi diễn tập bay kiểm tra hành lang an toàn lưới điện tại một khu vực đất trống bằng phẳng trên địa bàn tỉnh Lạng Sơn, người ta thiết lập hệ trục tọa độ $Oxyz$ trong không gian với mặt phẳng $(Oxy)$ là mặt đất bằng phẳng, trục $Oz$ hướng thẳng đứng lên trời (đơn vị trên mỗi trục là mét; hình vẽ). Tại thời điểm $t = 0$ (giây), hệ thống giám sát ghi nhận hai thiết bị bay không người lái (drone) bắt đầu bay thẳng đều với vectơ vận tốc không đổi: drone thứ nhất xuất phát từ vị trí $A(2;\\ 10;\\ 15)$ với vectơ vận tốc $\\vec{v}_1 = (3;\\ 1;\\ 2)$ (m/s); drone thứ hai xuất phát từ vị trí $B(15;\\ 6;\\ 26)$ với vectơ vận tốc $\\vec{v}_2 = (1;\\ 3;\\ 1)$ (m/s). Để kiểm soát an toàn chống va chạm, hệ thống điều khiển trung tâm tính toán khoảng cách ngắn nhất giữa hai drone trong khoảng thời gian $15$ giây đầu tiên $(0 \\le t \\le 15)$, biết sau $t$ giây vị trí $M_1$, $M_2$ của hai drone thỏa mãn $\\overrightarrow{AM_1} = t\\vec{v}_1$ và $\\overrightarrow{BM_2} = t\\vec{v}_2$. Hỏi khoảng cách ngắn nhất giữa hai drone trong khoảng thời gian đó là bao nhiêu mét?",
+        "dapAn": "9",
+        "giaiThich": "Sau $t$ giây, $M_1(2 + 3t;\\ 10 + t;\\ 15 + 2t)$ và $M_2(15 + t;\\ 6 + 3t;\\ 26 + t)$ nên $\\overrightarrow{M_1M_2} = (13 - 2t;\\ -4 + 2t;\\ 11 - t)$. Bình phương khoảng cách là $(13-2t)^2 + (2t-4)^2 + (11-t)^2 = 9t^2 - 90t + 306 = 9(t-5)^2 + 81$, nhỏ nhất tại $t = 5$ giây (thuộc khoảng đang xét), giá trị nhỏ nhất bằng $81$. Vậy khoảng cách ngắn nhất là $9$ m."
+      },
+      {
+        "phan": "III",
+        "so": 6,
+        "type": "short",
+        "q": "Cho hình hộp $ABCD.A'B'C'D'$ có đáy $ABCD$ là hình chữ nhật với $AB = 2$, $AD = 3$ (hình vẽ). Cạnh bên $AA' = 4$ và $\\widehat{A'AB} = \\widehat{A'AD} = 60^\\circ$. Độ dài đường chéo $AC'$ của hình hộp đã cho bằng bao nhiêu?<div class=\"fig\"><svg viewBox=\"0 0 340 250\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình hộp ABCD.A'B'C'D' có đường chéo AC'\">\n<polygon points=\"80,200 245,200 300,150 135,150\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"80,80 245,80 300,30 135,30\" fill=\"rgba(82,183,136,.12)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"200\" x2=\"80\" y2=\"80\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"245\" y1=\"200\" x2=\"245\" y2=\"80\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"300\" y1=\"150\" x2=\"300\" y2=\"30\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"135\" y1=\"150\" x2=\"135\" y2=\"30\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"200\" x2=\"245\" y2=\"200\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"245\" y1=\"200\" x2=\"300\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"200\" x2=\"300\" y2=\"30\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n<text x=\"62\" y=\"218\" font-size=\"16\">A</text><text x=\"248\" y=\"218\" font-size=\"16\">B</text>\n<text x=\"306\" y=\"156\" font-size=\"16\">C</text><text x=\"112\" y=\"146\" font-size=\"16\">D</text>\n<text x=\"56\" y=\"78\" font-size=\"16\">A′</text><text x=\"248\" y=\"78\" font-size=\"16\">B′</text>\n<text x=\"306\" y=\"34\" font-size=\"16\">C′</text><text x=\"112\" y=\"26\" font-size=\"16\">D′</text>\n</svg></div>",
+        "dapAn": "7",
+        "giaiThich": "Theo quy tắc hình hộp $\\overrightarrow{AC'} = \\overrightarrow{AB} + \\overrightarrow{AD} + \\overrightarrow{AA'}$. Vì đáy là hình chữ nhật nên $\\overrightarrow{AB} \\perp \\overrightarrow{AD}$; ngoài ra $\\overrightarrow{AB} \\cdot \\overrightarrow{AA'} = 2 \\cdot 4 \\cdot \\cos 60^\\circ = 4$ và $\\overrightarrow{AD} \\cdot \\overrightarrow{AA'} = 3 \\cdot 4 \\cdot \\cos 60^\\circ = 6$. Do đó $AC'^2 = 2^2 + 3^2 + 4^2 + 2(0 + 4 + 6) = 49$, suy ra $AC' = 7$."
+      }
+    ]
+  },
+  // ===== Đề cuối HK1 Toán 12 – Sở GD&ĐT Phú Thọ (mã 1201) =====
+  {
+    "id": "phu-tho-1201",
+    "title": "Đề cuối HK1 Toán 12 – Sở GD&ĐT Phú Thọ (mã 1201)",
+    "moTa": "Sở GD&ĐT Phú Thọ · Kiểm tra cuối học kỳ I, năm học 2026–2027 · Mã đề 1201",
+    "thoiGianPhut": 60,
+    "pdfDe": "",
+    "pdfDapAn": "",
+    "questions": [
+      {
+        "phan": "I",
+        "so": 1,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Trong không gian $Oxyz$, hình chiếu vuông góc của điểm $A(3;\\ -2;\\ 1)$ trên mặt phẳng $(Oxy)$ có tọa độ là",
+        "options": [
+          "$(0;\\ -2;\\ 1)$",
+          "$(3;\\ -2;\\ 0)$",
+          "$(3;\\ 0;\\ 1)$",
+          "$(0;\\ 0;\\ 1)$"
+        ],
+        "answer": 1,
+        "giaiThich": "Mặt phẳng $(Oxy)$ gồm các điểm có cao độ bằng $0$; hình chiếu giữ nguyên hoành độ, tung độ và thay cao độ bằng $0$, được $(3;\\ -2;\\ 0)$."
+      },
+      {
+        "phan": "I",
+        "so": 2,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Một mẫu số liệu ghép nhóm có tứ phân vị thứ nhất $Q_1 = 19$ và tứ phân vị thứ ba $Q_3 = 28$. Khoảng tứ phân vị $\\Delta_Q$ của mẫu số liệu ghép nhóm đó bằng",
+        "options": [
+          "$\\Delta_Q = 47$",
+          "$\\Delta_Q = 4{,}5$",
+          "$\\Delta_Q = -9$",
+          "$\\Delta_Q = 9$"
+        ],
+        "answer": 3,
+        "giaiThich": "Khoảng tứ phân vị là hiệu của tứ phân vị thứ ba và thứ nhất: $\\Delta_Q = Q_3 - Q_1 = 28 - 19 = 9$."
+      },
+      {
+        "phan": "I",
+        "so": 3,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Gọi $M$ và $m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = 2x^3 + 3x^2 - 12x - 3$ trên đoạn $[-3;\\ 2]$. Giá trị của biểu thức $M + m$ bằng",
+        "options": [
+          "$5$",
+          "$7$",
+          "$6$",
+          "$8$"
+        ],
+        "answer": 1,
+        "giaiThich": "$y' = 6x^2 + 6x - 12 = 6(x + 2)(x - 1)$ bằng $0$ tại $x = -2$ và $x = 1$, đều thuộc đoạn $[-3;\\ 2]$. So sánh $y(-3) = 6$, $y(-2) = 17$, $y(1) = -10$, $y(2) = 1$ được $M = 17$, $m = -10$, nên $M + m = 7$."
+      },
+      {
+        "phan": "I",
+        "so": 4,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Cho hình lập phương $ABCD.EFGH$ (tham khảo hình vẽ). Góc giữa hai vectơ $\\overrightarrow{AC}$ và $\\overrightarrow{EH}$ bằng<div class=\"fig\"><svg viewBox=\"0 0 340 250\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình lập phương ABCD.EFGH, vectơ AC và vectơ EH\">\n<polygon points=\"70,215 235,215 290,165 125,165\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"70,85 235,85 290,35 125,35\" fill=\"rgba(82,183,136,.10)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"215\" x2=\"70\" y2=\"85\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"235\" y1=\"215\" x2=\"235\" y2=\"85\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"290\" y1=\"165\" x2=\"290\" y2=\"35\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"125\" y1=\"165\" x2=\"125\" y2=\"35\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"70\" y1=\"215\" x2=\"235\" y2=\"215\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"235\" y1=\"215\" x2=\"290\" y2=\"165\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"125\" y1=\"165\" x2=\"228\" y2=\"212\" stroke=\"#b91c1c\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<polygon points=\"235,215 220,214 227,204\" fill=\"#b91c1c\"/>\n<line x1=\"125\" y1=\"35\" x2=\"282\" y2=\"35\" stroke=\"#b91c1c\" stroke-width=\"2\"/>\n<polygon points=\"290,35 276,30 276,40\" fill=\"#b91c1c\"/>\n<text x=\"108\" y=\"162\" font-size=\"16\">A</text><text x=\"52\" y=\"232\" font-size=\"16\">B</text>\n<text x=\"240\" y=\"234\" font-size=\"16\">C</text><text x=\"296\" y=\"168\" font-size=\"16\">D</text>\n<text x=\"108\" y=\"32\" font-size=\"16\">E</text><text x=\"50\" y=\"82\" font-size=\"16\">F</text>\n<text x=\"240\" y=\"82\" font-size=\"16\">G</text><text x=\"296\" y=\"32\" font-size=\"16\">H</text>\n</svg></div>",
+        "options": [
+          "$60^\\circ$",
+          "$90^\\circ$",
+          "$135^\\circ$",
+          "$45^\\circ$"
+        ],
+        "answer": 3,
+        "giaiThich": "Trong hình lập phương, $\\overrightarrow{EH} = \\overrightarrow{AD}$ nên góc giữa $\\overrightarrow{AC}$ và $\\overrightarrow{EH}$ bằng góc $\\widehat{CAD}$. Vì $ABCD$ là hình vuông và $AC$ là đường chéo nên $\\widehat{CAD} = 45^\\circ$."
+      },
+      {
+        "phan": "I",
+        "so": 5,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (2;\\ -1;\\ 3)$ và $\\vec{b} = (-1;\\ 4;\\ 2)$. Tích vô hướng $\\vec{a} \\cdot \\vec{b}$ bằng",
+        "options": [
+          "$12$",
+          "$0$",
+          "$-1$",
+          "$-12$"
+        ],
+        "answer": 1,
+        "giaiThich": "$\\vec{a} \\cdot \\vec{b} = 2 \\cdot (-1) + (-1) \\cdot 4 + 3 \\cdot 2 = -2 - 4 + 6 = 0$."
+      },
+      {
+        "phan": "I",
+        "so": 6,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[-4;\\ 4]$ và có đồ thị là đường cong trong hình vẽ sau:<div class=\"fig\"><svg viewBox=\"0 0 360 270\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm số trên đoạn từ âm 4 đến 4, cao nhất tại điểm âm 2, 3\">\n<line x1=\"15\" y1=\"150\" x2=\"345\" y2=\"150\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"180\" y1=\"12\" x2=\"180\" y2=\"258\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<path d=\"M40,210 C60,110 85,60 110,60 C140,60 165,150 185,175 C200,190 215,180 235,150 C255,120 270,120 285,120 C305,120 315,180 320,240\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<line x1=\"40\" y1=\"150\" x2=\"40\" y2=\"210\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"110\" y1=\"60\" x2=\"110\" y2=\"150\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"110\" y1=\"60\" x2=\"180\" y2=\"60\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"215\" y1=\"180\" x2=\"215\" y2=\"150\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"285\" y1=\"120\" x2=\"285\" y2=\"150\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"285\" y1=\"120\" x2=\"180\" y2=\"120\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"320\" y1=\"150\" x2=\"320\" y2=\"240\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<circle cx=\"110\" cy=\"60\" r=\"4\" fill=\"#b91c1c\"/>\n<text x=\"28\" y=\"142\" font-size=\"15\">-4</text><text x=\"100\" y=\"170\" font-size=\"15\">-2</text>\n<text x=\"162\" y=\"170\" font-size=\"15\">O</text><text x=\"210\" y=\"170\" font-size=\"15\">1</text>\n<text x=\"280\" y=\"170\" font-size=\"15\">3</text><text x=\"314\" y=\"142\" font-size=\"15\">4</text>\n<text x=\"188\" y=\"65\" font-size=\"15\">3</text><text x=\"188\" y=\"125\" font-size=\"15\">1</text>\n<text x=\"186\" y=\"186\" font-size=\"15\">-1</text><text x=\"186\" y=\"216\" font-size=\"15\">-2</text>\n<text x=\"186\" y=\"246\" font-size=\"15\">-3</text>\n<text x=\"336\" y=\"142\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"188\" y=\"24\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>Giá trị lớn nhất của hàm số đã cho trên đoạn $[-4;\\ 4]$ bằng",
+        "options": [
+          "$4$",
+          "$1$",
+          "$-2$",
+          "$3$"
+        ],
+        "answer": 3,
+        "giaiThich": "Điểm cao nhất của đồ thị trên đoạn $[-4;\\ 4]$ là $(-2;\\ 3)$, nên giá trị lớn nhất của hàm số bằng $3$, đạt tại $x = -2$."
+      },
+      {
+        "phan": "I",
+        "so": 7,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Cho hình hộp $ABCD.A'B'C'D'$ (tham khảo hình vẽ). Tổng $\\overrightarrow{BA} + \\overrightarrow{BC} + \\overrightarrow{BB'}$ bằng vectơ nào sau đây?<div class=\"fig\"><svg viewBox=\"0 0 350 245\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình hộp ABCD.A'B'C'D'\">\n<polygon points=\"110,215 240,215 305,150 175,150\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"45,105 175,105 240,40 110,40\" fill=\"rgba(82,183,136,.10)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"110\" y1=\"215\" x2=\"45\" y2=\"105\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"215\" x2=\"175\" y2=\"105\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"305\" y1=\"150\" x2=\"240\" y2=\"40\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"175\" y1=\"150\" x2=\"110\" y2=\"40\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"110\" y1=\"215\" x2=\"240\" y2=\"215\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"215\" x2=\"305\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<text x=\"158\" y=\"146\" font-size=\"16\">A</text><text x=\"96\" y=\"234\" font-size=\"16\">B</text>\n<text x=\"244\" y=\"234\" font-size=\"16\">C</text><text x=\"310\" y=\"154\" font-size=\"16\">D</text>\n<text x=\"92\" y=\"36\" font-size=\"16\">A′</text><text x=\"22\" y=\"102\" font-size=\"16\">B′</text>\n<text x=\"180\" y=\"102\" font-size=\"16\">C′</text><text x=\"246\" y=\"36\" font-size=\"16\">D′</text>\n</svg></div>",
+        "options": [
+          "$\\overrightarrow{BD'}$",
+          "$\\overrightarrow{BD}$",
+          "$\\overrightarrow{BA'}$",
+          "$\\overrightarrow{BC'}$"
+        ],
+        "answer": 0,
+        "giaiThich": "Ba vectơ $\\overrightarrow{BA}, \\overrightarrow{BC}, \\overrightarrow{BB'}$ là ba cạnh của hình hộp cùng xuất phát từ đỉnh $B$; theo quy tắc hình hộp, tổng của chúng là vectơ đường chéo $\\overrightarrow{BD'}$."
+      },
+      {
+        "phan": "I",
+        "so": 8,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Trong không gian $Oxyz$, độ dài của vectơ $\\vec{u} = (4;\\ -4;\\ 2)$ bằng",
+        "options": [
+          "$\\sqrt{6}$",
+          "$36$",
+          "$6$",
+          "$2$"
+        ],
+        "answer": 2,
+        "giaiThich": "$|\\vec{u}| = \\sqrt{4^2 + (-4)^2 + 2^2} = \\sqrt{36} = 6$."
+      },
+      {
+        "phan": "I",
+        "so": 9,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Bảng dưới đây thống kê chiều cao (đơn vị: cm) của $40$ học sinh lớp 12A như sau:<div class=\"fig\"><table class=\"data-table\"><tr><th>Chiều cao (cm)</th><td>[150; 155)</td><td>[155; 160)</td><td>[160; 165)</td><td>[165; 170)</td><td>[170; 175)</td></tr><tr><th>Số học sinh</th><td>4</td><td>10</td><td>16</td><td>7</td><td>3</td></tr></table></div>Khoảng biến thiên của mẫu số liệu ghép nhóm trên bằng",
+        "options": [
+          "$5$ cm",
+          "$20$ cm",
+          "$15$ cm",
+          "$25$ cm"
+        ],
+        "answer": 3,
+        "giaiThich": "Khoảng biến thiên của mẫu ghép nhóm bằng hiệu giữa đầu mút phải của nhóm cuối và đầu mút trái của nhóm đầu: $175 - 150 = 25$ cm."
+      },
+      {
+        "phan": "I",
+        "so": 10,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Đường cong trong hình vẽ sau là đồ thị của hàm số nào?<div class=\"fig\"><svg viewBox=\"0 0 320 255\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm bậc ba có cực đại tại 0, 2 và cực tiểu tại 2, âm 2\">\n<line x1=\"15\" y1=\"110\" x2=\"308\" y2=\"110\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"110\" y1=\"10\" x2=\"110\" y2=\"245\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<path d=\"M55,240 C72,130 88,36 110,30 C136,24 162,92 186,150 C200,180 210,190 221,185 C246,172 266,80 286,18\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<line x1=\"210\" y1=\"190\" x2=\"210\" y2=\"110\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"110\" y1=\"190\" x2=\"210\" y2=\"190\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<circle cx=\"110\" cy=\"30\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"210\" cy=\"190\" r=\"4\" fill=\"#b91c1c\"/>\n<text x=\"92\" y=\"130\" font-size=\"15\">O</text><text x=\"204\" y=\"130\" font-size=\"15\">2</text>\n<text x=\"88\" y=\"36\" font-size=\"15\">2</text><text x=\"80\" y=\"196\" font-size=\"15\">-2</text>\n<text x=\"298\" y=\"102\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"118\" y=\"22\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>",
+        "options": [
+          "$y = -x^3 + 3x^2 + 2$",
+          "$y = x^2 + 3x + 2$",
+          "$y = -x^3 + 3x^2 - 2$",
+          "$y = x^3 - 3x^2 + 2$"
+        ],
+        "answer": 3,
+        "giaiThich": "Đồ thị là của hàm bậc ba với hệ số của $x^3$ dương (nhánh phải đi lên), có điểm cực đại $(0;\\ 2)$ và điểm cực tiểu $(2;\\ -2)$. Hàm số $y = x^3 - 3x^2 + 2$ có $y' = 3x(x - 2)$, $y(0) = 2$, $y(2) = -2$, khớp với hình vẽ."
+      },
+      {
+        "phan": "I",
+        "so": 11,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Cho hàm số $y = ax + b + \\dfrac{1}{x + c}$ $(a, b, c \\in \\mathbb{R},\\ a \\ne 0)$ có đồ thị là đường cong trong hình vẽ sau:<div class=\"fig\"><svg viewBox=\"0 0 340 280\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm số có tiệm cận đứng nằm bên trái trục tung và tiệm cận xiên đi lên cắt trục tung tại điểm dương\">\n<line x1=\"15\" y1=\"190\" x2=\"330\" y2=\"190\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"200\" y1=\"12\" x2=\"200\" y2=\"268\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"165\" y1=\"12\" x2=\"165\" y2=\"268\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"45\" y1=\"265\" x2=\"325\" y2=\"25\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<path d=\"M45,248 C92,214 140,198 157,214 C163,228 164,248 164,266\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<path d=\"M172,18 C175,78 186,104 212,107 C252,111 296,58 326,24\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<text x=\"186\" y=\"210\" font-size=\"15\">O</text>\n<text x=\"320\" y=\"182\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"208\" y=\"24\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>Trong các số $a, b, c$ có tất cả bao nhiêu số dương?",
+        "options": [
+          "$1$",
+          "$3$",
+          "$0$",
+          "$2$"
+        ],
+        "answer": 1,
+        "giaiThich": "Đồ thị có tiệm cận đứng $x = -c$ và tiệm cận xiên $y = ax + b$. Tiệm cận đứng nằm bên trái trục $Oy$ nên $-c < 0$, tức $c > 0$. Tiệm cận xiên đi lên từ trái sang phải nên $a > 0$, và nó cắt trục $Oy$ tại điểm nằm phía trên trục $Ox$ nên $b > 0$. Vậy cả ba số $a, b, c$ đều dương."
+      },
+      {
+        "phan": "I",
+        "so": 12,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Trong không gian $Oxyz$, cho vectơ $\\vec{u} = \\vec{i} - 3\\vec{j} + 5\\vec{k}$. Tọa độ của vectơ $\\vec{u}$ là",
+        "options": [
+          "$\\vec{u} = (1;\\ -3;\\ 5)$",
+          "$\\vec{u} = (1;\\ 3;\\ 5)$",
+          "$\\vec{u} = (-3;\\ 1;\\ 5)$",
+          "$\\vec{u} = (-1;\\ 3;\\ 5)$"
+        ],
+        "answer": 0,
+        "giaiThich": "Vectơ $\\vec{u} = x\\vec{i} + y\\vec{j} + z\\vec{k}$ có tọa độ $(x;\\ y;\\ z)$; ở đây $x = 1$, $y = -3$, $z = 5$ nên $\\vec{u} = (1;\\ -3;\\ 5)$."
+      },
+      {
+        "phan": "I",
+        "so": 13,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Cho hàm số bậc ba $y = f(x)$ có đồ thị là đường cong trong hình vẽ sau:<div class=\"fig\"><svg viewBox=\"0 0 330 255\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm bậc ba có cực tiểu tại âm 1, âm 1 và cực đại tại 1, 3\">\n<line x1=\"15\" y1=\"160\" x2=\"318\" y2=\"160\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"170\" y1=\"10\" x2=\"170\" y2=\"242\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<path d=\"M72,22 C88,118 94,198 110,205 C140,212 170,118 200,60 C214,36 230,25 246,31 C276,41 296,132 306,218\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<line x1=\"110\" y1=\"205\" x2=\"110\" y2=\"160\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"110\" y1=\"205\" x2=\"170\" y2=\"205\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"230\" y1=\"28\" x2=\"230\" y2=\"160\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"170\" y1=\"28\" x2=\"230\" y2=\"28\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<circle cx=\"110\" cy=\"205\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"230\" cy=\"28\" r=\"4\" fill=\"#b91c1c\"/>\n<text x=\"98\" y=\"180\" font-size=\"15\">-1</text><text x=\"154\" y=\"180\" font-size=\"15\">O</text>\n<text x=\"224\" y=\"180\" font-size=\"15\">1</text><text x=\"178\" y=\"34\" font-size=\"15\">3</text>\n<text x=\"176\" y=\"211\" font-size=\"15\">-1</text>\n<text x=\"308\" y=\"152\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"178\" y=\"22\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>Hàm số đã cho đồng biến trên khoảng nào dưới đây?",
+        "options": [
+          "$(-\\infty;\\ -1)$",
+          "$(1;\\ +\\infty)$",
+          "$(-1;\\ 1)$",
+          "$(-1;\\ 3)$"
+        ],
+        "answer": 2,
+        "giaiThich": "Đồ thị đi xuống tới điểm cực tiểu tại $x = -1$, đi lên tới điểm cực đại tại $x = 1$ rồi đi xuống; vậy hàm số đồng biến trên khoảng $(-1;\\ 1)$."
+      },
+      {
+        "phan": "I",
+        "so": 14,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Một mẫu số liệu ghép nhóm có độ lệch chuẩn $s = 1{,}1$. Phương sai $s^2$ của mẫu số liệu ghép nhóm đó bằng",
+        "options": [
+          "$1{,}12$",
+          "$0{,}121$",
+          "$1{,}049$",
+          "$1{,}21$"
+        ],
+        "answer": 3,
+        "giaiThich": "Phương sai bằng bình phương của độ lệch chuẩn: $s^2 = 1{,}1^2 = 1{,}21$."
+      },
+      {
+        "phan": "I",
+        "so": 15,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Hàm số $y = x + \\dfrac{1}{x - 1}$ đồng biến trên khoảng nào dưới đây?",
+        "options": [
+          "$(-\\infty;\\ 1)$",
+          "$(1;\\ +\\infty)$",
+          "$(0;\\ 2)$",
+          "$(2;\\ +\\infty)$"
+        ],
+        "answer": 3,
+        "giaiThich": "Tập xác định là $\\mathbb{R} \\setminus \\{1\\}$ và $y' = 1 - \\dfrac{1}{(x - 1)^2} = \\dfrac{x(x - 2)}{(x - 1)^2}$. Ta có $y' > 0$ khi $x < 0$ hoặc $x > 2$, nên hàm số đồng biến trên $(-\\infty;\\ 0)$ và $(2;\\ +\\infty)$; trong các phương án chỉ có $(2;\\ +\\infty)$."
+      },
+      {
+        "phan": "I",
+        "so": 16,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Tiệm cận xiên của đồ thị hàm số $y = -x + 1 - \\dfrac{1}{x - 2}$ là đường thẳng có phương trình",
+        "options": [
+          "$y = x - 2$",
+          "$y = x - 1$",
+          "$y = -x + 2$",
+          "$y = -x + 1$"
+        ],
+        "answer": 3,
+        "giaiThich": "Hiệu $y - (-x + 1) = -\\dfrac{1}{x - 2}$ tiến tới $0$ khi $x \\to \\pm\\infty$, nên đường thẳng $y = -x + 1$ là tiệm cận xiên của đồ thị."
+      },
+      {
+        "phan": "I",
+        "so": 17,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau:<div class=\"fig\"><table class=\"bbt\">\n<tr><td>$x$</td><td>$-\\infty$</td><td></td><td>$-1$</td><td></td><td>$1$</td><td></td><td>$+\\infty$</td></tr>\n<tr><td>$f'(x)$</td><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td><td></td></tr>\n<tr><td>$f(x)$</td><td>$-\\infty$</td><td class=\"arrow\">↗</td><td>$0$</td><td class=\"arrow\">↘</td><td>$-4$</td><td class=\"arrow\">↗</td><td>$+\\infty$</td></tr>\n</table></div>Giá trị cực đại của hàm số đã cho bằng",
+        "options": [
+          "$-1$",
+          "$0$",
+          "$-4$",
+          "$1$"
+        ],
+        "answer": 1,
+        "giaiThich": "Qua $x = -1$, $f'(x)$ đổi dấu từ dương sang âm nên hàm số đạt cực đại tại $x = -1$; giá trị cực đại tương ứng trong bảng biến thiên là $0$ (còn $-4$ là giá trị cực tiểu tại $x = 1$)."
+      },
+      {
+        "phan": "I",
+        "so": 18,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Cho hàm số $y = \\dfrac{ax + b}{cx + d}$ có đồ thị là đường cong trong hình vẽ bên dưới. Đường tiệm cận ngang của đồ thị hàm số đã cho là<div class=\"fig\"><svg viewBox=\"0 0 340 270\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm phân thức có tiệm cận đứng x bằng 2 và tiệm cận ngang y bằng 1\">\n<line x1=\"15\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"130\" y1=\"12\" x2=\"130\" y2=\"258\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"200\" y1=\"12\" x2=\"200\" y2=\"258\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"25\" y1=\"125\" x2=\"325\" y2=\"125\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<path d=\"M25,152 C70,158 112,164 130,176 C152,190 186,216 196,256\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<path d=\"M208,22 C215,78 242,114 322,121\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<text x=\"116\" y=\"190\" font-size=\"15\">O</text><text x=\"194\" y=\"190\" font-size=\"15\">2</text>\n<text x=\"112\" y=\"130\" font-size=\"15\">1</text>\n<text x=\"320\" y=\"162\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"138\" y=\"24\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>",
+        "options": [
+          "$x = 2$",
+          "$x = 1$",
+          "$y = 2$",
+          "$y = 1$"
+        ],
+        "answer": 3,
+        "giaiThich": "Khi $x \\to \\pm\\infty$, đồ thị tiến sát đường thẳng nằm ngang cắt trục $Oy$ tại điểm có tung độ $1$, nên tiệm cận ngang là $y = 1$ (còn $x = 2$ là tiệm cận đứng)."
+      },
+      {
+        "phan": "I",
+        "so": 19,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Trong không gian $Oxyz$, cho hai điểm $M(-7;\\ 2;\\ 8)$ và $N(2;\\ 5;\\ 6)$. Tọa độ của vectơ $\\overrightarrow{MN}$ là",
+        "options": [
+          "$(-9;\\ -3;\\ 2)$",
+          "$(9;\\ 3;\\ 2)$",
+          "$(9;\\ 3;\\ -2)$",
+          "$(-5;\\ 3;\\ -2)$"
+        ],
+        "answer": 2,
+        "giaiThich": "$\\overrightarrow{MN} = (2 - (-7);\\ 5 - 2;\\ 6 - 8) = (9;\\ 3;\\ -2)$."
+      },
+      {
+        "phan": "I",
+        "so": 20,
+        "type": "mcq",
+        "diem": 0.35,
+        "q": "Trong không gian $Oxyz$, cho hai vectơ $\\vec{a} = (3;\\ -1;\\ 5)$ và $\\vec{b} = (2;\\ -1;\\ 3)$. Tọa độ của vectơ $\\vec{a} + 2\\vec{b}$ là",
+        "options": [
+          "$(5;\\ -2;\\ 8)$",
+          "$(7;\\ 3;\\ 11)$",
+          "$(-1;\\ 1;\\ -1)$",
+          "$(7;\\ -3;\\ 11)$"
+        ],
+        "answer": 3,
+        "giaiThich": "$2\\vec{b} = (4;\\ -2;\\ 6)$ nên $\\vec{a} + 2\\vec{b} = (3 + 4;\\ -1 - 2;\\ 5 + 6) = (7;\\ -3;\\ 11)$."
+      },
+      {
+        "phan": "II",
+        "so": 1,
+        "type": "tf",
+        "q": "Một ngôi nhà gồm có phần mái nhà dạng hình chóp $S.A'B'C'D'$ và phần thân nhà dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ có chiều rộng $AB = 6$ m, chiều dài $AD = 8$ m và chiều cao $AA' = 3$ m. Chọn hệ trục tọa độ $Oxyz$ như hình vẽ (đơn vị trên mỗi trục là mét). Một bóng đèn được treo tại tâm $I$ của trần nhà $A'B'C'D'$ và một camera giám sát gắn tại điểm $C'$.<div class=\"fig\"><svg viewBox=\"0 0 370 285\" class=\"svg-fig\" role=\"img\" aria-label=\"Ngôi nhà gồm thân hình hộp chữ nhật ABCD.A'B'C'D' và mái hình chóp S.A'B'C'D' trong hệ trục Oxyz, A trùng O, bóng đèn tại tâm trần nhà I, camera tại C'\">\n<polygon points=\"140,195 70,250 230,250 300,195\" fill=\"none\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"140,95 70,150 230,150 300,95\" fill=\"rgba(82,183,136,.10)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"250\" x2=\"230\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"300\" y1=\"195\" x2=\"300\" y2=\"95\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"140\" y1=\"195\" x2=\"140\" y2=\"95\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"70\" y1=\"250\" x2=\"230\" y2=\"250\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"230\" y1=\"250\" x2=\"300\" y2=\"195\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"140\" y1=\"95\" x2=\"230\" y2=\"150\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"70\" y1=\"150\" x2=\"300\" y2=\"95\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"140,95 185,62 300,95 230,150 70,150\" fill=\"rgba(245,158,11,.10)\" stroke=\"none\"/>\n<line x1=\"185\" y1=\"62\" x2=\"140\" y2=\"95\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"185\" y1=\"62\" x2=\"70\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"185\" y1=\"62\" x2=\"230\" y2=\"150\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"185\" y1=\"62\" x2=\"300\" y2=\"95\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"185\" y1=\"62\" x2=\"185\" y2=\"122\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<circle cx=\"185\" cy=\"122\" r=\"5\" fill=\"#f59e0b\" stroke=\"#b91c1c\"/>\n<circle cx=\"230\" cy=\"150\" r=\"4\" fill=\"#b91c1c\"/>\n<line x1=\"140\" y1=\"195\" x2=\"52\" y2=\"264\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<line x1=\"140\" y1=\"195\" x2=\"338\" y2=\"195\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<line x1=\"140\" y1=\"95\" x2=\"140\" y2=\"42\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<text x=\"118\" y=\"212\" font-size=\"15\">A ≡ O</text><text x=\"52\" y=\"248\" font-size=\"16\">B</text>\n<text x=\"234\" y=\"268\" font-size=\"16\">C</text><text x=\"306\" y=\"212\" font-size=\"16\">D</text>\n<text x=\"116\" y=\"94\" font-size=\"16\">A′</text><text x=\"44\" y=\"148\" font-size=\"16\">B′</text>\n<text x=\"236\" y=\"146\" font-size=\"16\">C′</text><text x=\"306\" y=\"94\" font-size=\"16\">D′</text>\n<text x=\"180\" y=\"54\" font-size=\"16\">S</text><text x=\"192\" y=\"120\" font-size=\"16\">I</text>\n<text x=\"92\" y=\"232\" font-size=\"14\">6 m</text><text x=\"212\" y=\"188\" font-size=\"14\">8 m</text>\n<text x=\"146\" y=\"150\" font-size=\"14\">3 m</text>\n<text x=\"42\" y=\"280\" font-size=\"15\" font-style=\"italic\">x</text>\n<text x=\"342\" y=\"190\" font-size=\"15\" font-style=\"italic\">y</text>\n<text x=\"146\" y=\"40\" font-size=\"15\" font-style=\"italic\">z</text>\n</svg></div>",
+        "statements": [
+          {
+            "text": "Tọa độ của bóng đèn là $I(3;\\ 4;\\ 3)$.",
+            "answer": true
+          },
+          {
+            "text": "Người ta muốn kéo một đoạn dây điện từ vị trí $A(0;\\ 0;\\ 0)$ đến một ổ cắm $M$ nằm trên cạnh $DD'$ rồi kéo đến camera tại $C'$. Tổng chiều dài đoạn dây $AM + MC'$ ngắn nhất bằng $\\sqrt{206}$ m.",
+            "answer": false
+          },
+          {
+            "text": "Biết đỉnh $S(3;\\ 4;\\ 4)$. Khoảng cách từ đỉnh mái nhà $S$ đến camera gắn tại $C'$ bằng $3\\sqrt{3}$ m.",
+            "answer": false
+          },
+          {
+            "text": "Côsin của góc $\\widehat{A'SC'}$ bằng $-\\dfrac{12}{13}$.",
+            "answer": true
+          }
+        ],
+        "giaiThich": "Từ hình vẽ, $A \\equiv O$ và $B(6;\\ 0;\\ 0)$, $D(0;\\ 8;\\ 0)$, $A'(0;\\ 0;\\ 3)$, $D'(0;\\ 8;\\ 3)$, $C'(6;\\ 8;\\ 3)$. a) $I$ là tâm hình chữ nhật $A'B'C'D'$, tức trung điểm của $A'C'$, nên $I(3;\\ 4;\\ 3)$ — Đúng. b) Đặt $M(0;\\ 8;\\ m)$ với $0 \\le m \\le 3$; khi đó $AM + MC' = \\sqrt{8^2 + m^2} + \\sqrt{6^2 + (3 - m)^2}$. Trải hai mặt $ADD'A'$ và $DCC'D'$ lên cùng một mặt phẳng được hình chữ nhật $14 \\times 3$, nên tổng này nhỏ nhất bằng đường chéo $\\sqrt{14^2 + 3^2} = \\sqrt{205}$ m (đạt khi $m = \\dfrac{12}{7}$), không phải $\\sqrt{206}$ m — Sai. c) $SC' = \\sqrt{(6-3)^2 + (8-4)^2 + (3-4)^2} = \\sqrt{26}$ m, khác $3\\sqrt{3} = \\sqrt{27}$ m — Sai. d) $\\overrightarrow{SA'} = (-3;\\ -4;\\ -1)$ và $\\overrightarrow{SC'} = (3;\\ 4;\\ -1)$ cùng có độ dài $\\sqrt{26}$, nên $\\cos\\widehat{A'SC'} = \\dfrac{-9 - 16 + 1}{26} = -\\dfrac{12}{13}$ — Đúng."
+      },
+      {
+        "phan": "II",
+        "so": 2,
+        "type": "tf",
+        "q": "Cho hàm số $y = f(x) = \\dfrac{x^2 - 2x + 2}{x - 1}$ có đồ thị $(C)$.",
+        "statements": [
+          {
+            "text": "Đồ thị $(C)$ nhận điểm $I(1;\\ 0)$ làm tâm đối xứng.",
+            "answer": true
+          },
+          {
+            "text": "Giao điểm của đồ thị $(C)$ với trục tung là điểm $(0;\\ -2)$.",
+            "answer": true
+          },
+          {
+            "text": "Gọi $A, B$ là hai điểm cực trị của đồ thị $(C)$, khi đó diện tích của tam giác $OAB$ bằng $4$ (với $O$ là gốc tọa độ).",
+            "answer": false
+          },
+          {
+            "text": "Khoảng cách giữa hai điểm cực trị của đồ thị $(C)$ bằng $2\\sqrt{5}$.",
+            "answer": true
+          }
+        ],
+        "giaiThich": "Viết $f(x) = x - 1 + \\dfrac{1}{x - 1}$ thì $f'(x) = 1 - \\dfrac{1}{(x - 1)^2} = \\dfrac{x(x - 2)}{(x - 1)^2}$, bằng $0$ tại $x = 0$ và $x = 2$; hai điểm cực trị là $(0;\\ -2)$ và $(2;\\ 2)$. a) Tiệm cận đứng $x = 1$ và tiệm cận xiên $y = x - 1$ cắt nhau tại $I(1;\\ 0)$, và giao điểm hai đường tiệm cận là tâm đối xứng của đồ thị — Đúng. b) $f(0) = -2$ nên $(C)$ cắt trục tung tại $(0;\\ -2)$ — Đúng. c) Với $A(0;\\ -2)$, $B(2;\\ 2)$: lấy $OA = 2$ làm đáy, khoảng cách từ $B$ đến trục $Oy$ bằng $2$, nên $S_{OAB} = \\dfrac{1}{2} \\cdot 2 \\cdot 2 = 2$, không phải $4$ — Sai. d) Khoảng cách giữa hai điểm cực trị bằng $\\sqrt{(2 - 0)^2 + (2 + 2)^2} = \\sqrt{20} = 2\\sqrt{5}$ — Đúng."
+      },
+      {
+        "phan": "III",
+        "so": 1,
+        "type": "short",
+        "q": "Cho hình lăng trụ $ABC.A'B'C'$ có $AB = 4$ cm, $AC = 6$ cm, $AA' = 8$ cm, $\\widehat{BAC} = 60^\\circ$, $\\widehat{A'AC} = 90^\\circ$, $\\widehat{A'AB} = 120^\\circ$. Gọi $I$ là trung điểm của $BC$, $M$ và $N$ lần lượt là các điểm sao cho $\\overrightarrow{MA'} + 2\\overrightarrow{MI} = \\vec{0}$, $\\overrightarrow{NA} + 3\\overrightarrow{NC'} = \\vec{0}$. Độ dài đoạn thẳng $MN$ bằng bao nhiêu? (đơn vị tính là cm và chỉ làm tròn kết quả cuối cùng đến hàng phần mười)",
+        "dapAn": "4,5",
+        "giaiThich": "Đặt $\\vec{a} = \\overrightarrow{AB}$, $\\vec{b} = \\overrightarrow{AC}$, $\\vec{c} = \\overrightarrow{AA'}$; khi đó $|\\vec{a}| = 4$, $|\\vec{b}| = 6$, $|\\vec{c}| = 8$ và $\\vec{a} \\cdot \\vec{b} = 4 \\cdot 6 \\cos 60^\\circ = 12$, $\\vec{b} \\cdot \\vec{c} = 0$, $\\vec{a} \\cdot \\vec{c} = 4 \\cdot 8 \\cos 120^\\circ = -16$. Từ $\\overrightarrow{MA'} + 2\\overrightarrow{MI} = \\vec{0}$ và $I$ là trung điểm của $BC$ suy ra $\\overrightarrow{AM} = \\dfrac{1}{3}\\left(\\overrightarrow{AA'} + 2\\overrightarrow{AI}\\right) = \\dfrac{1}{3}(\\vec{a} + \\vec{b} + \\vec{c})$; từ $\\overrightarrow{NA} + 3\\overrightarrow{NC'} = \\vec{0}$ suy ra $\\overrightarrow{AN} = \\dfrac{3}{4}\\overrightarrow{AC'} = \\dfrac{3}{4}(\\vec{b} + \\vec{c})$. Do đó $\\overrightarrow{MN} = \\overrightarrow{AN} - \\overrightarrow{AM} = \\dfrac{1}{12}(-4\\vec{a} + 5\\vec{b} + 5\\vec{c})$ và $MN^2 = \\dfrac{1}{144}\\left[16 \\cdot 16 + 25 \\cdot 36 + 25 \\cdot 64 - 40 \\cdot 12 - 40 \\cdot (-16)\\right] = \\dfrac{2916}{144} = 20{,}25$. Vậy $MN = 4{,}5$ cm."
+      },
+      {
+        "phan": "III",
+        "so": 2,
+        "type": "short",
+        "q": "Hai xã $A$ và $B$ cùng ở một bên bờ sông Đà, khoảng cách từ hai xã đó đến bờ sông lần lượt là $AA' = 2$ km, $BB' = 3$ km và người ta đo được khoảng cách $A'B' = 6$ km (tham khảo hình vẽ). Các kĩ sư muốn xây một trạm cung cấp nước sạch nằm bên bờ sông Đà tại vị trí điểm $M$ cho người dân hai xã. Biết chi phí để làm đường ống nước từ trạm nước sạch đến xã $A$ là $120$ triệu/1 km và từ trạm nước sạch đến xã $B$ là $100$ triệu/1 km. Tổng chi phí nhỏ nhất để làm đường ống nước từ trạm nước sạch đến hai xã $A$ và $B$ là bao nhiêu? (đơn vị tính là triệu đồng và chỉ làm tròn kết quả cuối cùng đến hàng đơn vị)<div class=\"fig\"><svg viewBox=\"0 0 370 255\" class=\"svg-fig\" role=\"img\" aria-label=\"Hai xã A và B cùng bên bờ sông Đà, A cách bờ 2 km, B cách bờ 3 km, hai chân đường vuông góc cách nhau 6 km, trạm nước tại M trên bờ sông\">\n<rect x=\"80\" y=\"190\" width=\"220\" height=\"26\" fill=\"rgba(47,109,179,.25)\" stroke=\"#2f6db3\"/>\n<line x1=\"80\" y1=\"190\" x2=\"80\" y2=\"108\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"300\" y1=\"190\" x2=\"300\" y2=\"68\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"108\" x2=\"152\" y2=\"190\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n<line x1=\"152\" y1=\"190\" x2=\"300\" y2=\"68\" stroke=\"#b91c1c\" stroke-width=\"2.5\"/>\n<polyline points=\"80,176 94,176 94,190\" fill=\"none\" stroke=\"#334155\"/>\n<polyline points=\"300,176 286,176 286,190\" fill=\"none\" stroke=\"#334155\"/>\n<circle cx=\"80\" cy=\"108\" r=\"4\" fill=\"#16796f\"/><circle cx=\"300\" cy=\"68\" r=\"4\" fill=\"#16796f\"/>\n<circle cx=\"152\" cy=\"190\" r=\"5\" fill=\"#b91c1c\"/>\n<text x=\"64\" y=\"104\" font-size=\"17\">A</text><text x=\"306\" y=\"64\" font-size=\"17\">B</text>\n<text x=\"56\" y=\"196\" font-size=\"16\">A′</text><text x=\"306\" y=\"196\" font-size=\"16\">B′</text>\n<text x=\"144\" y=\"180\" font-size=\"16\">M</text>\n<text x=\"30\" y=\"154\" font-size=\"14\">2 km</text><text x=\"308\" y=\"134\" font-size=\"14\">3 km</text>\n<text x=\"196\" y=\"208\" font-size=\"15\">Sông Đà</text>\n<line x1=\"80\" y1=\"234\" x2=\"300\" y2=\"234\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<line x1=\"80\" y1=\"228\" x2=\"80\" y2=\"240\" stroke=\"#334155\"/><line x1=\"300\" y1=\"228\" x2=\"300\" y2=\"240\" stroke=\"#334155\"/>\n<text x=\"172\" y=\"252\" font-size=\"14\">6 km</text>\n</svg></div>",
+        "dapAn": "839",
+        "giaiThich": "Đặt $A'M = x$ km với $0 \\le x \\le 6$; khi đó $MA = \\sqrt{x^2 + 2^2}$ và $MB = \\sqrt{(6 - x)^2 + 3^2}$, nên tổng chi phí là $f(x) = 120\\sqrt{x^2 + 4} + 100\\sqrt{(6 - x)^2 + 9}$ triệu đồng. Đạo hàm $f'(x) = \\dfrac{120x}{\\sqrt{x^2 + 4}} - \\dfrac{100(6 - x)}{\\sqrt{(6 - x)^2 + 9}}$ là hàm đồng biến trên $[0;\\ 6]$ (số hạng đầu tăng, số hạng bị trừ giảm) và đổi dấu từ âm sang dương tại nghiệm duy nhất $x_0 \\approx 1{,}84$ km, nên $f$ nhỏ nhất tại $x_0$. Giá trị nhỏ nhất $f(x_0) \\approx 839{,}0$ triệu đồng, làm tròn đến hàng đơn vị là $839$ triệu đồng."
+      }
+    ]
+  },
+  // ===== Đề cuối HK1 Toán 12 – Sở GD&ĐT Tuyên Quang (mã 1205) =====
+  {
+    "id": "tuyen-quang-1205",
+    "title": "Đề cuối HK1 Toán 12 – Sở GD&ĐT Tuyên Quang (mã 1205)",
+    "moTa": "Sở GD&ĐT Tuyên Quang · Kiểm tra cuối học kỳ I, năm học 2026–2027 · Mã đề 1205",
+    "thoiGianPhut": 90,
+    "pdfDe": "",
+    "pdfDapAn": "",
+    "questions": [
+      {
+        "phan": "I",
+        "so": 1,
+        "type": "mcq",
+        "q": "Cho hình lập phương $ABCD.A'B'C'D'$. Vectơ nào sau đây cùng phương với vectơ $\\overrightarrow{AB}$?",
+        "options": [
+          "$\\overrightarrow{AC'}$",
+          "$\\overrightarrow{D'C'}$",
+          "$\\overrightarrow{D'D}$",
+          "$\\overrightarrow{BC'}$"
+        ],
+        "answer": 1,
+        "giaiThich": "Trong hình lập phương, cạnh $D'C'$ song song với cạnh $AB$ (thậm chí $\\overrightarrow{D'C'} = \\overrightarrow{AB}$) nên hai vectơ này cùng phương. Các vectơ còn lại có giá cắt hoặc vuông góc với đường thẳng $AB$."
+      },
+      {
+        "phan": "I",
+        "so": 2,
+        "type": "mcq",
+        "q": "Dữ liệu về tốc độ của $142$ xe ô tô lưu thông trên một đoạn đường cao tốc được trích xuất từ camera của cơ quan cảnh sát giao thông được cho trong bảng số liệu sau:<div class=\"fig\"><table class=\"data-table\"><tr><th>Tốc độ (km/h)</th><td>[60; 70)</td><td>[70; 80)</td><td>[80; 90)</td><td>[90; 100)</td><td>[100; 120)</td></tr><tr><th>Số xe</th><td>40</td><td>18</td><td>16</td><td>32</td><td>36</td></tr></table></div>Khoảng biến thiên của mẫu số liệu là",
+        "options": [
+          "$R = 70$",
+          "$R = 60$",
+          "$R = 90$",
+          "$R = 50$"
+        ],
+        "answer": 1,
+        "giaiThich": "Khoảng biến thiên của mẫu ghép nhóm bằng hiệu giữa đầu mút phải của nhóm cuối và đầu mút trái của nhóm đầu: $R = 120 - 60 = 60$ (km/h). Lưu ý nhóm cuối là $[100;\\ 120)$ chứ không phải $[100;\\ 110)$."
+      },
+      {
+        "phan": "I",
+        "so": 3,
+        "type": "mcq",
+        "q": "Một vườn thú ghi lại tuổi thọ (đơn vị: năm) của $24$ con hổ và thu được kết quả như sau:<div class=\"fig\"><table class=\"data-table\"><tr><th>Tuổi thọ</th><td>[14; 15)</td><td>[15; 16)</td><td>[16; 17)</td><td>[17; 18)</td><td>[18; 19)</td></tr><tr><th>Số con hổ</th><td>3</td><td>8</td><td>8</td><td>3</td><td>2</td></tr></table></div>Nhóm chứa tứ phân vị thứ nhất là",
+        "options": [
+          "$[14;\\ 15)$",
+          "$[18;\\ 19)$",
+          "$[17;\\ 18)$",
+          "$[15;\\ 16)$"
+        ],
+        "answer": 3,
+        "giaiThich": "Cỡ mẫu $n = 24$ nên $\\dfrac{n}{4} = 6$. Tần số tích lũy của nhóm $[14;\\ 15)$ là $3$, đến nhóm $[15;\\ 16)$ là $3 + 8 = 11 \\ge 6$, nên nhóm chứa tứ phân vị thứ nhất là $[15;\\ 16)$."
+      },
+      {
+        "phan": "I",
+        "so": 4,
+        "type": "mcq",
+        "q": "Trong không gian $Oxyz$, cho hai điểm $C(0;\\ 0;\\ 1)$ và $N(1;\\ 2;\\ 3)$. Tọa độ vectơ $\\overrightarrow{CN}$ là",
+        "options": [
+          "$(1;\\ 2;\\ 2)$",
+          "$(1;\\ 2;\\ 0)$",
+          "$(1;\\ 0;\\ 2)$",
+          "$(0;\\ 2;\\ 2)$"
+        ],
+        "answer": 0,
+        "giaiThich": "Lấy tọa độ điểm cuối trừ tọa độ điểm đầu: $\\overrightarrow{CN} = (1 - 0;\\ 2 - 0;\\ 3 - 1) = (1;\\ 2;\\ 2)$."
+      },
+      {
+        "phan": "I",
+        "so": 5,
+        "type": "mcq",
+        "q": "Cho hàm số $y = f(x)$ liên tục trên đoạn $[-12;\\ 24]$ và có đồ thị như hình vẽ. Hàm số đạt giá trị nhỏ nhất trên đoạn $[-12;\\ 24]$ tại điểm<div class=\"fig\"><svg viewBox=\"0 0 360 280\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm số trên đoạn từ âm 12 đến 24, điểm thấp nhất là 12, âm 24\">\n<line x1=\"15\" y1=\"110\" x2=\"345\" y2=\"110\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"150\" y1=\"15\" x2=\"150\" y2=\"258\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<path d=\"M66,80 C88,148 114,196 150,200 C170,200 185,186 192,170 L234,230 L318,110\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<line x1=\"66\" y1=\"80\" x2=\"150\" y2=\"80\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"66\" y1=\"80\" x2=\"66\" y2=\"110\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"192\" y1=\"110\" x2=\"192\" y2=\"170\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"150\" y1=\"170\" x2=\"192\" y2=\"170\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"234\" y1=\"110\" x2=\"234\" y2=\"230\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"150\" y1=\"230\" x2=\"234\" y2=\"230\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<circle cx=\"234\" cy=\"230\" r=\"4\" fill=\"#b91c1c\"/>\n<text x=\"48\" y=\"130\" font-size=\"15\">-12</text><text x=\"132\" y=\"130\" font-size=\"15\">O</text>\n<text x=\"186\" y=\"100\" font-size=\"15\">6</text><text x=\"224\" y=\"100\" font-size=\"15\">12</text>\n<text x=\"308\" y=\"100\" font-size=\"15\">24</text>\n<text x=\"158\" y=\"86\" font-size=\"15\">6</text><text x=\"112\" y=\"176\" font-size=\"15\">-12</text>\n<text x=\"112\" y=\"206\" font-size=\"15\">-18</text><text x=\"112\" y=\"236\" font-size=\"15\">-24</text>\n<text x=\"338\" y=\"102\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"158\" y=\"28\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>",
+        "options": [
+          "$x = 14$",
+          "$x = 11$",
+          "$x = 12$",
+          "$x = 10$"
+        ],
+        "answer": 2,
+        "giaiThich": "Trên đoạn $[-12;\\ 24]$, điểm thấp nhất của đồ thị là điểm $(12;\\ -24)$ nên hàm số đạt giá trị nhỏ nhất tại $x = 12$."
+      },
+      {
+        "phan": "I",
+        "so": 6,
+        "type": "mcq",
+        "q": "Cho hàm số $y = f(x)$ có đồ thị như hình vẽ. Đường tiệm cận ngang của đồ thị hàm số là đường thẳng<div class=\"fig\"><svg viewBox=\"0 0 360 290\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm số có tiệm cận ngang y bằng 8 và tiệm cận đứng x bằng 8\">\n<line x1=\"25\" y1=\"205\" x2=\"335\" y2=\"205\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"140\" y1=\"45\" x2=\"140\" y2=\"278\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"15\" y1=\"110\" x2=\"350\" y2=\"110\" stroke=\"#94a3b8\" stroke-dasharray=\"6 5\"/>\n<line x1=\"240\" y1=\"55\" x2=\"240\" y2=\"278\" stroke=\"#94a3b8\" stroke-dasharray=\"6 5\"/>\n<path d=\"M35,103 C115,100 195,94 222,55 C230,40 234,25 236,12\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<path d=\"M247,275 C250,195 262,142 300,128 C318,122 335,120 348,119\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<text x=\"122\" y=\"126\" font-size=\"15\">8</text><text x=\"122\" y=\"222\" font-size=\"15\">O</text>\n<text x=\"233\" y=\"222\" font-size=\"15\">8</text>\n<text x=\"338\" y=\"222\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"148\" y=\"42\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>",
+        "options": [
+          "$x = 8$",
+          "$y = 9$",
+          "$y = 8$",
+          "$x = 7$"
+        ],
+        "answer": 2,
+        "giaiThich": "Khi $x \\to -\\infty$ và khi $x \\to +\\infty$, đồ thị đều tiến sát đường thẳng $y = 8$ nên đó là tiệm cận ngang. (Đường $x = 8$ là tiệm cận đứng.)"
+      },
+      {
+        "phan": "I",
+        "so": 7,
+        "type": "mcq",
+        "q": "Cho ba điểm phân biệt $D$, $F$ và $A$. Mệnh đề nào sau đây đúng?",
+        "options": [
+          "$\\overrightarrow{AD} + \\overrightarrow{DF} = \\overrightarrow{AF}$",
+          "$\\overrightarrow{DF} + \\overrightarrow{AD} = \\overrightarrow{FA}$",
+          "$\\overrightarrow{AF} = \\overrightarrow{DA} + \\overrightarrow{DF}$",
+          "$\\overrightarrow{DF} + \\overrightarrow{FA} = \\overrightarrow{AD}$"
+        ],
+        "answer": 0,
+        "giaiThich": "Theo quy tắc ba điểm, $\\overrightarrow{AD} + \\overrightarrow{DF} = \\overrightarrow{AF}$ (điểm cuối của vectơ thứ nhất trùng điểm đầu của vectơ thứ hai)."
+      },
+      {
+        "phan": "I",
+        "so": 8,
+        "type": "mcq",
+        "q": "Giá trị lớn nhất của hàm số $f(x) = x^3 - 3x^2$ trên đoạn $[-1;\\ 1]$ bằng",
+        "options": [
+          "$-2$",
+          "$-4$",
+          "$0$",
+          "$3$"
+        ],
+        "answer": 2,
+        "giaiThich": "$f'(x) = 3x^2 - 6x = 0$ tại $x = 0$ (thuộc đoạn) và $x = 2$ (loại). So sánh $f(-1) = -4$, $f(0) = 0$, $f(1) = -2$ được giá trị lớn nhất bằng $0$."
+      },
+      {
+        "phan": "I",
+        "so": 9,
+        "type": "mcq",
+        "q": "Cho hình chóp tứ giác $S.ABCD$. Số vectơ có điểm đầu là $S$ và điểm cuối là một trong các đỉnh còn lại của hình chóp là",
+        "options": [
+          "$4$",
+          "$6$",
+          "$3$",
+          "$2$"
+        ],
+        "answer": 0,
+        "giaiThich": "Các đỉnh còn lại là $A, B, C, D$ nên có $4$ vectơ: $\\overrightarrow{SA}, \\overrightarrow{SB}, \\overrightarrow{SC}, \\overrightarrow{SD}$."
+      },
+      {
+        "phan": "I",
+        "so": 10,
+        "type": "mcq",
+        "q": "Đồ thị hàm số $y = -2x^3 + 9x^2 - 2x + 6$ cắt trục tung tại điểm có tung độ bằng",
+        "options": [
+          "$8$",
+          "$-6$",
+          "$6$",
+          "$7$"
+        ],
+        "answer": 2,
+        "giaiThich": "Điểm cắt trục tung có hoành độ $x = 0$, thay vào được $y = 6$."
+      },
+      {
+        "phan": "I",
+        "so": 11,
+        "type": "mcq",
+        "q": "Cho hàm số $y = f(x)$ có bảng biến thiên như sau:<div class=\"fig\"><table class=\"bbt\">\n<tr><td>$x$</td><td>$-\\infty$</td><td></td><td>$7$</td><td></td><td>$9$</td><td></td><td>$+\\infty$</td></tr>\n<tr><td>$y'$</td><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td><td></td></tr>\n<tr><td>$y$</td><td>$-\\infty$</td><td class=\"arrow\">↗</td><td>$0$</td><td class=\"arrow\">↘</td><td>$-3$</td><td class=\"arrow\">↗</td><td>$+\\infty$</td></tr>\n</table></div>Hàm số đồng biến trên khoảng nào dưới đây?",
+        "options": [
+          "$(-\\infty;\\ 9)$",
+          "$(7;\\ 9)$",
+          "$(7;\\ +\\infty)$",
+          "$(-\\infty;\\ 7)$"
+        ],
+        "answer": 3,
+        "giaiThich": "Từ bảng biến thiên, $y' > 0$ trên $(-\\infty;\\ 7)$ và trên $(9;\\ +\\infty)$ nên hàm số đồng biến trên $(-\\infty;\\ 7)$. Các khoảng còn lại đều chứa khoảng $(7;\\ 9)$ mà trên đó hàm số nghịch biến."
+      },
+      {
+        "phan": "I",
+        "so": 12,
+        "type": "mcq",
+        "q": "Đồ thị của hàm số nào dưới đây có đường cong như hình vẽ?<div class=\"fig\"><svg viewBox=\"0 0 360 270\" class=\"svg-fig\" role=\"img\" aria-label=\"Đồ thị hàm bậc ba có cực đại tại 1, 1, cực tiểu tại 3, âm 3, cắt trục tung tại âm 3\">\n<line x1=\"25\" y1=\"110\" x2=\"340\" y2=\"110\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<line x1=\"120\" y1=\"15\" x2=\"120\" y2=\"255\" stroke=\"#334155\" stroke-width=\"1.6\"/>\n<path d=\"M113,248 C122,175 140,82 165,75 C195,75 224,188 255,215 C286,215 306,138 321,52\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"3\"/>\n<line x1=\"120\" y1=\"75\" x2=\"165\" y2=\"75\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"165\" y1=\"75\" x2=\"165\" y2=\"110\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"255\" y1=\"110\" x2=\"255\" y2=\"215\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"120\" y1=\"215\" x2=\"255\" y2=\"215\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<circle cx=\"165\" cy=\"75\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"255\" cy=\"215\" r=\"4\" fill=\"#b91c1c\"/>\n<text x=\"100\" y=\"130\" font-size=\"15\">O</text><text x=\"159\" y=\"130\" font-size=\"15\">1</text>\n<text x=\"249\" y=\"100\" font-size=\"15\">3</text><text x=\"102\" y=\"82\" font-size=\"15\">1</text>\n<text x=\"92\" y=\"222\" font-size=\"15\">-3</text>\n<text x=\"332\" y=\"102\" font-size=\"16\" font-style=\"italic\">x</text>\n<text x=\"128\" y=\"28\" font-size=\"16\" font-style=\"italic\">y</text>\n</svg></div>",
+        "options": [
+          "$y = -x^3 + 6x^2 - 9x + 3$",
+          "$y = \\dfrac{2x - 1}{x + 1}$",
+          "$y = x^3 - 6x^2 + 9x - 3$",
+          "$y = \\dfrac{x^2 - x + 2}{2x - 5}$"
+        ],
+        "answer": 2,
+        "giaiThich": "Đường cong là đồ thị hàm bậc ba với hệ số của $x^3$ dương (nhánh phải đi lên), loại các phương án A, B, D. Kiểm tra lại: $y = x^3 - 6x^2 + 9x - 3$ có $y' = 3x^2 - 12x + 9 = 0$ tại $x = 1$ và $x = 3$, cho cực đại $(1;\\ 1)$, cực tiểu $(3;\\ -3)$ và cắt trục tung tại $-3$, khớp với hình vẽ."
+      },
+      {
+        "phan": "II",
+        "so": 1,
+        "type": "tf",
+        "q": "Trong hệ trục tọa độ $Oxyz$, cho hình hộp chữ nhật $OABC.EFGH$ (xem hình vẽ). Biết $O(0;\\ 0;\\ 0)$, $B(4;\\ 5;\\ 0)$ và $E(0;\\ 0;\\ 3)$. Khi đó:<div class=\"fig\"><svg viewBox=\"0 0 370 265\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình hộp chữ nhật OABC.EFGH trong hệ trục Oxyz, B có tọa độ 4, 5, 0 và E có tọa độ 0, 0, 3\">\n<line x1=\"70\" y1=\"215\" x2=\"130\" y2=\"155\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"130\" y1=\"155\" x2=\"300\" y2=\"155\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"130\" y1=\"155\" x2=\"130\" y2=\"25\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"70,85 240,85 300,25 130,25\" fill=\"rgba(82,183,136,.12)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"215\" x2=\"70\" y2=\"85\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"215\" x2=\"240\" y2=\"85\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"300\" y1=\"155\" x2=\"300\" y2=\"25\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"215\" x2=\"240\" y2=\"215\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"215\" x2=\"300\" y2=\"155\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"215\" x2=\"322\" y2=\"215\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<line x1=\"130\" y1=\"155\" x2=\"155\" y2=\"130\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<line x1=\"70\" y1=\"85\" x2=\"70\" y2=\"52\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<circle cx=\"70\" cy=\"215\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"240\" cy=\"215\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"300\" cy=\"155\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"130\" cy=\"155\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"70\" cy=\"85\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"240\" cy=\"85\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"300\" cy=\"25\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"130\" cy=\"25\" r=\"3.5\" fill=\"#334155\"/>\n<text x=\"38\" y=\"238\" font-size=\"15\">O(0; 0; 0)</text><text x=\"234\" y=\"238\" font-size=\"16\">A</text>\n<text x=\"306\" y=\"160\" font-size=\"15\">B(4; 5; 0)</text><text x=\"108\" y=\"160\" font-size=\"16\">C</text>\n<text x=\"2\" y=\"90\" font-size=\"15\">E(0; 0; 3)</text><text x=\"248\" y=\"90\" font-size=\"16\">F</text>\n<text x=\"308\" y=\"30\" font-size=\"16\">G</text><text x=\"122\" y=\"16\" font-size=\"16\">H</text>\n<text x=\"318\" y=\"200\" font-size=\"15\" font-style=\"italic\">x</text>\n<text x=\"160\" y=\"128\" font-size=\"15\" font-style=\"italic\">y</text>\n<text x=\"54\" y=\"52\" font-size=\"15\" font-style=\"italic\">z</text>\n</svg></div>",
+        "statements": [
+          {
+            "text": "$\\overrightarrow{EH} = \\overrightarrow{FG}$.",
+            "answer": true
+          },
+          {
+            "text": "$\\overrightarrow{OA} + \\overrightarrow{OE} + \\overrightarrow{OC} = \\overrightarrow{OG}$.",
+            "answer": true
+          },
+          {
+            "text": "Độ dài $EB$ bằng $50$.",
+            "answer": false
+          },
+          {
+            "text": "Góc giữa hai vectơ $\\overrightarrow{EA}$ và $\\overrightarrow{EB}$ bằng $60^\\circ$.",
+            "answer": false
+          }
+        ],
+        "giaiThich": "Từ hình vẽ, $A(4;\\ 0;\\ 0)$, $C(0;\\ 5;\\ 0)$, $F(4;\\ 0;\\ 3)$, $G(4;\\ 5;\\ 3)$, $H(0;\\ 5;\\ 3)$. a) $\\overrightarrow{EH} = (0;\\ 5;\\ 0) = \\overrightarrow{FG}$ — Đúng. b) Đây là quy tắc hình hộp: $\\overrightarrow{OA} + \\overrightarrow{OC} + \\overrightarrow{OE} = \\overrightarrow{OG}$ — Đúng. c) $EB = \\sqrt{4^2 + 5^2 + 3^2} = \\sqrt{50}$, không phải $50$ — Sai. d) $\\overrightarrow{EA} = (4;\\ 0;\\ -3)$, $\\overrightarrow{EB} = (4;\\ 5;\\ -3)$ nên $\\cos\\left(\\overrightarrow{EA}, \\overrightarrow{EB}\\right) = \\dfrac{16 + 0 + 9}{5\\sqrt{50}} = \\dfrac{\\sqrt{2}}{2}$, góc bằng $45^\\circ$ chứ không phải $60^\\circ$ — Sai."
+      },
+      {
+        "phan": "II",
+        "so": 2,
+        "type": "tf",
+        "q": "Cho hàm số $y = \\dfrac{ax^2 + bx + c}{x - 2}$ $(a \\ne 0)$ có bảng biến thiên như hình vẽ:<div class=\"fig\"><table class=\"bbt\">\n<tr><td>$x$</td><td>$-\\infty$</td><td></td><td>$1$</td><td></td><td>$2$</td><td></td><td>$3$</td><td></td><td>$+\\infty$</td></tr>\n<tr><td>$y'$</td><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>||</td><td>$-$</td><td>$0$</td><td>$+$</td><td></td></tr>\n<tr><td>$y$</td><td>$-\\infty$</td><td class=\"arrow\">↗</td><td>$1$</td><td class=\"arrow\">↘</td><td>$-\\infty$ || $+\\infty$</td><td class=\"arrow\">↘</td><td>$5$</td><td class=\"arrow\">↗</td><td>$+\\infty$</td></tr>\n</table></div>",
+        "statements": [
+          {
+            "text": "Hàm số có giá trị cực tiểu bằng $5$.",
+            "answer": true
+          },
+          {
+            "text": "Đồ thị hàm số có đường tiệm cận đứng là $x = 2$.",
+            "answer": true
+          },
+          {
+            "text": "Hàm số nghịch biến trên khoảng $(1;\\ 3)$.",
+            "answer": false
+          },
+          {
+            "text": "$a + 2b + 3c = -4$.",
+            "answer": true
+          }
+        ],
+        "giaiThich": "a) Bảng biến thiên cho thấy hàm số đạt cực tiểu tại $x = 3$ với giá trị $5$ — Đúng. b) Hàm số không xác định tại $x = 2$ và $y \\to \\pm\\infty$ khi $x \\to 2$ nên tiệm cận đứng là $x = 2$ — Đúng. c) Hàm số không xác định tại $x = 2 \\in (1;\\ 3)$ nên chỉ nghịch biến trên từng khoảng $(1;\\ 2)$ và $(2;\\ 3)$, không nghịch biến trên cả khoảng $(1;\\ 3)$ — Sai. d) Viết $y = mx + n + \\dfrac{r}{x - 2}$ thì $y' = m - \\dfrac{r}{(x-2)^2}$; $y' = 0$ tại $x = 1$ và $x = 3$ cho $r = m$. Lại có $y(1) = n = 1$ và $y(3) = 3m + n + r = 5$ nên $m = r = 1$. Vậy $y = x + 1 + \\dfrac{1}{x - 2} = \\dfrac{x^2 - x - 1}{x - 2}$, tức $a = 1$, $b = -1$, $c = -1$ và $a + 2b + 3c = 1 - 2 - 3 = -4$ — Đúng."
+      },
+      {
+        "phan": "III",
+        "so": 1,
+        "type": "short",
+        "q": "Cho tứ diện đều $ABCD$ có cạnh bằng $1$. Tích vô hướng của hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ có giá trị bằng bao nhiêu?",
+        "dapAn": "0,5",
+        "giaiThich": "Tam giác $ABC$ đều nên góc giữa $\\overrightarrow{AB}$ và $\\overrightarrow{AC}$ bằng $60^\\circ$. Vậy $\\overrightarrow{AB} \\cdot \\overrightarrow{AC} = AB \\cdot AC \\cdot \\cos 60^\\circ = 1 \\cdot 1 \\cdot \\dfrac{1}{2} = 0{,}5$."
+      },
+      {
+        "phan": "III",
+        "so": 2,
+        "type": "short",
+        "q": "Sau khi uống một liều thuốc, nồng độ thuốc trong máu của bệnh nhân sau $t$ giờ được mô hình hóa bởi công thức $C(t) = 10te^{-\\frac{t}{2}}$ (mg/L), $t \\ge 0$. Bệnh nhân uống liều thứ hai giống hệt sau liều đầu $a$ giờ và nồng độ thuốc trong máu bằng tổng nồng độ do hai liều tạo ra. Để tránh ngộ độc, nồng độ thuốc không được vượt quá $10$ mg/L tại bất kỳ thời điểm nào. Hỏi phải đợi ít nhất bao nhiêu giờ mới được uống liều thứ hai (làm tròn kết quả đến hàng phần mười)?",
+        "dapAn": "4,6",
+        "giaiThich": "Một liều đơn độc đạt nồng độ cao nhất tại $t = 2$ (vì $C'(t) = 10e^{-t/2}\\left(1 - \\dfrac{t}{2}\\right)$), giá trị $C(2) = \\dfrac{20}{e} \\approx 7{,}36 < 10$ nên liều đầu không gây ngộ độc. Sau liều thứ hai tại thời điểm $a$, nồng độ tổng là $g(t) = C(t) + C(t - a)$ với $t \\ge a$; khảo sát $g$ (đạo hàm và tính số) cho thấy giá trị lớn nhất của $g$ giảm dần khi $a$ tăng và bằng $10$ khi $a \\approx 4{,}58$. Kiểm tra: với $a = 4{,}5$ nồng độ tổng lớn nhất khoảng $10{,}08 > 10$ (chưa an toàn), với $a = 4{,}6$ khoảng $9{,}98 < 10$ (an toàn). Vậy phải đợi ít nhất khoảng $4{,}6$ giờ."
+      },
+      {
+        "phan": "III",
+        "so": 3,
+        "type": "short",
+        "q": "Trong không gian $Oxyz$, cho ba điểm $A(1;\\ 0;\\ -3)$, $B(3;\\ 2;\\ 1)$, $C(-1;\\ 4;\\ 2)$. Độ dài của vectơ $\\vec{u} = \\overrightarrow{AB} + \\overrightarrow{AC}$ bằng bao nhiêu (làm tròn kết quả đến hàng phần mười)?",
+        "dapAn": "10,8",
+        "giaiThich": "$\\overrightarrow{AB} = (2;\\ 2;\\ 4)$ và $\\overrightarrow{AC} = (-2;\\ 4;\\ 5)$ nên $\\vec{u} = (0;\\ 6;\\ 9)$. Vậy $|\\vec{u}| = \\sqrt{0^2 + 6^2 + 9^2} = \\sqrt{117} \\approx 10{,}8$."
+      },
+      {
+        "phan": "III",
+        "so": 4,
+        "type": "short",
+        "q": "Cho hình lăng trụ $ABC.A'B'C'$. Gọi $O$ là giao điểm của $AB'$ và $A'B$, $M$ là trung điểm của $A'B'$ (như hình vẽ). Biết $\\overrightarrow{C'C} = k\\overrightarrow{OM}$, $k \\in \\mathbb{R}$. Giá trị của $k$ bằng bao nhiêu?<div class=\"fig\"><svg viewBox=\"0 0 370 315\" class=\"svg-fig\" role=\"img\" aria-label=\"Hình lăng trụ ABC.A'B'C', O là giao điểm của AB' và A'B, M là trung điểm của A'B'\">\n<line x1=\"70\" y1=\"215\" x2=\"300\" y2=\"215\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"70,35 185,105 300,35\" fill=\"none\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"35\" x2=\"70\" y2=\"215\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"185\" y1=\"105\" x2=\"185\" y2=\"285\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"300\" y1=\"35\" x2=\"300\" y2=\"215\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"215\" x2=\"185\" y2=\"285\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"185\" y1=\"285\" x2=\"300\" y2=\"215\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"215\" x2=\"185\" y2=\"105\" stroke=\"#b91c1c\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"35\" x2=\"185\" y2=\"285\" stroke=\"#b91c1c\" stroke-width=\"2\"/>\n<line x1=\"128\" y1=\"70\" x2=\"128\" y2=\"160\" stroke=\"#b91c1c\" stroke-width=\"2\"/>\n<circle cx=\"70\" cy=\"35\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"185\" cy=\"105\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"300\" cy=\"35\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"70\" cy=\"215\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"185\" cy=\"285\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"300\" cy=\"215\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"128\" cy=\"70\" r=\"4\" fill=\"#b91c1c\"/><circle cx=\"128\" cy=\"160\" r=\"4\" fill=\"#b91c1c\"/>\n<text x=\"42\" y=\"32\" font-size=\"16\">A′</text><text x=\"192\" y=\"110\" font-size=\"16\">B′</text>\n<text x=\"308\" y=\"32\" font-size=\"16\">C′</text><text x=\"48\" y=\"222\" font-size=\"16\">A</text>\n<text x=\"178\" y=\"306\" font-size=\"16\">B</text><text x=\"308\" y=\"222\" font-size=\"16\">C</text>\n<text x=\"108\" y=\"62\" font-size=\"16\">M</text><text x=\"104\" y=\"166\" font-size=\"16\">O</text>\n</svg></div>",
+        "dapAn": "-2",
+        "giaiThich": "Đặt $\\overrightarrow{AB} = \\vec{b}$ và $\\overrightarrow{AA'} = \\vec{h}$. Khi đó $\\overrightarrow{C'C} = -\\vec{h}$. Điểm $O$ là trung điểm của $AB'$ nên $\\overrightarrow{AO} = \\dfrac{1}{2}\\left(\\vec{b} + \\vec{h}\\right)$; điểm $M$ là trung điểm của $A'B'$ nên $\\overrightarrow{AM} = \\vec{h} + \\dfrac{1}{2}\\vec{b}$. Suy ra $\\overrightarrow{OM} = \\overrightarrow{AM} - \\overrightarrow{AO} = \\dfrac{1}{2}\\vec{h}$, do đó $\\overrightarrow{C'C} = -2\\overrightarrow{OM}$ và $k = -2$."
+      },
+      {
+        "phan": "IV",
+        "so": 1,
+        "type": "essay",
+        "q": "Trong không gian $Oxyz$, cho ba điểm không thẳng hàng $A(2;\\ -1;\\ 3)$, $B(1;\\ 2;\\ -1)$ và $C(-4;\\ 3;\\ 2)$. Tìm tọa độ điểm $D$ sao cho tứ giác $ABCD$ là hình bình hành.",
+        "dapAn": "$D(-3;\\ 0;\\ 6)$",
+        "giaiThich": "$ABCD$ là hình bình hành khi $\\overrightarrow{AD} = \\overrightarrow{BC}$. Ta có $\\overrightarrow{BC} = (-4 - 1;\\ 3 - 2;\\ 2 - (-1)) = (-5;\\ 1;\\ 3)$. Gọi $D(x;\\ y;\\ z)$ thì $\\overrightarrow{AD} = (x - 2;\\ y + 1;\\ z - 3)$; đồng nhất hai vectơ được $x = -3$, $y = 0$, $z = 6$. Vậy $D(-3;\\ 0;\\ 6)$."
+      },
+      {
+        "phan": "IV",
+        "so": 2,
+        "type": "essay",
+        "q": "Một nhà kho dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ có chiều dài $AB = 6$ m, chiều rộng $AD = 4$ m và chiều cao $AA' = 4$ m. Chọn hệ trục tọa độ $Oxyz$ như hình vẽ (đơn vị trên mỗi trục là mét). Một bóng đèn được treo tại tâm $I$ của trần nhà $A'B'C'D'$ và một camera giám sát gắn tại trung điểm $K$ của cạnh $CC'$.<div class=\"fig\"><svg viewBox=\"0 0 380 290\" class=\"svg-fig\" role=\"img\" aria-label=\"Nhà kho hình hộp chữ nhật ABCD.A'B'C'D' trong hệ trục Oxyz với A trùng O, bóng đèn I ở tâm trần nhà, camera K ở trung điểm CC'\">\n<line x1=\"150\" y1=\"170\" x2=\"70\" y2=\"250\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"150\" y1=\"170\" x2=\"320\" y2=\"170\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<line x1=\"150\" y1=\"170\" x2=\"150\" y2=\"60\" stroke=\"#94a3b8\" stroke-dasharray=\"5 5\"/>\n<polygon points=\"150,60 70,140 240,140 320,60\" fill=\"rgba(82,183,136,.12)\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"250\" x2=\"70\" y2=\"140\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"250\" x2=\"240\" y2=\"140\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"320\" y1=\"170\" x2=\"320\" y2=\"60\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"70\" y1=\"250\" x2=\"240\" y2=\"250\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"240\" y1=\"250\" x2=\"320\" y2=\"170\" stroke=\"#16796f\" stroke-width=\"2\"/>\n<line x1=\"150\" y1=\"60\" x2=\"240\" y2=\"140\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/>\n<line x1=\"70\" y1=\"140\" x2=\"320\" y2=\"60\" stroke=\"#94a3b8\" stroke-width=\"1.6\"/>\n<line x1=\"70\" y1=\"250\" x2=\"42\" y2=\"278\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<line x1=\"320\" y1=\"170\" x2=\"356\" y2=\"170\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<line x1=\"150\" y1=\"60\" x2=\"150\" y2=\"28\" stroke=\"#334155\" stroke-width=\"1.4\"/>\n<circle cx=\"150\" cy=\"170\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"70\" cy=\"250\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"240\" cy=\"250\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"320\" cy=\"170\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"150\" cy=\"60\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"70\" cy=\"140\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"240\" cy=\"140\" r=\"3.5\" fill=\"#334155\"/><circle cx=\"320\" cy=\"60\" r=\"3.5\" fill=\"#334155\"/>\n<circle cx=\"195\" cy=\"100\" r=\"5\" fill=\"#f59e0b\" stroke=\"#b91c1c\"/>\n<circle cx=\"240\" cy=\"195\" r=\"4\" fill=\"#b91c1c\"/>\n<text x=\"92\" y=\"178\" font-size=\"15\">A ≡ O</text><text x=\"48\" y=\"256\" font-size=\"16\">B</text>\n<text x=\"232\" y=\"272\" font-size=\"16\">C</text><text x=\"324\" y=\"190\" font-size=\"16\">D</text>\n<text x=\"124\" y=\"62\" font-size=\"16\">A′</text><text x=\"42\" y=\"146\" font-size=\"16\">B′</text>\n<text x=\"246\" y=\"146\" font-size=\"16\">C′</text><text x=\"326\" y=\"56\" font-size=\"16\">D′</text>\n<text x=\"188\" y=\"90\" font-size=\"16\">I</text><text x=\"250\" y=\"200\" font-size=\"16\">K</text>\n<text x=\"30\" y=\"272\" font-size=\"15\" font-style=\"italic\">x</text>\n<text x=\"358\" y=\"162\" font-size=\"15\" font-style=\"italic\">y</text>\n<text x=\"158\" y=\"34\" font-size=\"15\" font-style=\"italic\">z</text>\n</svg></div><br>a) Tìm tọa độ của bóng đèn được treo tại điểm $I$.<br>b) Người ta muốn mắc hai đoạn dây điện đi thẳng từ vị trí ổ điện $M$ nằm trên mặt phẳng $(AA'B'B)$ đến vị trí bóng đèn treo tại $I$ và đến camera giám sát gắn tại $K$. Xác định tọa độ điểm $M$ để việc lắp đặt đó tốn ít dây điện nhất.",
+        "dapAn": "a) $I(3;\\ 2;\\ 4)$; b) $M\\left(4;\\ 0;\\ \\dfrac{10}{3}\\right)$",
+        "giaiThich": "Theo hình vẽ, $A \\equiv O$, $B$ thuộc tia $Ox$, $D$ thuộc tia $Oy$, $A'$ thuộc tia $Oz$ nên $A(0;\\ 0;\\ 0)$, $B(6;\\ 0;\\ 0)$, $D(0;\\ 4;\\ 0)$, $C(6;\\ 4;\\ 0)$, $A'(0;\\ 0;\\ 4)$, $B'(6;\\ 0;\\ 4)$, $C'(6;\\ 4;\\ 4)$, $D'(0;\\ 4;\\ 4)$ và $K$ là trung điểm của $CC'$ nên $K(6;\\ 4;\\ 2)$. a) $I$ là tâm của $A'B'C'D'$ nên là trung điểm của $A'C'$: $I\\left(\\dfrac{0 + 6}{2};\\ \\dfrac{0 + 4}{2};\\ 4\\right) = (3;\\ 2;\\ 4)$. b) Mặt phẳng $(AA'B'B)$ là mặt phẳng $y = 0$. Lấy $I'(3;\\ -2;\\ 4)$ đối xứng với $I$ qua mặt phẳng này; với mọi $M$ thuộc mặt phẳng, $MI = MI'$ nên $MI + MK = MI' + MK \\ge I'K$, dấu bằng khi $M$ là giao điểm của đoạn $I'K$ với mặt phẳng $y = 0$. Đường thẳng $I'K$ có phương trình tham số $(3 + 3t;\\ -2 + 6t;\\ 4 - 2t)$; cho $-2 + 6t = 0$ được $t = \\dfrac{1}{3}$, suy ra $M\\left(4;\\ 0;\\ \\dfrac{10}{3}\\right)$."
+      },
+      {
+        "phan": "IV",
+        "so": 3,
+        "type": "essay",
+        "q": "Một bác tài xế thống kê lại độ dài quãng đường (đơn vị: km) bác đã lái xe mỗi ngày trong một tháng ở bảng sau:<div class=\"fig\"><table class=\"data-table\"><tr><th>Độ dài quãng đường (km)</th><td>[50; 100)</td><td>[100; 150)</td><td>[150; 200)</td><td>[200; 250)</td><td>[250; 300)</td></tr><tr><th>Số ngày</th><td>5</td><td>10</td><td>9</td><td>4</td><td>2</td></tr></table></div>Tính phương sai và độ lệch chuẩn của mẫu số liệu ghép nhóm trên.",
+        "dapAn": "$s^2 = 3100$; $s \\approx 55{,}68$ (km)",
+        "giaiThich": "Cỡ mẫu $n = 5 + 10 + 9 + 4 + 2 = 30$. Giá trị đại diện của các nhóm là $75;\\ 125;\\ 175;\\ 225;\\ 275$ (km). Số trung bình $\\overline{x} = \\dfrac{5 \\cdot 75 + 10 \\cdot 125 + 9 \\cdot 175 + 4 \\cdot 225 + 2 \\cdot 275}{30} = 155$ (km). Phương sai $s^2 = \\dfrac{1}{30}\\left[5(75 - 155)^2 + 10(125 - 155)^2 + 9(175 - 155)^2 + 4(225 - 155)^2 + 2(275 - 155)^2\\right] = \\dfrac{93000}{30} = 3100$. Độ lệch chuẩn $s = \\sqrt{3100} \\approx 55{,}68$ (km)."
+      }
+    ]
+  }
 ];

@@ -88,9 +88,13 @@
     return a.toLowerCase() === b.toLowerCase();
   }
 
-  // Điểm tối đa của một câu (phần tự luận trả về 0 vì giáo viên chấm)
+  // Điểm tối đa của một câu (phần tự luận trả về 0 vì giáo viên chấm).
+  // Câu có trường diem riêng (ví dụ đề Phú Thọ Phần I mỗi câu 0,35)
+  // thì dùng diem đó thay cho thang mặc định.
   function maxScore(q) {
     var t = qType(q);
+    if (t === "essay") return 0;
+    if (typeof q.diem === "number") return q.diem;
     if (t === "mcq") return 0.25;
     if (t === "tf") return 1;
     if (t === "short") return 0.5;
@@ -101,13 +105,14 @@
   // short -> chuỗi, essay -> chuỗi (không chấm tự động)
   function scoreQuestion(q, ans) {
     var t = qType(q);
-    if (t === "mcq") return ans === q.answer ? 0.25 : 0;
-    if (t === "short") return shortCorrect(q, ans) ? 0.5 : 0;
+    if (t === "mcq") return ans === q.answer ? maxScore(q) : 0;
+    if (t === "short") return shortCorrect(q, ans) ? maxScore(q) : 0;
     if (t === "tf") {
       if (!ans) return 0;
       var dung = 0;
       q.statements.forEach(function (st, i) { if (ans[i] === st.answer) dung++; });
-      return [0, 0.1, 0.25, 0.5, 1][dung] || 0;
+      // Thang 0 / 0,1 / 0,25 / 0,5 / 1 cho câu 1 điểm, tỉ lệ theo diem nếu khác
+      return ([0, 0.1, 0.25, 0.5, 1][dung] || 0) * maxScore(q);
     }
     return 0;
   }
