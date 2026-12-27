@@ -222,3 +222,72 @@ table.bbt .arrow { color: #16796f; font-size: 20px; border-left: none; border-ri
 .slide .tf-text { font-size: clamp(19px, 3vw, 30px); }
 .slide .fig { background: rgba(255,255,255,.92); border-radius: 12px; padding: 10px; max-width: 760px; }
 .slide-solution { margin-top: 22px; font-size: clamp(17px, 2.4vw, 24px); max-height: 38vh; overflow-y: auto; }
+
+/* Khi trình chiếu chỉ hiện slide: ẩn mọi khối khác ngoài <main> (kể cả khung quiz) */
+body.presenting > section { display: none; }
+.slide { padding-bottom: 92px; }
+
+/* ---------- Trình chiếu nền tối: rà soát tương phản toàn bộ 17 đề ----------
+   Nguyên tắc: nội dung nền sáng (bảng, hình, hộp lời giải) dùng chữ tối;
+   nội dung trực tiếp trên nền xanh đen dùng chữ sáng. */
+.slide .fig { color: #1a2b21; }
+.slide table { background: #ffffff; color: #1a2b21; }
+.slide table td, .slide table th { color: #1a2b21; }
+.slide table th { background: #d8f3dc; }
+.slide table .arrow { color: #0f766e; }
+
+/* Hình SVG (kể cả hình không bọc trong .fig): nền sáng như tờ giấy */
+.slide svg:not(mjx-container > svg) {
+  background: rgba(255,255,255,.94); border-radius: 12px; padding: 6px;
+}
+.slide .q-body svg:not(mjx-container > svg),
+.slide .tf-text svg:not(mjx-container > svg),
+.slide .fb-body svg:not(mjx-container > svg) {
+  display: block; margin: 12px auto; width: min(460px, 92%); height: auto;
+}
+.slide .svg-fig { max-width: 460px; }
+/* Lưới đồ thị, cạnh khuất nét đứt và mặt khối quá nhạt trên nền sáng */
+.slide svg [stroke="#94a3b8"] { stroke: #64748b; }
+.slide svg [fill="#94a3b8"] { fill: #64748b; }
+.slide svg rect[fill="#52b788"] { fill: #2d6a4f; }
+.slide svg polygon[fill="#e3f2fd"] { fill: #5b93c4; }
+.slide svg polygon[fill="#bbdefb"] { fill: #4a7ca5; }
+.slide svg polygon[fill="#f5f9ff"] { fill: #6fa3cc; }
+.slide svg polygon[fill="#eceff1"] { fill: #78909c; }
+.slide svg polygon[fill="#cfd8dc"] { fill: #607d8b; }
+.slide svg polygon[fill="#b0bec5"] { fill: #546e7a; }
+.slide svg polygon[fill="#90a4ae"] { fill: #455a64; }
+.slide svg [stroke="#999"] { stroke: #6b7280; }
+.slide svg rect[fill="#7b8cff"] { fill: #4f63d2; }
+/* Vùng tô mờ phân biệt miền/mặt: tăng độ đậm khi trình chiếu */
+.slide svg [fill="rgba(245,158,11,.14)"] { fill: rgba(245,158,11,.34); }
+.slide svg [fill="rgba(245,158,11,.10)"] { fill: rgba(245,158,11,.28); }
+.slide svg [fill="rgba(47,109,179,.16)"] { fill: rgba(47,109,179,.36); }
+.slide svg [fill="rgba(47,109,179,.15)"] { fill: rgba(47,109,179,.34); }
+
+/* Hộp đáp án/lời giải: nền xanh nhạt nên chữ phải tối */
+.slide .slide-solution { background: #ecfdf5; color: #1a2b21; border: 1px solid #6ee7b7; }
+.slide .slide-solution .fb-head { color: #14532d; }
+.slide .slide-solution .note-thieu-loigiai { color: #475569; }
+.slide .slide-solution a { color: #1d4ed8; }
+
+/* Hàng đúng/sai và nút Đúng/Sai trên nền tối */
+.slide .tf-row.tf-ok { background: rgba(16,185,129,.16); border-color: #34d399; }
+.slide .tf-row.tf-no { background: rgba(239,68,68,.16); border-color: #f87171; }
+.slide .tf-btn {
+  background: rgba(255,255,255,.08); color: #f2f8f4;
+  border-color: rgba(255,255,255,.4); font-size: clamp(16px, 2.2vw, 22px);
+  padding: 10px 22px;
+}
+.slide .tf-btn.selected { background: rgba(255,255,255,.2); color: #ffffff; border-color: #ffffff; }
+.slide .tf-btn.correct, .slide .tf-btn.correct:disabled {
+  background: #047857; color: #ffffff; border-color: #34d399;
+  -webkit-text-fill-color: #ffffff;
+}
+.slide .tf-btn.wrong, .slide .tf-btn.wrong:disabled {
+  background: #b91c1c; color: #ffffff; border-color: #f87171;
+  -webkit-text-fill-color: #ffffff;
+}
+
+/* Phương án đúng khi hiện đáp án */
+.slide .option.correct .opt-letter { background: #047857; color: #ffffff; }
