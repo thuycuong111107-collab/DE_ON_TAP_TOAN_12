@@ -54,14 +54,23 @@
     return "Câu " + (idx + 1);
   }
 
-  function partHeading(phan) {
+  function partHeading(phan, exam) {
     var names = {
-      "I": "PHẦN I. TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN (3,0 điểm)",
-      "II": "PHẦN II. TRẮC NGHIỆM ĐÚNG – SAI (2,0 điểm)",
-      "III": "PHẦN III. TRẮC NGHIỆM TRẢ LỜI NGẮN (2,0 điểm)",
-      "IV": "PHẦN IV. TỰ LUẬN (3,0 điểm)"
+      "I": "PHẦN I. TRẮC NGHIỆM NHIỀU PHƯƠNG ÁN LỰA CHỌN",
+      "II": "PHẦN II. TRẮC NGHIỆM ĐÚNG – SAI",
+      "III": "PHẦN III. TRẮC NGHIỆM TRẢ LỜI NGẮN",
+      "IV": "PHẦN IV. TỰ LUẬN"
     };
-    return names[phan] || ("PHẦN " + phan);
+    if (!names[phan]) return "PHẦN " + phan;
+    var pts;
+    if (exam) {
+      var auto = exam.questions.reduce(function (s, q) { return s + maxScore(q); }, 0);
+      pts = phan === "IV"
+        ? Math.max(0, Math.round((10 - auto) * 100) / 100)
+        : exam.questions.filter(function (q) { return q.phan === phan; })
+            .reduce(function (s, q) { return s + maxScore(q); }, 0);
+    }
+    return names[phan] + (pts !== undefined ? " (" + fmtDiem(pts) + " điểm)" : "");
   }
 
   // Chuẩn hóa đáp án trả lời ngắn: bỏ khoảng trắng, phẩy -> chấm
@@ -277,7 +286,7 @@
     exam.questions.forEach(function (q, i) {
       if (q.phan && q.phan !== lastPhan) {
         lastPhan = q.phan;
-        html += '<h3 class="part-title">' + partHeading(q.phan) + "</h3>";
+        html += '<h3 class="part-title">' + partHeading(q.phan, exam) + "</h3>";
       }
       html += '<div class="question-card">' +
         '<div class="q-title">' + qLabel(q, i) + "</div>" +
@@ -423,6 +432,9 @@
     var answers = {};   // idx -> bài làm
     var submitted = false;
     var remain = (exam.thoiGianPhut || 90) * 60;
+    var essayCount = exam.questions.filter(function (q) { return qType(q) === "essay"; }).length;
+    var autoMax = exam.questions.reduce(function (s, q) { return s + maxScore(q); }, 0);
+    var essayMax = Math.max(0, Math.round((10 - autoMax) * 100) / 100);
 
     function fmtTime(s) {
       var m = Math.floor(s / 60), ss = s % 60;
@@ -451,7 +463,7 @@
         var t = qType(q);
         if (q.phan && q.phan !== lastPhan) {
           lastPhan = q.phan;
-          html += '<h3 class="part-title">' + partHeading(q.phan) + "</h3>";
+          html += '<h3 class="part-title">' + partHeading(q.phan, exam) + "</h3>";
         }
         html += '<div class="question-card" id="qcard-' + i + '">' +
           '<div class="q-title">' + qLabel(q, i) + "</div>" +
@@ -479,7 +491,8 @@
         }
         if (submitted) {
           if (t === "essay") {
-            html += '<div class="feedback ok"><div class="fb-head">Phần tự luận do cô chấm (tối đa 1 điểm). ' +
+            html += '<div class="feedback ok"><div class="fb-head">Phần tự luận do cô chấm (tối đa ' +
+              fmtDiem(essayCount ? essayMax / essayCount : 0) + ' điểm). ' +
               answerHeadHTML(q) + "</div>" + giaiThichHTML(q) + "</div>";
           } else {
             var diem = scoreQuestion(q, answers[i]);
@@ -550,7 +563,7 @@
         " / " + fmtDiem(toiDa) + " điểm" + (coTuLuan ? " (Phần I–III)" : "") + "</h3>" +
         "<p>" + (hetGio ? "Đã hết giờ, hệ thống tự nộp bài. " : "") +
         (coTuLuan
-          ? "Phần IV tự luận (3 điểm) do cô chấm, tổng điểm toàn bài tối đa 10 điểm. "
+          ? "Phần IV tự luận (" + fmtDiem(essayMax) + " điểm) do cô chấm, tổng điểm toàn bài tối đa 10 điểm. "
           : "") +
         "Xem lại từng câu và lời giải ở bên dưới nhé.</p></div>";
       window.scrollTo({ top: 0, behavior: "smooth" });

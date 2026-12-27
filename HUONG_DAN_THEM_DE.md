@@ -57,7 +57,7 @@ Trang web gồm các file: `index.html`, `style.css`, `app.js`, `data.js`,
      giaiThich: "Lời giải chi tiết" },
    ```
 
-   **Tự luận** (`type: "essay"`, giáo viên chấm, mỗi câu 1 điểm):
+   **Tự luận** (`type: "essay"`, giáo viên chấm; điểm tự luận = 10 trừ tổng điểm Phần I–III, chia đều cho các câu tự luận):
 
    ```js
    { phan: "IV", so: 1, type: "essay",
