@@ -96,7 +96,7 @@
     if (t === "essay") return 0;
     if (typeof q.diem === "number") return q.diem;
     if (t === "mcq") return 0.25;
-    if (t === "tf") return 1;
+    if (t === "tf") return typeof q.diemY === "number" ? q.diemY * q.statements.length : 1;
     if (t === "short") return 0.5;
     return 0;
   }
@@ -111,6 +111,8 @@
       if (!ans) return 0;
       var dung = 0;
       q.statements.forEach(function (st, i) { if (ans[i] === st.answer) dung++; });
+      // Đề GDTX có thể chấm tuyến tính theo ý (trường diemY, ví dụ 0,25/ý)
+      if (typeof q.diemY === "number") return dung * q.diemY;
       // Thang 0 / 0,1 / 0,25 / 0,5 / 1 cho câu 1 điểm, tỉ lệ theo diem nếu khác
       return ([0, 0.1, 0.25, 0.5, 1][dung] || 0) * maxScore(q);
     }
@@ -231,11 +233,40 @@
   }
 
   // ---------- Trang chủ ----------
+  var GROUPS = [
+    { key: "thpt", title: "Đề ôn thi cuối học kỳ I – Toán 12" },
+    { key: "gdtx", title: "Đề kiểm tra cuối học kỳ I – GDTX (Giáo dục thường xuyên)" }
+  ];
+
+  function examCardHTML(ex, idx) {
+    var base = "#/de/" + encodeURIComponent(ex.id) + "/";
+    var buttons =
+      '<a class="btn btn-baigiang" href="' + base + 'bai-giang">📖 Bài giảng</a>' +
+      '<a class="btn btn-luyentap" href="' + base + 'luyen-tap">✏️ Luyện tập</a>' +
+      '<a class="btn btn-lambai" href="' + base + 'lam-bai">📝 Làm bài</a>' +
+      '<a class="btn btn-trinhchieu" href="' + base + 'trinh-chieu">🖥️ Trình chiếu</a>';
+    if (ex.pdfDe) {
+      buttons += '<a class="btn btn-pdf" target="_blank" rel="noopener" href="' +
+        encodeURI(ex.pdfDe) + '">📄 Xem đề (PDF)</a>';
+    }
+    if (ex.pdfDapAn) {
+      buttons += '<a class="btn btn-dapan" target="_blank" rel="noopener" href="' +
+        encodeURI(ex.pdfDapAn) + '">✅ Xem đáp án</a>';
+    }
+    var meta = esc(ex.moTa || "");
+    if (ex.questions) meta += (meta ? " · " : "") + ex.questions.length + " câu";
+    if (ex.thoiGianPhut) meta += " · " + ex.thoiGianPhut + " phút";
+    return '<div class="exam-card"><div class="exam-info">' +
+      '<div class="badge">' + idx + "</div><div>" +
+      '<div class="exam-title">' + esc(ex.title) + "</div>" +
+      '<div class="exam-meta">' + meta + "</div></div></div>" +
+      '<div class="btn-group">' + buttons + "</div></div>";
+  }
+
   function renderHome() {
     stopTimer();
     document.body.classList.remove("presenting");
-    var html = '<h2 class="section-title">Đề ôn thi cuối học kỳ I – Toán 12</h2>' +
-      '<input class="search-box" id="searchBox" type="text" placeholder="Tìm đề theo tên..." autocomplete="off">' +
+    var html = '<input class="search-box" id="searchBox" type="text" placeholder="Tìm đề theo tên..." autocomplete="off">' +
       '<div id="examList"></div>';
     app.innerHTML = html;
 
@@ -244,38 +275,22 @@
 
     function drawList(keyword) {
       var kw = boDau(keyword || "");
-      var items = window.EXAMS.filter(function (ex) {
-        return !kw || boDau(ex.title + " " + (ex.moTa || "")).indexOf(kw) !== -1;
+      var out = "";
+      GROUPS.forEach(function (g) {
+        var items = window.EXAMS.filter(function (ex) {
+          if ((ex.nhom || "thpt") !== g.key) return false;
+          var hay = ex.title + " " + (ex.moTa || "") + " " + g.title +
+            (g.key === "gdtx" ? " gdtx giao duc thuong xuyen" : " thpt");
+          if (!kw) return true;
+          var hayBd = boDau(hay);
+          return kw.split(/\s+/).every(function (w) { return hayBd.indexOf(w) !== -1; });
+        });
+        if (!items.length) return;
+        out += '<h2 class="section-title">' + esc(g.title) + "</h2>";
+        out += items.map(function (ex, i) { return examCardHTML(ex, i + 1); }).join("");
       });
-      if (!items.length) {
-        listEl.innerHTML = '<div class="empty-note">Không tìm thấy đề nào khớp với từ khóa.</div>';
-        return;
-      }
-      listEl.innerHTML = items.map(function (ex) {
-        var idx = window.EXAMS.indexOf(ex) + 1;
-        var base = "#/de/" + encodeURIComponent(ex.id) + "/";
-        var buttons =
-          '<a class="btn btn-baigiang" href="' + base + 'bai-giang">📖 Bài giảng</a>' +
-          '<a class="btn btn-luyentap" href="' + base + 'luyen-tap">✏️ Luyện tập</a>' +
-          '<a class="btn btn-lambai" href="' + base + 'lam-bai">📝 Làm bài</a>' +
-          '<a class="btn btn-trinhchieu" href="' + base + 'trinh-chieu">🖥️ Trình chiếu</a>';
-        if (ex.pdfDe) {
-          buttons += '<a class="btn btn-pdf" target="_blank" rel="noopener" href="' +
-            encodeURI(ex.pdfDe) + '">📄 Xem đề (PDF)</a>';
-        }
-        if (ex.pdfDapAn) {
-          buttons += '<a class="btn btn-dapan" target="_blank" rel="noopener" href="' +
-            encodeURI(ex.pdfDapAn) + '">✅ Xem đáp án</a>';
-        }
-        var meta = esc(ex.moTa || "");
-        if (ex.questions) meta += (meta ? " · " : "") + ex.questions.length + " câu";
-        if (ex.thoiGianPhut) meta += " · " + ex.thoiGianPhut + " phút";
-        return '<div class="exam-card"><div class="exam-info">' +
-          '<div class="badge">' + idx + "</div><div>" +
-          '<div class="exam-title">' + esc(ex.title) + "</div>" +
-          '<div class="exam-meta">' + meta + "</div></div></div>" +
-          '<div class="btn-group">' + buttons + "</div></div>";
-      }).join("");
+      listEl.innerHTML = out ||
+        '<div class="empty-note">Không tìm thấy đề nào khớp với từ khóa.</div>';
     }
 
     drawList("");
